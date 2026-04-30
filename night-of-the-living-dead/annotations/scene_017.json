@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_017",
+  "annotations": [
+    {
+      "timestamp": "00:32:10",
+      "category": "craft",
+      "title": "The broadcast medium as the film's narrator",
+      "body": "Night of the Living Dead has no narrator. Romero refuses voice-over and refuses on-screen text. Instead, he uses radios and televisions inside the diegesis to deliver every piece of exposition the audience needs. This is the first sustained example, and the technique is borrowed from radio drama and from the 1950s civil-defense filmmaking Romero had been doing himself. The choice to put the narration inside a real-feeling broadcast turns the exposition into atmosphere. The audience absorbs the rules without being told them.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:32:32",
+      "category": "history",
+      "title": "The cadence is a 1968 emergency-network mimicry",
+      "body": "'This radio station will remain on the air, day and night.' 'This station and hundreds of other radio and TV stations throughout this part of the country are pooling their resources through an emergency network hookup.' This is the actual format of a 1968 American emergency broadcast. The film is mimicking the sound of the EBS system that any audience member who had lived through the Cuban Missile Crisis or the Kennedy assassinations would have recognized in the first sentence. Romero is doing the genre work by quoting the rhythm of authority, not by inventing a new one.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

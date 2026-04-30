@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_025",
+  "annotations": [
+    {
+      "timestamp": "00:32:35",
+      "category": "production",
+      "title": "Almost all of this is real",
+      "body": "Keaton performed this himself, on an actual motorcycle, on actual public roads. James Agee in 1946 called the sequence \"hair-raising.\" A couple of the most lethal beats use photographic tricks for safety — TCM notes the bridge gap was made survivable with a horizontally split screen, and a train-crossing was filmed in reverse so the train and bike were never actually on a collision course — but the through-traffic, the construction site, the bachelor party, the picnic, the trucks: all real. The motorcycle was unmanned because Keaton was on the handlebars. There was nobody driving.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:33:00",
+      "category": "craft",
+      "title": "Engineered escapes get funnier the longer they go",
+      "body": "Keaton knew that random escapes get boring; engineered escapes get FUNNIER the longer they're sustained. Watch the rhythm — every eight to ten seconds a new threat appears, lasts long enough for you to see how impossible the survival is, and then resolves in a way that feels causally inevitable rather than lucky. Two trucks pass under the bridge gap at exactly the right moment. The train misses by exactly the right margin. None of it is luck. All of it is choreography pretending to be luck. Jonathan Lack: \"jokes get funnier when pushed further.\"",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:33:30",
+      "category": "reference",
+      "title": "The lineage every modern stunt comedy claims",
+      "body": "When Jackie Chan refuses doubles, when Tom Cruise rides a motorcycle off a cliff for Mission: Impossible, when the John Wick stunt team builds setpieces around what a real human body can do in a real space — they are all standing in a line that begins here, on this two-minute sequence, with Keaton on a riderless motorcycle in 1924. The whole modern argument that practical stunts read on camera in a way CGI can't is an argument Keaton already won.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

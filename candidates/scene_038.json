@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_038",
+  "candidates": {
+    "reference": [],
+    "science": [],
+    "history": [],
+    "theme": [
+      {
+        "timestamp": "00:53:26",
+        "category": "theme",
+        "title": "Messages as one-way grief",
+        "body": "Cooper's video message is the first in what will become the film's most devastating recurring device: one-directional communication across time. He's cheerful, casual, pointing out how you can't see the dust from space. The film is building a formal structure here \u2014 messages sent into a void, not knowing if anyone is listening \u2014 that mirrors the parent-child relationship itself. You pour love into your children with no guarantee it lands the way you intend. The asymmetry of these messages will only deepen as the film goes on.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:53:41",
+        "category": "theme",
+        "title": "Distance erases the catastrophe",
+        "body": "\"You can't see any of the dust.\" Cooper says this almost as a joke, but the film is making a quiet argument: distance from a problem can feel like relief, but it's actually disconnection. From orbit, Earth looks fine. From a black hole's time dilation, decades vanish. The further Cooper travels from the people he's trying to save, the less he can perceive their suffering. Interstellar keeps insisting that the cosmic perspective, for all its grandeur, is the wrong scale for love.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:54:09",
+        "category": "theme",
+        "title": "Murph's silence is her argument",
+        "body": "Murph refuses to record a message. This isn't stubbornness \u2014 it's the only form of protest available to a child who has been left behind. The film takes her anger seriously in a way that most adventure stories don't. Cooper chose the mission; Murph chose not to forgive him for it. Interstellar is unusual among space epics in treating the person who stays behind not as a passive supporter but as someone with their own moral claim, one the hero may have violated.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:54:03",
+        "category": "theme",
+        "title": "The truck as inherited absence",
+        "body": "The NASA representative arrives in Cooper's truck \u2014 the one Cooper gave to Tom as he left. It's a small, easy-to-miss detail, but it's doing real work: Cooper's physical possessions are being redistributed while he's still alive, as if he's already dead. The truck, the farm, the family \u2014 they're all moving on without him. This is the film's thesis about time stated as domestic fact: leaving doesn't pause the world you leave behind.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "production": [],
+    "craft": []
+  }
+}

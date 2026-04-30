@@ -1,0 +1,1757 @@
+{
+  "film": "Interstellar (2014)",
+  "generated": "2026-04-09T10:47:30.289397",
+  "pipeline_version": "2.0-direct",
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "start_time": "00:00:00",
+      "end_time": "00:01:31",
+      "location": "Documentary interviews / title sequence",
+      "summary": "Elderly interviewees recall the era when everyone was a farmer, introducing the world of the film.",
+      "annotations": [
+        {
+          "timestamp": "00:01:14",
+          "category": "production",
+          "title": "The documentary footage is real",
+          "body": "Those interview subjects aren't actors. Nolan licensed actual footage from Ken Burns's 2012 PBS documentary The Dust Bowl \u2014 real survivors of the 1930s recounting their real childhoods. He watched Burns's series while writing the script and asked Burns and producer Dayton Duncan for permission to weave the interviews into the film. The most haunting thing about the opening is that the people describing the hellscape aren't describing Interstellar's future \u2014 they're describing what actually happened to Oklahoma in 1935.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_002",
+      "start_time": "00:01:31",
+      "end_time": "00:02:16",
+      "location": "Cooper's dream / Murph's bedroom",
+      "summary": "Cooper dreams of crashing a spacecraft, then wakes to find Murph who thought he was a ghost.",
+      "annotations": [
+        {
+          "timestamp": "00:01:58",
+          "category": "craft",
+          "title": "The opening stacks its setups",
+          "body": "Two things get planted in the first ninety seconds of the film: Cooper dreaming about his pilot-days crash, and Murph calling him a ghost when he appears in her room. Both of those come back in ways you shouldn't see coming yet. This is Nolan's typical opening \u2014 not a cold open into action, but a quiet sequence of small, specific details he's going to need later. Pay attention to the crash. Pay attention to the word ghost.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_003",
+      "start_time": "00:02:16",
+      "end_time": "00:03:30",
+      "location": "Documentary interviews",
+      "summary": "Interviewees describe the blight, the dust storms, and the daily hardships of life on the dying Earth.",
+      "annotations": [
+        {
+          "timestamp": "00:02:46",
+          "category": "history",
+          "title": "Real 1930s testimony describing the fictional future",
+          "body": "Every detail in these interviews is historical, not invented. Dust on the table, plates set upside-down, strips of cloth over the mouth, the constant blow of dirt \u2014 those are transcribed from people who lived through the actual Dust Bowl. Nolan is arguing, by using real testimony to describe his fictional collapse, that the 21st century version isn't going to be unprecedented. We already know what ecological catastrophe looks like on the American plains. We lived it once. The film is saying we forgot.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_004",
+      "start_time": "00:03:30",
+      "end_time": "00:05:15",
+      "location": "Cooper farmhouse, kitchen",
+      "summary": "The Cooper family has breakfast; Murph claims a ghost knocked books off her shelf, and Cooper tells her to investigate scientifically.",
+      "annotations": [
+        {
+          "timestamp": "00:04:19",
+          "category": "theme",
+          "title": "Cooper teaches Murph the method that will save the world",
+          "body": "\"Record the facts, analyze, get to the how and the why, then present your conclusions.\" Cooper is teaching Murph the scientific method at the kitchen table, in a world that has decided science is a hobby for dead generations. Watch how the film tracks that discipline \u2014 it's the same procedure Murph uses when she decides the ghost is worth taking seriously, when she questions Professor Brand's assumptions, and when she trusts her own instinct over received authority. Cooper is the scientific temperament Earth has rejected. He's passing it to his daughter at breakfast.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:03:33",
+          "category": "craft",
+          "title": "The kids are sorted in two lines of dialogue",
+          "body": "Tom is getting \"Herbicide Resistance 101\" in the barn at 4:00. Murph is being taught the scientific method in the kitchen. Nolan uses these thirty seconds to decide which child belongs to the dying world and which belongs to the one the film is reaching for. Tom is a farmer being handed a future that's already ending. Murph is a scientist being handed the kind of curiosity the farm can't accommodate. The movie's entire family arc is pre-cast at breakfast.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_005",
+      "start_time": "00:05:15",
+      "end_time": "00:06:32",
+      "location": "Country road / Cooper's truck",
+      "summary": "Cooper drives the kids to school; they get a flat tire and Murph asks why she was named after Murphy's Law.",
+      "annotations": [
+        {
+          "timestamp": "00:06:05",
+          "category": "reference",
+          "title": "Cooper's Murphy's Law is not Murphy's Law",
+          "body": "Cooper is romanticizing the wrong version. The actual Murphy's Law was coined by USAF Captain Edward A. Murphy Jr. during 1948 rocket sled tests as a safety-engineering principle: if there are multiple ways to do something and one will cause catastrophe, someone will do it that way, so design against the possibility. The pessimistic pop version \u2014 \"anything that can go wrong will go wrong\" \u2014 got popularized later. Cooper's \"whatever can happen will happen\" is actually closer to an 1866 line from the mathematician Augustus De Morgan. And Cooper gives it a twist nobody else does: he frames it as hope. His daughter is named after the proposition that the universe contains possibilities, not catastrophes. The whole movie is trying to earn that reading.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_006",
+      "start_time": "00:06:32",
+      "end_time": "00:08:01",
+      "location": "Open fields / sky above farmland",
+      "summary": "Cooper spots an Indian Air Force drone and chases it with Tom driving the truck, using a laptop to hack its controls.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_007",
+      "start_time": "00:08:01",
+      "end_time": "00:09:32",
+      "location": "Reservoir / cornfield",
+      "summary": "Cooper and Murph land the drone by the reservoir; Cooper plans to repurpose its solar cells while Murph wants to let it go.",
+      "annotations": [
+        {
+          "timestamp": "00:09:29",
+          "category": "theme",
+          "title": "Cooper telling the drone what he won't do himself",
+          "body": "\"This thing needs to learn how to adapt, Murph, like the rest of us.\" Cooper is preaching adaptation to a solar-powered machine in a field of corn, but Cooper is the least-adapted character in the film \u2014 an engineer stuck playing farmer, a pilot stuck driving a truck. Donald will call him out on exactly this in the next scene. The line reads as fatherly wisdom and then curdles immediately when you remember who's saying it to whom.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_008",
+      "start_time": "00:09:32",
+      "end_time": "00:11:01",
+      "location": "School, conference room",
+      "summary": "At parent-teacher conferences, Cooper learns Tom's test scores won't qualify him for college and argues with the administrators.",
+      "annotations": [
+        {
+          "timestamp": "00:11:23",
+          "category": "theme",
+          "title": "\"We're a caretaker generation\"",
+          "body": "The school administrator isn't wrong, exactly. The world has decided that survival now is more important than expansion later, and everyone is pulling in the same direction. That's the premise Interstellar spends 169 minutes arguing against. Every scene on Earth is the film gathering evidence that a species which decides to only take care of what it already has is a species that's deciding to die. \"Caretaker generation\" is the thesis of the villain.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:10:34",
+          "category": "craft",
+          "title": "\"There's no more armies\"",
+          "body": "Cooper's throwaway line \u2014 where's the tax money, there are no more armies \u2014 is how Nolan does worldbuilding. He doesn't show you the peace treaty. He doesn't show you the disbanded Pentagon. He just drops \"no more armies\" into a parent-teacher conference argument and lets your brain fill in what that means about a civilization: it has stopped fighting outsiders and is now only fighting weather. An extraordinarily efficient line of future-history exposition, buried in a domestic scene.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_009",
+      "start_time": "00:11:01",
+      "end_time": "00:13:16",
+      "location": "School, conference room",
+      "summary": "Miss Hanley reveals Murph was suspended for fighting over her old textbook about the Apollo missions, which the school claims were faked.",
+      "annotations": [
+        {
+          "timestamp": "00:11:50",
+          "category": "history",
+          "title": "The moon-landing lie is inverted from real conspiracy theories",
+          "body": "The school is teaching kids that the Apollo missions were a Soviet-bankrupting hoax. That is, word for word, the real conspiracy theory that a significant minority of Americans actually believe. Nolan takes it, inverts it, and makes it state curriculum. The joke is that in this future, the lie about Apollo has become official policy \u2014 not because the state is evil, but because a civilization that has given up on space exploration can't psychologically afford to remember that Apollo happened. Cooper calling it out is the most pointedly political moment in the whole film.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:12:27",
+          "category": "theme",
+          "title": "The MRI is the better rebuttal than the rocket",
+          "body": "Watch what Cooper does in the argument. He doesn't defend Apollo on its own merits \u2014 doesn't invoke the Saturn V, the science, the first-human-on-another-body-in-the-solar-system moment. He defends it through his dead wife's MRI. Because the teachers have framed technology as \"useful food\" versus \"useless rockets,\" Cooper has to show that the \"useless\" technology stack is the one that finds cysts in brains. The film is arguing, in Cooper's voice, that you can't sort technology into useful and useless after the fact \u2014 you don't know which branch of the tree saves which grandchild.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_010",
+      "start_time": "00:13:16",
+      "end_time": "00:14:06",
+      "location": "School parking lot / Cooper farm, fields",
+      "summary": "Cooper tells Murph he got her suspended; he receives a radio call that his rebuilt combines have gone haywire due to a magnetic anomaly.",
+      "annotations": [
+        {
+          "timestamp": "00:14:03",
+          "category": "craft",
+          "title": "The second gravity anomaly this morning",
+          "body": "First Murph's bookshelf, now the combines. Nolan is quietly stacking gravity weirdness in the first fifteen minutes \u2014 the book-spine thing looked like a kid's imagination, and the compass thing is industrial machinery misbehaving. By the time Cooper sees the pattern in the dust, the film has already handed you three unrelated-looking events to connect. Watch how Nolan builds puzzles: he doesn't hide the clues, he just spaces them out enough that your brain forgets to count them.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_011",
+      "start_time": "00:14:06",
+      "end_time": "00:15:27",
+      "location": "Murph's bedroom",
+      "summary": "Murph shows Cooper her research on the ghost, having counted spaces between fallen books and attempted to decode them in Morse code.",
+      "annotations": [
+        {
+          "timestamp": "00:14:54",
+          "category": "theme",
+          "title": "Murph is doing science while Cooper calls it not-science",
+          "body": "Murph counts the spaces between fallen books and tries to decode them in Morse. Cooper dismisses it as un-scientific because her premise is a ghost. But the procedure she's following \u2014 record the facts, analyze, find the pattern, test a hypothesis \u2014 is exactly the method Cooper taught her at the kitchen table in the previous scene. Nolan is showing you that Murph is already better at the method than the man who gave it to her. The only thing wrong with her hypothesis is that it's about something most people would dismiss, which is also the single qualification required to solve this film's puzzle.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_012",
+      "start_time": "00:15:27",
+      "end_time": "00:17:01",
+      "location": "Cooper farmhouse, porch",
+      "summary": "Cooper and Donald discuss the compass anomaly, the state of the world, and Cooper's frustration at being a farmer instead of an explorer.",
+      "annotations": [
+        {
+          "timestamp": "00:16:41",
+          "category": "theme",
+          "title": "\"We used to look up in the sky and wonder\"",
+          "body": "\"We used to look up in the sky and wonder at our place in the stars. Now we just look down and worry about our place in the dirt.\" This is the thematic thesis of the film's first act in one couplet. Nolan is not making a science-fiction film about adventure. He's making a film about a civilization that has traded its relationship to the sky for its relationship to the ground, and arguing that the trade was a mistake. Every space sequence later in the movie is the film trying to get your eyes back up.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:16:29",
+          "category": "craft",
+          "title": "Donald is the film telling Cooper he doesn't fit",
+          "body": "John Lithgow's Donald gets one real monologue in the whole film, and it's this one \u2014 \"You're the one who doesn't belong. Born 40 years too late, or 40 years too early.\" Donald is functionally the film's conscience in the first act. He's the character who knows Cooper is an explorer, who knows the farm is a waste of him, and who gives Cooper permission to leave without ever asking him to. Every later moment where Cooper feels guilt about the mission has Donald's blessing underneath it.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_013",
+      "start_time": "00:17:01",
+      "end_time": "00:18:11",
+      "location": "Baseball stadium",
+      "summary": "Cooper takes the family to a baseball game; he talks to Tom about farming and his future.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_014",
+      "start_time": "00:18:11",
+      "end_time": "00:19:53",
+      "location": "Baseball stadium / road home / Cooper farmhouse",
+      "summary": "A massive dust storm hits during the game; the family races home and Cooper discovers Murph left her window open.",
+      "annotations": [
+        {
+          "timestamp": "00:18:20",
+          "category": "production",
+          "title": "The dust is real; the cornfield was real too",
+          "body": "Nathan Crowley planted 500 acres of corn in Alberta so Nolan could destroy it in a dust storm scene. The storm itself is almost entirely practical \u2014 giant fans blowing cellulose-based synthetic dust across Fort Macleod, Alberta, no CGI roiling clouds. When this scene feels like a thing that's happening to actual people in an actual field, it's because an actual crop is being obliterated in front of actual wind machines. The film has been telling you this is a Dust Bowl sequel. Here it spends money proving it.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_015",
+      "start_time": "00:19:53",
+      "end_time": "00:21:05",
+      "location": "Murph's bedroom",
+      "summary": "Cooper finds dust patterns on Murph's floor created by the 'ghost' and realizes the anomaly is gravity, not a ghost.",
+      "annotations": [
+        {
+          "timestamp": "00:21:02",
+          "category": "theme",
+          "title": "\"It's not a ghost. It's gravity.\"",
+          "body": "Cooper's correction is a scientist doing what a scientist does: refusing the supernatural explanation in favor of the physical one. He's right, technically. But the film is setting up a much stranger twist \u2014 that for the entity causing the pattern, \"ghost\" and \"gravity\" aren't mutually exclusive. Cooper is half-decoding his own message without knowing who sent it. This line is the first visible knot in the film's closed loop, and it's worth pausing on just because of how cleanly he says it.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_016",
+      "start_time": "00:21:05",
+      "end_time": "00:22:27",
+      "location": "Cooper farmhouse / Murph's bedroom",
+      "summary": "Cooper decodes the dust pattern as binary coordinates and decides to follow them, refusing to take Murph along.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_017",
+      "start_time": "00:22:27",
+      "end_time": "00:24:38",
+      "location": "Cooper's truck / country roads at night",
+      "summary": "Cooper discovers Murph has stowed away in the truck as they drive through the night toward the mysterious coordinates.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_018",
+      "start_time": "00:24:38",
+      "end_time": "00:26:06",
+      "location": "Secret facility, perimeter / interrogation room",
+      "summary": "Cooper and Murph breach a fence and are captured by TARS, a military robot; Cooper is interrogated about how he found the facility.",
+      "annotations": [
+        {
+          "timestamp": "00:25:16",
+          "category": "production",
+          "title": "TARS is a refusal of the anthropomorphic robot",
+          "body": "Nolan specifically didn't want a robot with a face. TARS is a 1.5-meter quadrilateral \u2014 four blocks that hinge and subdivide in strict proportion, because Nolan built the design philosophy around mathematics instead of biology. Bill Irwin physically puppeteered and voiced TARS on set; his body was digitally painted out in post. The reason TARS feels like a character despite having no features is that the movement underneath is a trained Broadway mime, not an animator's approximation of one. When TARS pivots a block to \"look\" at Cooper, there is a human making it look, one frame at a time.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_019",
+      "start_time": "00:26:06",
+      "end_time": "00:28:17",
+      "location": "Secret NASA facility, corridors and conference room",
+      "summary": "Cooper meets Dr. Amelia Brand and is reunited with Professor Brand; he learns the facility is a secret NASA base.",
+      "annotations": [
+        {
+          "timestamp": "00:28:17",
+          "category": "history",
+          "title": "The shut-down NASA is only half fictional",
+          "body": "Brand says NASA was shut down for refusing to drop bombs from the stratosphere. That part's invented. The part that isn't invented: NASA's actual post-Apollo trajectory. The real Space Shuttle program ended in 2011. The agency hasn't put a human beyond low Earth orbit since 1972. The premise that the United States could fold its civilian space program and nobody would particularly miss it isn't speculative \u2014 it's where Nolan thinks we're already half-heading. The secret bunker version is what the film does with that anxiety once it's been dramatized into a fifty-year timeline.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_020",
+      "start_time": "00:28:17",
+      "end_time": "00:29:53",
+      "location": "NASA facility, conference room",
+      "summary": "Professor Brand explains the blight will kill all crops and eventually suffocate humanity; Earth's days are numbered.",
+      "annotations": [
+        {
+          "timestamp": "00:29:32",
+          "category": "science",
+          "title": "\"The last people to starve will be the first to suffocate\"",
+          "body": "Brand's framing is the film's neatest horror image, and it's also the piece of science Kip Thorne himself flagged as aggressive. The blight, as the film describes it, consumes nitrogen and depletes atmospheric oxygen. The astrobiologist David Grinspoon pointed out that even a voracious blight would take millions of years to measurably tilt Earth's 80-percent nitrogen atmosphere. Thorne accepted a handful of concessions like this because the story needed a time pressure, and \"the air is becoming unbreathable\" is a much better ticking clock than \"the soil quality is dropping.\" The science is doing narrative work here, not the other way around.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_021",
+      "start_time": "00:29:53",
+      "end_time": "00:31:26",
+      "location": "NASA facility, hangar and briefing area",
+      "summary": "Brand reveals the Endurance mission and the Lazarus program, and asks Cooper to pilot the spacecraft through a wormhole near Saturn.",
+      "annotations": [
+        {
+          "timestamp": "00:30:16",
+          "category": "reference",
+          "title": "Why it's called the Lazarus mission",
+          "body": "The explorers are named after a specific resurrection. In the Gospel of John, Lazarus is the man Jesus raises from the dead after four days in the tomb \u2014 but the miracle only works because Lazarus had to die first. Cooper clocks this immediately: \"Sure, but he had to die in the first place.\" The name isn't NASA being cheerful. It's NASA being honest. The astronauts on these twelve missions were sent with the understanding that they were going into their own graves, and that any return was going to be a second life, not a continuation of the first one.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_022",
+      "start_time": "00:31:26",
+      "end_time": "00:33:05",
+      "location": "NASA facility, briefing area",
+      "summary": "Professor Brand explains the wormhole, the 12 Lazarus missions, and how Dr. Mann led the bravest explorers to assess potential new worlds.",
+      "annotations": [
+        {
+          "timestamp": "00:31:59",
+          "category": "science",
+          "title": "The wormhole near Saturn is placed with intent",
+          "body": "Brand says \"a wormhole is not a naturally occurring phenomenon. Someone placed it there.\" That's Kip Thorne's actual position. Thorne's work on traversable wormholes in the 1980s \u2014 the work that led him to consult on Contact for Carl Sagan \u2014 concluded that stable, traversable wormholes would require \"exotic matter\" with negative energy density to hold open, which doesn't exist in any quantity we've observed. If a wormhole showed up, the only scientifically defensible conclusion would be that someone engineered it. The film is quoting the physicist in the room.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:32:10",
+          "category": "craft",
+          "title": "48 years is not an accident",
+          "body": "Brand mentions the wormhole appeared 48 years ago. Cooper had a pilot crash \"over the Straights\" that he's still talking about. Professor Brand pointedly says \"I believe you encountered one yourself.\" The film is threading a line here: the unexplained crash that turned Cooper into a farmer was caused by the same thing that caused the wormhole, which is caused by the same thing that caused Murph's ghost. Nolan is not being subtle, but he's spacing the clues far enough apart that the first-time viewer is supposed to feel the pattern before seeing it.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_023",
+      "start_time": "00:33:05",
+      "end_time": "00:35:07",
+      "location": "NASA facility, centrifuge station and lab",
+      "summary": "Brand reveals Plan A (launching a space station using gravity control) and Plan B (a population bomb of fertilized eggs to start a colony).",
+      "annotations": [
+        {
+          "timestamp": "00:34:05",
+          "category": "production",
+          "title": "The whole facility is a spaceship",
+          "body": "The huge rotating cylinder Cooper walks around in isn't set dressing. It's Plan A: the thing the NASA centrifuge is inside will, if gravity can be solved, launch itself. The design is based on the O'Neill cylinder, a 1976 theoretical space habitat concept by physicist Gerard K. O'Neill, and the film keeps its promise about it later. The viewer who pays attention at this moment \u2014 \"this entire facility's a centrifuge\" \u2014 is being handed a physical setup that pays off in the film's final act.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:34:34",
+          "category": "theme",
+          "title": "Plan B is the species, not the people",
+          "body": "Five thousand fertilized eggs, ten incubated on arrival, exponential growth via surrogacy. It's a colony starter that contains the human genome but not a single actual living human being the crew would ever have known. Cooper reads this immediately \u2014 \"you just give up on them? My kids?\" \u2014 and the film doesn't pretend Plan B is a palatable fallback. This is where Interstellar draws its line: saving the species is not the same thing as saving the people. For the rest of the film, every character who picks Plan B over Plan A is knowingly choosing abstraction over faces.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_024",
+      "start_time": "00:35:07",
+      "end_time": "00:35:55",
+      "location": "NASA facility, Professor Brand's office",
+      "summary": "Professor Brand asks Cooper to trust him, promising to solve the gravity equation by the time Cooper returns.",
+      "annotations": [
+        {
+          "timestamp": "00:35:27",
+          "category": "craft",
+          "title": "\"I'm asking you to trust me\"",
+          "body": "Michael Caine's delivery here is doing a lot of work, and most of it becomes clearer in retrospect. Watch his eyes when he says \"I give you my word.\" Caine plays the beat as a man who desperately wants to be believed and who is not entirely sure he should be. The film lets you feel that tension even before it tells you what the tension is about. This is a performance decision being paid off an hour and a half later.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_025",
+      "start_time": "00:35:55",
+      "end_time": "00:37:09",
+      "location": "Cooper farmhouse, porch and yard",
+      "summary": "Cooper tells Donald he's decided to go on the mission; Donald warns him to make things right with Murph before leaving.",
+      "annotations": [
+        {
+          "timestamp": "00:37:02",
+          "category": "theme",
+          "title": "\"Mankind was born on Earth, it was never meant to die here\"",
+          "body": "This is the line Nolan put on the poster, and it's not a throwaway. Interstellar is a film making a specific anti-Earth argument that's uncommon in mainstream cinema: not that Earth is being destroyed by villains we can fight, but that the problem is the premise of staying. Cooper is telling Donald \u2014 and the audience \u2014 that survival on one planet was always a temporary arrangement. The movie's entire ethical stance depends on you taking this sentence seriously rather than hearing it as a motivational poster.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_026",
+      "start_time": "00:37:09",
+      "end_time": "00:39:02",
+      "location": "Murph's bedroom",
+      "summary": "Cooper tries to say goodbye to Murph, who is furious; she reveals the ghost's message spells 'STAY' and begs him not to leave.",
+      "annotations": [
+        {
+          "timestamp": "00:38:04",
+          "category": "theme",
+          "title": "\"Once you're a parent, you're the ghost of your children's future\"",
+          "body": "Cooper says this trying to be profound, and it's a nice line, but the film is doing something with it that goes past metaphor. He is telling Murph he cannot be her ghost because he has to exist in the world. The problem is that in this film, being a parent and being a ghost are not different things \u2014 they're the same job at different scales of time. Cooper hasn't figured out yet that \"the ghost of your children's future\" is a literal job description. He thinks he's giving a speech. He's actually reading his own resume.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "00:38:56",
+          "category": "craft",
+          "title": "STAY is planted where you won't hear it",
+          "body": "Murph tells Cooper she has decoded the ghost's message: it says \"Stay.\" Cooper refuses to listen. The scene is shot and played as a child's desperation \u2014 Mackenzie Foy is heartbreaking \u2014 and the film dares you to dismiss the word the same way Cooper does. Nolan is betting you'll register STAY as emotional noise. It isn't.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_027",
+      "start_time": "00:39:02",
+      "end_time": "00:40:15",
+      "location": "Murph's bedroom",
+      "summary": "Cooper gives Murph a matching watch and explains time dilation, but she refuses to accept his departure.",
+      "annotations": [
+        {
+          "timestamp": "00:39:26",
+          "category": "craft",
+          "title": "The watch is a plot device disguised as a keepsake",
+          "body": "Cooper gives Murph a matching watch and explains time dilation \u2014 \"when we get back, we might even be the same age, you and me.\" The scene is playing as sentimental father-daughter science, but Nolan is setting a specific object on a specific shelf for later use. The watch is doing two jobs at once: it's Cooper's way of saying \"I'll come back to you in a measurable way,\" and it's a piece of hardware the film will need intact and findable in Murph's childhood bedroom many years from now. This moment is the film placing a pin exactly where it will need one.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_028",
+      "start_time": "00:40:15",
+      "end_time": "00:41:35",
+      "location": "Cooper farmhouse, driveway / truck",
+      "summary": "Cooper says goodbye to Tom and Donald, unable to reconcile with Murph, and drives away to the launch site.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_029",
+      "start_time": "00:41:35",
+      "end_time": "00:42:51",
+      "location": "Launch pad / Ranger spacecraft",
+      "summary": "The Ranger launches with Cooper, Brand, Doyle, and Romilly aboard while Murph runs outside calling for her father.",
+      "annotations": [
+        {
+          "timestamp": "00:41:50",
+          "category": "craft",
+          "title": "The launch is structured as an abandonment",
+          "body": "Watch what Nolan chooses to show during the countdown. Not the rocket, not mission control, not Cooper strapped into the cockpit \u2014 Murph running outside and calling for her father over the sound of the engines. He edits the entire launch sequence as if this is the scene where a man is leaving his daughter, not the scene where a hero is boarding a spaceship. Nolan refuses to let the rocket win the shot. That framing choice is the whole argument of the first act in one cut.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_030",
+      "start_time": "00:42:51",
+      "end_time": "00:44:09",
+      "location": "Ranger spacecraft, cockpit",
+      "summary": "The crew reaches orbit; Cooper banters with TARS about his humor setting and they prepare for the next phase.",
+      "annotations": [
+        {
+          "timestamp": "00:42:45",
+          "category": "craft",
+          "title": "TARS's humor setting is a character, not a gag",
+          "body": "Cooper asks TARS to turn the humor setting down from 100 to 75, and the scene plays it for comedy. But the dial is also doing real work \u2014 it's telling you that TARS's warmth isn't simulated, it's adjusted, which is a much weirder claim than any other sci-fi robot is willing to make. The film is inviting you to notice that \"personality as a configurable parameter\" should be creepier than it is here. Later, when TARS says the reassuring thing at the exactly right moment, you're supposed to remember that the reassurance was dialed in by a human on a sliding scale.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_031",
+      "start_time": "00:44:09",
+      "end_time": "00:45:07",
+      "location": "Ranger spacecraft, cockpit",
+      "summary": "Cooper takes manual control as they approach the Endurance space station in orbit.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_032",
+      "start_time": "00:45:07",
+      "end_time": "00:46:45",
+      "location": "Endurance, docking sequence",
+      "summary": "The Ranger docks with the Endurance; Doyle guides the approach and they lock onto the station.",
+      "annotations": [
+        {
+          "timestamp": "00:45:07",
+          "category": "reference",
+          "title": "The docking is a direct 2001 quote",
+          "body": "Nolan is openly borrowing from the docking sequence in Stanley Kubrick's 2001: A Space Odyssey, where the Pan Am shuttle mates with the rotating Space Station V to Strauss's \"Blue Danube.\" Same slow-dance physics, same deference to the actual speed of orbital mechanics, same refusal to pretend spacecraft can just clunk together. The choice to shoot this practically \u2014 with 15-meter miniature Endurance and Ranger models actually mounted on motion-control rigs \u2014 is Nolan paying Kubrick's ante. Where Kubrick had Strauss, Nolan has silence and the tick of Hoyte van Hoytema's IMAX aperture.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_033",
+      "start_time": "00:46:45",
+      "end_time": "00:48:42",
+      "location": "Endurance, interior",
+      "summary": "The crew boards the Endurance, activates its systems, and initiates the spin to create artificial gravity.",
+      "annotations": [
+        {
+          "timestamp": "00:48:31",
+          "category": "science",
+          "title": "The Endurance is a rotating reference frame",
+          "body": "What you're watching here is the ship creating gravity by spinning. A body moving in a circle wants to fly off in a straight line; if the circle is a ring module and you're inside it, the floor of the ring is constantly pushing you inward, and your body interprets that push as gravity. One G at roughly 5.6 RPM given the Endurance's radius. The physics is real and correct, which is why it takes the crew a moment to calibrate. Romilly's nausea isn't acting \u2014 it's what happens when your vestibular system is told that straight-ahead is curving.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_034",
+      "start_time": "00:48:42",
+      "end_time": "00:50:06",
+      "location": "Endurance, communication bay",
+      "summary": "Professor Brand bids farewell to Amelia and Cooper; they confirm a two-year trajectory to Saturn and Brand recites Dylan Thomas.",
+      "annotations": [
+        {
+          "timestamp": "00:49:40",
+          "category": "reference",
+          "title": "Dylan Thomas, first recitation",
+          "body": "\"Do Not Go Gentle into That Good Night\" is a villanelle Dylan Thomas wrote in 1947 for his dying father. It's a strict form \u2014 nineteen lines, two repeating refrains, ABA rhyme \u2014 and it's about refusing death on behalf of someone who no longer has the strength to refuse it themselves. That context matters. Brand is sending his daughter away, almost certainly for good, and the poem he chooses is the poem a son writes for a father at the end. Caine will come back to this poem twice more in the film, and it will mean something different each time. Count the recitations.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:49:29",
+          "category": "theme",
+          "title": "\"Look after my family, will you, please, sir?\"",
+          "body": "Cooper is asking Brand to take care of his kids while he's gone. Brand, who is about to send him on a mission he already knows is a one-way trip, says \"we'll be waiting for you when you get back.\" The exchange reads as tender mentor-to-prot\u00e9g\u00e9. What it actually is, on a rewatch, is a lie and a response to a lie. Both men are making promises that the physics of the mission makes impossible to keep, and only one of them knows it.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_035",
+      "start_time": "00:50:06",
+      "end_time": "00:51:10",
+      "location": "Endurance, hab pod",
+      "summary": "The crew settles in for the long journey; Brand and Cooper discuss the loneliness of space and the mission's prospects.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_036",
+      "start_time": "00:51:10",
+      "end_time": "00:52:24",
+      "location": "Endurance, hab pod",
+      "summary": "Brand describes the Lazarus explorers and their worlds; she and Cooper discuss whether nature can be evil.",
+      "annotations": [
+        {
+          "timestamp": "00:52:00",
+          "category": "theme",
+          "title": "\"Is a lion evil because it rips a gazelle to shreds?\"",
+          "body": "Brand is making the film's opening position on nature: out here, there is death but no evil. Frightening, formidable, indifferent \u2014 but not malicious. This is the moral premise Interstellar will eventually break. Later, a character will do something the film is going to explicitly call evil, and it will be the first human betrayal, not the cosmos. Nolan is arranging the argument so that when nature-as-indifferent stops being enough, you notice who broke the rule.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_037",
+      "start_time": "00:52:24",
+      "end_time": "00:53:24",
+      "location": "Endurance, cockpit / corridor",
+      "summary": "Cooper reviews the trajectory with TARS and probes about Brand's relationship with Edmunds.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_038",
+      "start_time": "00:53:24",
+      "end_time": "00:54:19",
+      "location": "Endurance, communication bay / Cooper farm on Earth",
+      "summary": "Cooper records a message for his kids before cryo-sleep; on Earth, Donald and Murph receive a visit from a NASA representative.",
+      "annotations": [
+        {
+          "timestamp": "00:53:54",
+          "category": "craft",
+          "title": "Murph's silence is written, not shown",
+          "body": "Cooper records a message for his kids and Donald notes, almost in passing, that Murph refuses to reply. Nolan doesn't cut to Murph refusing. He doesn't show her turning away from the camera. He just lets the information exist in dialogue, once, and trusts you to hold it. That small absence is the engine of every Cooper-Murph scene for the next hour of film \u2014 every time Cooper checks for a message from her, the thing he is hoping to hear is the silence you were told about in one sentence here.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_039",
+      "start_time": "00:54:19",
+      "end_time": "00:55:27",
+      "location": "Cooper farm / Professor Brand's office on Earth",
+      "summary": "Professor Brand offers to mentor Murph; Donald agrees to let her study with him at NASA.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_040",
+      "start_time": "00:55:27",
+      "end_time": "00:56:10",
+      "location": "Endurance, communication bay",
+      "summary": "Cooper wakes from cryo-sleep and watches Tom's video messages about school; Murph still refuses to send a message.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_041",
+      "start_time": "00:56:10",
+      "end_time": "00:57:11",
+      "location": "Endurance, observation window / corridor",
+      "summary": "Romilly expresses his fear of the thin hull separating them from space; Cooper reassures him they are explorers.",
+      "annotations": [
+        {
+          "timestamp": "00:56:16",
+          "category": "theme",
+          "title": "Millimeters of aluminum",
+          "body": "Romilly can't stop thinking about the wall. A few millimeters of metal between his body and a vacuum that would kill him in seconds. Cooper's response \u2014 yachtsmen who don't know how to swim \u2014 is one of the film's cleaner lines about the cost of exploration: if you're going to operate in a medium that can kill you on contact, the point isn't to make the medium safe, it's to commit to the vessel. This is the small, private version of the film's argument about staying on Earth. Nobody ever made a seaworthy boat by refusing to leave the harbor.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_042",
+      "start_time": "00:57:11",
+      "end_time": "00:58:06",
+      "location": "Endurance, briefing area",
+      "summary": "The crew reviews relay probe images from the wormhole and prepares for their approach, stopping the Endurance's spin to observe.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_043",
+      "start_time": "00:58:06",
+      "end_time": "00:59:06",
+      "location": "Endurance, cockpit / observation window",
+      "summary": "The crew sees the wormhole as a sphere; Romilly and Brand explain how a wormhole works in three dimensions.",
+      "annotations": [
+        {
+          "timestamp": "00:58:06",
+          "category": "science",
+          "title": "Why the wormhole is a sphere",
+          "body": "Every pop-culture wormhole you've seen is a flat portal \u2014 a door you walk through. That depiction is a lie of dimensional convenience. A real wormhole in three-dimensional space is a three-dimensional object, and a three-dimensional hole in space is a sphere: a closed surface you can approach from any angle. Romilly gets the scene where he explains this with two chalkboard gestures, and the film makes sure it's shot as a sphere because the physics requires it. Kip Thorne's equations produced the visualization, and the DNEG team actually wrote a new renderer to draw it, because standard light-ray tracing assumes light travels in straight lines and this sphere doesn't.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_044",
+      "start_time": "00:59:06",
+      "end_time": "01:01:42",
+      "location": "Endurance / inside the wormhole",
+      "summary": "The Endurance enters the wormhole; Brand reaches out to a distortion in space-time and they emerge in a new galaxy.",
+      "annotations": [
+        {
+          "timestamp": "01:01:01",
+          "category": "craft",
+          "title": "\"The first handshake\"",
+          "body": "Brand reaches out and touches a distortion inside the wormhole and says \"the first handshake.\" The scene plays as a beautiful, mysterious moment of contact with the beings who built the shortcut. The film will later redefine who exactly was on the other end of that handshake, and the redefinition is going to reach back through every second of footage you just watched. Nolan shoots the moment with enough reverence that you don't question it the first time. On a rewatch, that reverence is the point.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "00:59:59",
+          "category": "production",
+          "title": "There is no sound in space and the film means it",
+          "body": "Listen to what Nolan strips out of the wormhole crossing. The Endurance passes through an entire higher-dimensional transit and the soundtrack drops almost everything that would normally carry the moment \u2014 there's Zimmer's organ doing the lifting, but the ship itself is silent in a way most sci-fi refuses to be. This is Nolan importing Kubrick's 2001 rule: in vacuum, you hear what the characters hear, which is nothing, or what the composer wants you to hear instead. The sequence is as close as the film gets to Strauss and the space station.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_045",
+      "start_time": "01:01:42",
+      "end_time": "01:03:13",
+      "location": "Endurance, briefing area",
+      "summary": "The crew reviews cached data from the Lazarus missions; they learn Miller's planet is dangerously close to the black hole Gargantua, where every hour equals seven Earth years.",
+      "annotations": [
+        {
+          "timestamp": "01:03:04",
+          "category": "science",
+          "title": "One hour equals seven years \u2014 and it's real physics",
+          "body": "Kip Thorne worked the time-dilation number backwards from the dramatic requirement. Nolan wanted a planet where every hour on the surface cost years back home, and Thorne had to find a configuration where general relativity would actually deliver that ratio. The answer: park the planet extremely close to a spinning supermassive black hole, at the innermost stable circular orbit. At that distance, gravitational time dilation around Gargantua is severe enough to stretch local time by roughly 61,000 to one. The 1-hour-to-7-years ratio is not a screenwriter's invention; it's a solution to a Kerr metric equation Thorne published.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_046",
+      "start_time": "01:03:13",
+      "end_time": "01:05:33",
+      "location": "Endurance, briefing area",
+      "summary": "The crew debates whether to visit Miller's planet given the extreme time dilation; Cooper devises a plan to park the Endurance outside the time shift and take the Ranger down quickly.",
+      "annotations": [
+        {
+          "timestamp": "01:03:54",
+          "category": "theme",
+          "title": "\"We need to think of time as a resource, like oxygen and food\"",
+          "body": "Cooper's framing is the single most important piece of vocabulary in the film's second half. Time is not the setting the story happens in. Time is a thing you burn. You can trade it for distance, you can save it with a faster descent, you can spend it on a bad planet. Once the crew commits to this model, every decision they make is a budget problem, and every catastrophe is an expensive line item. The audience doesn't usually get to watch a heist movie where the loot is a decade of a little girl's childhood, but that's exactly the ledger this scene opens.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_047",
+      "start_time": "01:05:33",
+      "end_time": "01:06:11",
+      "location": "Endurance / Ranger, detaching",
+      "summary": "Cooper, Brand, Doyle, and CASE detach in the Ranger while Romilly stays behind on the Endurance to study the black hole.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_048",
+      "start_time": "01:06:11",
+      "end_time": "01:08:24",
+      "location": "Ranger, descending to Miller's planet",
+      "summary": "Cooper pilots a harrowing atmospheric entry to Miller's water world, using aerodynamic braking despite Brand's protests, and lands on the shallow ocean surface.",
+      "annotations": [
+        {
+          "timestamp": "01:07:14",
+          "category": "theme",
+          "title": "The whole film in one cockpit line",
+          "body": "CASE offers to disable the flight feedback and Cooper says, 'No. I need to feel the air.' That line is Interstellar's entire thesis. The film keeps arguing that human intuition \u2014 the pilot's feel, the parent's love, the hunch that can't be reduced to math \u2014 is a form of information the machine can't access. Every later choice Cooper makes and every argument Brand makes about love being a quantifiable force is pre-stated right here, in a throwaway exchange with a robot.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:06:30",
+          "category": "craft",
+          "title": "The argument about fuel is about Murph",
+          "body": "When Cooper tells CASE he'll use aerodynamic braking instead of retro-thrusters, it reads like a cowboy move. It isn't. They're descending into the zone where one hour on the surface equals seven Earth years \u2014 every liter of fuel they burn is time, and time on Miller's planet is Murph's life. Cooper isn't arguing about flying technique. He's calculating how many years of his daughter he's willing to spend on a safer approach.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:06:25",
+          "category": "craft",
+          "title": "Why the camera feels wrong",
+          "body": "Hoyte van Hoytema retooled an IMAX camera to be hand-held specifically for interior shots like this one \u2014 nobody had done that before. IMAX is usually the format of awe: vast, locked-down, monumental. Nolan uses it the other way in the cockpit \u2014 a 70mm frame that shakes because a person is holding it, which your eye doesn't expect from this format. That's why the descent feels unstable in a way the exterior space shots don't. The camera is doing the G-forces for you.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_049",
+      "start_time": "01:08:24",
+      "end_time": "01:10:04",
+      "location": "Miller's planet, surface",
+      "summary": "The team wades through knee-deep water to find Miller's beacon; they discover only wreckage and realize what they thought were mountains are massive waves.",
+      "annotations": [
+        {
+          "timestamp": "01:10:01",
+          "category": "science",
+          "title": "Why the waves are that big",
+          "body": "Kip Thorne worked this out. Miller's planet is tidally locked so close to Gargantua that the black hole's gravity raises a bulge of water over a kilometer tall \u2014 not a surface wave in any normal sense, but a literal tidal bulge, the kind Earth gets as a few feet. The planet rocks slightly in its orbit, sweeping those bulges across the surface. What the characters read as stationary mountains are the crests arriving at their position, right on schedule. The film's wildest-looking image is its most heavily physics-checked.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:09:56",
+          "category": "craft",
+          "title": "The cheat that sells the reveal",
+          "body": "The moment works because the film has denied you any scale reference for two minutes. No trees, no rocks, no distant shore \u2014 just water to the horizon and two grey shapes. Your brain reads them as terrain because grey shapes on a horizon are almost always terrain. When someone calls them mountains, your eye commits to the wrong reading, and Nolan holds the frame just long enough that you get it wrong before the camera does.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:09:43",
+          "category": "theme",
+          "title": "Why the successful beacon lied",
+          "body": "The Lazarus protocol assumes that if a probe is still pinging, it's still alive. On Miller's planet, that's a category error. Time runs so slowly here that years of steady confirmation back on Earth could be seconds of local reality. The whole mission was built on the assumption that time travels at the same speed for everyone \u2014 which is the one thing black holes specifically violate. NASA built their life raft on a physics they knew would break.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_050",
+      "start_time": "01:10:04",
+      "end_time": "01:13:19",
+      "location": "Miller's planet, surface / Ranger",
+      "summary": "A giant wave approaches; Brand tries to retrieve the data recorder, CASE rescues her, but Doyle is killed; the Ranger's engines are flooded.",
+      "annotations": [
+        {
+          "timestamp": "01:10:37",
+          "category": "theme",
+          "title": "Brand's disobedience is the first Plan A vs Plan B",
+          "body": "When Brand refuses Cooper's order and sprints for the data recorder, she's making the whole movie's ethical argument in one reckless choice: mission over people. She's right \u2014 the data is what they came for, and without it the Lazarus assessment is worthless. She's also wrong \u2014 going back costs Doyle his life. Nolan plants this exact dilemma here on purpose. When Brand later makes her 'love transcends dimensions' argument to defy orders again, you're supposed to remember she's already broken the chain of command once, under water, for a different reason that was also valid.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "01:11:48",
+          "category": "craft",
+          "title": "Doyle dies without ceremony",
+          "body": "Watch how the film refuses to dramatize Doyle's death. No slow motion, no cut to his face, no last exchange of looks, no beat where the chaos stops for him. He's there, then he's not, swept inside the same continuous catastrophe as everything else going wrong. Scorsese does the same thing when Tommy shoots Spider in Goodfellas \u2014 the refusal to ceremonially acknowledge a death is the point. Cooper and Brand don't get to mourn because the wave is still coming, and Nolan doesn't want you to have the emotional release either. The death only registers as a gap on the Ranger after the water passes.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "01:10:35",
+          "category": "craft",
+          "title": "The dialogue you can't hear",
+          "body": "Cooper is screaming at Brand. You can barely parse what he's saying. That isn't a mistake \u2014 it's Nolan's sound mix doing what he told engineers to let it do: drown the voices in the roar, because that's what the inside of an emergency actually sounds like. You are not supposed to follow the commands cleanly. You're supposed to feel as lost in the chaos as the people in it. Theatres complained about inaudible dialogue on Interstellar's release; Nolan refused to remix it. Scenes like this are the reason why.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:11:16",
+          "category": "theme",
+          "title": "\"Yes, you are. Yes, you are.\"",
+          "body": "Cooper's answer to 'I'm not gonna make it' isn't reassurance. It's refusal. He says it twice because the first time is to Brand and the second time is to himself \u2014 he's already lost Murph, not to death but to distance and his own choice, and he can't afford to lose anyone else on the same trip. Watch Cooper's whole arc through this line. Every time the film hands him a situation where he should accept an outcome, he refuses, and the refusals get more impossible as the movie goes on.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_051",
+      "start_time": "01:13:19",
+      "end_time": "01:14:24",
+      "location": "Ranger, cockpit (on Miller's planet)",
+      "summary": "Cooper and Brand argue about the failed mission; they realize Miller died only hours ago in planet-time and her data was just an echo.",
+      "annotations": [
+        {
+          "timestamp": "01:14:16",
+          "category": "science",
+          "title": "The beacon was a few minutes old",
+          "body": "Cooper and Brand work out what happened to Miller. On the planet's clock, she landed hours ago. She was hit by a wave almost immediately. The \"years of successful pings\" the Endurance received were actually the first few minutes of her mission, echoing through the time dilation like a recording that plays very, very slowly. Every second of her death was a week on Earth. This is the gentlest, cruelest application of Thorne's math in the whole film \u2014 the data that justified sending a crew here was generated by a woman who had been dead the entire time from the Endurance's point of view.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:13:24",
+          "category": "theme",
+          "title": "\"One of us was thinking about the mission\"",
+          "body": "Brand accuses Cooper of wanting to get home. Cooper shoots back about the recorder. The argument is the first time the mission-versus-family axis is named out loud, and notice who's on which side: the scientist is the one prioritizing data, and the pilot \u2014 the one with kids \u2014 is the one who wanted to leave. The film is being careful to keep both readings available. Brand isn't cold. Cooper isn't weak. They're two people who walked into the same impossible trade-off and came out holding different sides of it.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_052",
+      "start_time": "01:14:24",
+      "end_time": "01:16:38",
+      "location": "Ranger, cockpit (on Miller's planet)",
+      "summary": "Cooper despairs about the lost decades; Brand explains that beings in higher dimensions might communicate through gravity, and Cooper confronts the cost of the mission on his family.",
+      "annotations": [
+        {
+          "timestamp": "01:15:14",
+          "category": "science",
+          "title": "Gravity is the only force that can cross dimensions",
+          "body": "Brand's claim \u2014 that gravity can communicate across dimensions, including time \u2014 isn't a wave-of-the-hand. It's a real speculation from theoretical physics called the \"large extra dimensions\" hypothesis, developed in the late 1990s. The idea is that gravity feels so weak compared to the other fundamental forces because most of it leaks out into dimensions we can't perceive. If true, gravity would be the one force capable of operating in a higher-dimensional space. The film is using that speculation as its working mechanism. Everything about ghosts and tesseracts and love-as-physical-force is leaning on this single unproven premise.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:16:10",
+          "category": "theme",
+          "title": "\"My daughter was 10 years old\"",
+          "body": "Cooper breaks. This is the scene where the film stops pretending the relativity physics is just physics. It's now also an accounting of how much of Murph's childhood Cooper has permanently missed. Watch McConaughey's face on \"I couldn't teach her Einstein's theories before I left.\" That's the line where he realizes he made a choice without understanding its cost. Every later scene involving messages from Earth is going to compound this moment, but this is where the first payment comes due.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_053",
+      "start_time": "01:16:38",
+      "end_time": "01:17:36",
+      "location": "Ranger, cockpit (on Miller's planet)",
+      "summary": "Another wave approaches; Cooper and Brand ignite the engines using cabin oxygen and escape Miller's planet.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_054",
+      "start_time": "01:17:36",
+      "end_time": "01:18:15",
+      "location": "Endurance, docking bay",
+      "summary": "Cooper and Brand return to the Endurance to find Romilly has aged 23 years waiting for them; they learn Doyle is confirmed dead.",
+      "annotations": [
+        {
+          "timestamp": "01:17:47",
+          "category": "craft",
+          "title": "Twenty-three years, four months, eight days",
+          "body": "CASE delivers the exact figure, and Nolan holds on Cooper's face long enough for the math to register. This is the single most devastating cut in the film \u2014 not because of what's said, but because the scene has been building for ten minutes to a single number. The previous scene ended with \"what's this gonna cost us, Brand? A lot. Decades.\" That word \u2014 decades \u2014 was the bill. This is the receipt. David Gyasi's Romilly has been alone for most of that time, and his \"I stopped believing you were coming back\" is him telling Cooper the mission already cost something the mission didn't know it was spending.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_055",
+      "start_time": "01:18:15",
+      "end_time": "01:21:28",
+      "location": "Endurance, communication bay",
+      "summary": "Cooper watches 23 years of video messages from Tom \u2014 his marriage, his son, Donald's death \u2014 culminating in Tom's final goodbye.",
+      "annotations": [
+        {
+          "timestamp": "01:18:56",
+          "category": "craft",
+          "title": "The single-take cry",
+          "body": "Matthew McConaughey watches twenty-three years of video messages from a son he didn't see grow up, and the scene is played in one essentially unbroken take on his face. Nolan runs Tom's messages as a monologue delivered to a man who cannot respond \u2014 a birth, a death, a marriage, a grandchild, a funeral \u2014 and the editing refuses to cut away from Cooper while it happens. The choice turns the audience into the camera Tom is talking to. You're the thing that was supposed to be listening. McConaughey's performance here is the reason he was cast, and it's a performance that depends entirely on Nolan having the nerve to just hold the shot.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_056",
+      "start_time": "01:21:28",
+      "end_time": "01:22:56",
+      "location": "Endurance, communication bay",
+      "summary": "Cooper receives a message from adult Murph on her birthday \u2014 the same age he was when he left \u2014 breaking her long silence with anger and longing.",
+      "annotations": [
+        {
+          "timestamp": "01:22:27",
+          "category": "theme",
+          "title": "\"Today I'm the age you were when you left\"",
+          "body": "Jessica Chastain's first appearance as adult Murph is engineered around a single time-dilation fact: she is now exactly the age Cooper was on the day he drove away. The watch he gave her was supposed to make a reunion possible across this exact kind of arithmetic. Instead, the reunion is a one-way transmission with twenty-three years of stored anger behind it. The film is not subtle about what it's doing \u2014 Murph is now old enough to see her father as a peer who made a choice, not as a parent who left, and she has spent every one of those years figuring out what she'd say to the equal rather than the guardian.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_057",
+      "start_time": "01:22:56",
+      "end_time": "01:24:22",
+      "location": "NASA facility on Earth, Professor Brand's office",
+      "summary": "Professor Brand and Murph discuss the gravity equation; Murph realizes the iterative approach is recursive and questions Brand's assumptions about time.",
+      "annotations": [
+        {
+          "timestamp": "01:24:10",
+          "category": "theme",
+          "title": "\"I'm afraid of time\"",
+          "body": "Michael Caine's delivery of this line is doing a very specific piece of characterization. Brand is not an old man afraid of dying. He's an old man afraid that a specific trick he played on time will not resolve itself before he runs out. Murph hears it as poignant. It's actually him confessing. Every later exchange between these two should be reread with the assumption that Brand has been trying, for forty years, to outrun a clock that he set deliberately. The fear isn't abstract. It's operational.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_058",
+      "start_time": "01:24:22",
+      "end_time": "01:25:28",
+      "location": "NASA facility on Earth / Endurance",
+      "summary": "Brand recites Dylan Thomas; on the Endurance, the crew discusses that the trip to Mann's planet took years longer than expected and they must choose between Mann and Edmunds.",
+      "annotations": [
+        {
+          "timestamp": "01:25:28",
+          "category": "reference",
+          "title": "Dylan Thomas, second recitation",
+          "body": "Brand reads the Thomas poem again, this time over a speech about interstellar travel needing to reach past individual lifespans. The second recitation does something the first one didn't: it aestheticizes the mission. Where the first reading was a father blessing his daughter's departure, this one turns the poem into propaganda \u2014 the words a government uses to sell a one-way trip. Caine is reading the same lines but the context has curdled them. Thomas's villanelle was a personal scream at one specific death. It was not written to justify a policy.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_059",
+      "start_time": "01:25:28",
+      "end_time": "01:27:00",
+      "location": "Endurance, briefing area",
+      "summary": "The crew debates visiting Mann's planet versus Edmunds'; Brand argues Edmunds' data is better due to Gargantua's sterilizing influence on nearby worlds.",
+      "annotations": [
+        {
+          "timestamp": "01:26:29",
+          "category": "science",
+          "title": "Why Brand thinks Miller's outcome was predictable",
+          "body": "Brand argues that planets orbiting a black hole can't support life because \"not enough can happen\" \u2014 the black hole's gravity vacuums up asteroids, comets, and the random kinetic events that evolution needs for variation. This is a real argument from astrobiology, sometimes called the \"sterilizing zone\" hypothesis for compact-object systems. Her case for Edmunds is that his planet is far enough from Gargantua to have had an ordinary chaotic history, which is the kind of history that produces life. She's doing good science in an argument she's also losing for bad reasons.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_060",
+      "start_time": "01:27:00",
+      "end_time": "01:29:24",
+      "location": "Endurance, briefing area",
+      "summary": "Cooper reveals Brand's love for Edmunds; Brand makes an impassioned argument that love transcends dimensions, but Cooper overrules her and sets course for Mann's planet.",
+      "annotations": [
+        {
+          "timestamp": "01:27:49",
+          "category": "theme",
+          "title": "Brand's love speech is the film's own argument",
+          "body": "\"Love isn't something we invented. It's observable, powerful. It has to mean something.\" Interstellar is not hiding its thesis here \u2014 it's stating it, in the voice of its most scientifically credentialed character, as a working hypothesis about higher dimensions. The movie is committing to the claim that love is a measurable phenomenon with physical consequences, and it's committing to it now, out loud, before it has earned the right. You can hear the audience splitting. People who think this is corny will be told by the ending that it's also literal. People who find it moving here will be told by the ending that Brand was empirically right.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:29:05",
+          "category": "craft",
+          "title": "Cooper overrules her and he's not wrong",
+          "body": "Watch how the scene ends. Brand gives the most emotionally charged monologue in the film. Cooper listens. And then Cooper says \"honestly, Amelia, it might,\" and sets course for Mann's. The film lets him be correct in his objection \u2014 her feelings are absolutely in play \u2014 without letting him be correct in his conclusion. Nolan refuses to resolve this exchange. He wants you walking out of the scene believing both of them are half-right, because the next hour of film is going to punish you for picking a side.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_061",
+      "start_time": "01:29:24",
+      "end_time": "01:30:43",
+      "location": "Cooper farm on Earth, dining room",
+      "summary": "Adult Murph visits Tom's family for dinner; the farm is struggling and Tom's son Coop is sick from the dust.",
+      "annotations": [
+        {
+          "timestamp": "01:30:17",
+          "category": "craft",
+          "title": "The dust is getting into the food",
+          "body": "Murph visits Tom's family and the film shows you exactly one domestic detail: they eat with the dust. It's on the table. It's in the kid's lungs. Lois wipes surfaces that will not stay clean. Nolan doesn't give a monologue about what the blight has done to Earth in twenty-three years. He puts the dust on the souffl\u00e9 and asks you to notice that the farmhouse has started to look like the Ken Burns footage from the opening. The film's opening and the film's middle are becoming the same shot.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_062",
+      "start_time": "01:30:43",
+      "end_time": "01:31:26",
+      "location": "Endurance, corridor",
+      "summary": "Brand confronts Cooper about his objectivity, warning that if Mann's planet fails, he'll face a personal choice between going home and Plan B.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_063",
+      "start_time": "01:31:26",
+      "end_time": "01:33:41",
+      "location": "Hospital on Earth / Professor Brand's deathbed",
+      "summary": "Professor Brand dies, confessing to Murph that he lied \u2014 Plan A was never possible without data from inside a black hole, and Cooper was sent away knowing he couldn't save Earth.",
+      "annotations": [
+        {
+          "timestamp": "01:32:32",
+          "category": "theme",
+          "title": "The deathbed is where Plan A was always going to end",
+          "body": "Brand confesses that he lied. Plan A \u2014 the gravity equation, the centrifuge, the station that would lift everyone off Earth \u2014 was never going to work without data from inside a black hole, and he knew it before Cooper ever launched. The mission was Plan B from day one, dressed up as Plan A so people would build the stations and send their children and keep the species moving while the species they were trying to save was quietly written off. It's the cruelest piece of exposition in the film, and Michael Caine plays it as a man begging for forgiveness from the wrong person \u2014 the one he didn't betray yet.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:33:22",
+          "category": "reference",
+          "title": "Dylan Thomas, third recitation, dying into the words",
+          "body": "Brand's last breaths are him trying to recite \"Do not go gentle\" and failing to finish it. Watch what Nolan does with the cut: Murph is shouting \"no!\" as her mentor breaks down, and the poem Brand twice recited about refusing to die is something he can no longer physically say. The villanelle form is built on refrains, and Caine doesn't reach the second one. It's the third time we've heard this poem in the film, and it's the first time the poem itself refuses to perform. Brand has been raging against time for forty years. Time takes the last word.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_064",
+      "start_time": "01:33:41",
+      "end_time": "01:34:57",
+      "location": "Endurance, communication bay / Mann's planet approach",
+      "summary": "Brand receives the message about her father's death; the Endurance approaches Mann's frozen planet through clouds.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_065",
+      "start_time": "01:34:57",
+      "end_time": "01:37:23",
+      "location": "Mann's planet, surface",
+      "summary": "The crew lands on Mann's icy world and revives Dr. Mann from cryo-sleep; he is overwhelmed with emotion at seeing other humans.",
+      "annotations": [
+        {
+          "timestamp": "01:37:23",
+          "category": "production",
+          "title": "Sv\u00ednafellsj\u00f6kull is Mann's planet",
+          "body": "The ice world is a real place. Nolan shot Mann's surface at the Sv\u00ednafellsj\u00f6kull glacier in southeastern Iceland, the same glacier he'd used for Batman Begins years earlier. The crew spent two weeks on location with mock spaceships weighing about 10,000 pounds, trucked across the ice. The cold you see on the actors is real cold. The wind is real wind. The reason Mann's planet feels instantly wrong is that it's a planet \u2014 just not one you were supposed to visit. Nolan kept finding extraterrestrial landscapes by shooting places on Earth that don't look like they should be on Earth.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:37:33",
+          "category": "craft",
+          "title": "Mann's first breath is a performance choice",
+          "body": "Matt Damon plays Mann's revival as if he's being born, not waking up. The gasping, the crying, the inability to stop touching Cooper's face \u2014 Nolan cast Damon specifically because audiences trust him, and that trust is the raw material this entire performance is designed to spend. Watch how much weight Damon puts into \"pray you never learn just how good it can be to see another face.\" The film is opening a trapdoor and asking you to step onto it because Matt Damon is standing on it.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_066",
+      "start_time": "01:37:23",
+      "end_time": "01:39:41",
+      "location": "Mann's planet, base camp",
+      "summary": "Dr. Mann describes his planet's harsh conditions but claims the surface below has breathable air and organics, based on probe data.",
+      "annotations": [
+        {
+          "timestamp": "01:38:50",
+          "category": "craft",
+          "title": "Mann's world description is the film lying to you on purpose",
+          "body": "Listen carefully to how Mann describes his planet. He says \"cold, stark, but undeniably beautiful.\" He says the surface below has breathable air, organics, possibly even life. Every sentence is hedged, qualified, careful. He isn't exactly lying \u2014 he's reading from a script that's technically defensible. Nolan is showing you a con in slow motion and trusting you not to catch it because Matt Damon is selling it warmly. On a first watch, this is exposition. On a rewatch, it's the most interesting scene of acting in the film.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_067",
+      "start_time": "01:39:41",
+      "end_time": "01:41:21",
+      "location": "Mann's planet, base camp / communication relay",
+      "summary": "Brand receives Murph's angry message accusing her father of knowing Plan A was a lie; Cooper learns the truth about Brand's deception.",
+      "annotations": [
+        {
+          "timestamp": "01:40:56",
+          "category": "craft",
+          "title": "Two messages meeting in the middle",
+          "body": "Brand watches her father's death announcement. A beat later, she watches Murph's accusation about the lie. Nolan cuts them back to back, without a seam, so the grief of losing a father and the rage of discovering what that father did arrive in the same uninterrupted shot. It's the cruelest editing choice in the film. Anne Hathaway has to play both reactions on the same face, without getting to reset, and the scene works because the two feelings don't cancel \u2014 they stack. She loses her father and the man he was in a single continuous take.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_068",
+      "start_time": "01:41:21",
+      "end_time": "01:43:01",
+      "location": "Mann's planet, base camp",
+      "summary": "Cooper confronts Brand about her father's lie; Romilly confirms the gravity equation needs data from inside a black hole, which is impossible to obtain.",
+      "annotations": [
+        {
+          "timestamp": "01:42:30",
+          "category": "science",
+          "title": "Why the equation needed data from inside the horizon",
+          "body": "Romilly explains: if a black hole is an oyster, the singularity is the pearl inside, and the event horizon is a shell that light cannot escape. The gravity equation Brand needed was an attempt to unify general relativity with quantum mechanics \u2014 to describe how gravity works at the scale where space-time itself curves sharply, which is what happens at a singularity. You can't solve that equation with astronomical observations from the outside, because the event horizon is a one-way membrane. The only place the answer exists is a place you cannot send a signal back from. This is the problem Brand built his career around. It is, on the film's own physics, genuinely unsolvable without a trick.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_069",
+      "start_time": "01:43:01",
+      "end_time": "01:44:16",
+      "location": "Mann's planet, base camp",
+      "summary": "Dr. Mann defends Professor Brand's decision to prioritize Plan B over saving Earth's population; Cooper is furious at the sacrifice of billions.",
+      "annotations": [
+        {
+          "timestamp": "01:43:27",
+          "category": "theme",
+          "title": "\"Our empathy rarely extends beyond our line of sight\"",
+          "body": "Mann's defense of Professor Brand is the film's most cynical thesis about human moral range. The argument is: people won't work to save billions they'll never see. They'll work to save their own children. So if you want to save the species, you have to lie to the people whose cooperation you need, because honest stakes are unreachable to an ape-brain. It's uncomfortably plausible, which is why the film gives Cooper the actual rebuttal \u2014 \"an incredible sacrifice is being made by the people on Earth who are gonna die.\" Nolan does not let the cynical argument go unchallenged. But he does let it be stated, because he wants you to notice that the villain and the movie are working from the same data.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_070",
+      "start_time": "01:44:16",
+      "end_time": "01:46:11",
+      "location": "NASA facility on Earth, Murph's office / Cooper farm",
+      "summary": "Murph confronts the truth about Plan A and tells Getty she believes the answer lies in her childhood bedroom with the ghost; she resolves to find it.",
+      "annotations": [
+        {
+          "timestamp": "01:45:46",
+          "category": "theme",
+          "title": "\"I called it a ghost because it felt like a person\"",
+          "body": "Murph tells Getty that she was never scared of the ghost \u2014 she called it that because it felt like a presence that was trying to tell her something. This is the moment Murph's whole life clicks into place as a thesis: her father taught her the scientific method, and her deepest scientific instinct says a ghost is real and is communicating. She is about to go back to her childhood bedroom and run the experiment. The line \"if there's an answer here on Earth, it's back there in that room\" is Murph finally trusting the ten-year-old version of herself more than the adult one.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_071",
+      "start_time": "01:46:11",
+      "end_time": "01:48:13",
+      "location": "Mann's planet, base camp / Endurance",
+      "summary": "Romilly proposes sending TARS into Gargantua to collect quantum data; Cooper and Mann prepare to scout sites for the colony.",
+      "annotations": [
+        {
+          "timestamp": "01:46:28",
+          "category": "science",
+          "title": "Romilly's \"gentle singularity\" is a real idea",
+          "body": "Romilly says Gargantua is a \"gentle singularity\" because it's old and spinning fast. This is a Kip Thorne term, and it describes a specific kind of black hole interior: at a rapidly rotating Kerr black hole, tidal forces near the event horizon can be weak enough that a compact object \u2014 a probe, a person \u2014 could theoretically cross without being torn apart by differential gravity. That's why Romilly thinks TARS might survive long enough to transmit data back out. It's physics serving a specific plot problem: the film needs a way for its crew to approach the horizon without being spaghettified on the way in, and Thorne actually published the math that allows it.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_072",
+      "start_time": "01:48:13",
+      "end_time": "01:49:37",
+      "location": "Mann's planet, ice fields",
+      "summary": "Cooper and Mann trek across the frozen landscape; Mann discusses the power of the survival instinct and Cooper's attachment to his children.",
+      "annotations": [
+        {
+          "timestamp": "01:49:00",
+          "category": "theme",
+          "title": "Mann is explaining the con before he commits it",
+          "body": "\"A machine doesn't improvise well because you can't program a fear of death. Our survival instinct is our single greatest source of inspiration.\" Mann is telling Cooper what he's about to do, phrased as philosophy. The survival instinct Mann is praising is the same survival instinct that will, in a few minutes, make him crack Cooper's visor open on a frozen cliff. The film is letting the villain explain his motive out loud to the audience while the hero reads it as mentor wisdom. Nolan loves this move \u2014 a confession is a confession whether the listener catches it or not.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_073",
+      "start_time": "01:49:37",
+      "end_time": "01:51:19",
+      "location": "Cooper farm on Earth / Mann's planet, ice fields",
+      "summary": "On Earth, Murph explores her old bedroom; on Mann's planet, Mann reveals he faked all his data \u2014 there is no habitable surface.",
+      "annotations": [
+        {
+          "timestamp": "01:51:01",
+          "category": "craft",
+          "title": "The intercut reveals the same truth twice",
+          "body": "Murph is walking through her old bedroom. Mann is confessing on an ice cliff. Nolan runs both reveals in parallel because they're actually the same reveal: the thing you were told was stable ground \u2014 the mission, the planet, the mentor, the protocol \u2014 is fiction on a timer. The film is refusing to let you watch either discovery alone. Murph finding her own past is weighted by Mann sabotaging his. Two scenes, one cut, one thesis: the adults lied, and the children are figuring it out one room at a time.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_074",
+      "start_time": "01:51:19",
+      "end_time": "01:52:39",
+      "location": "Mann's planet, ice cliff",
+      "summary": "Mann confesses he sent the signal out of desperation to be rescued, then cracks Cooper's helmet visor and leaves him to die.",
+      "annotations": [
+        {
+          "timestamp": "01:52:05",
+          "category": "theme",
+          "title": "Nature is not evil. People are.",
+          "body": "Brand said it in the hab pod: nature can be formidable, frightening, indifferent, but not evil. The film is now correcting that claim from the exact opposite direction. Mann's betrayal is the first evil thing anyone does in Interstellar, and it's committed by the man who was supposed to be the best of them \u2014 the bravest explorer, the inspiration of the Lazarus missions. Nolan is making a structural argument: the universe is not your enemy. The universe is weather. The thing you have to watch for is the other human in the suit.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_075",
+      "start_time": "01:52:39",
+      "end_time": "01:54:19",
+      "location": "Cooper farm on Earth",
+      "summary": "Murph confronts Tom about the danger to his family from the dust; Tom refuses to leave and throws her out of the house.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_076",
+      "start_time": "01:54:19",
+      "end_time": "01:55:53",
+      "location": "Mann's planet, ice field",
+      "summary": "Mann justifies his actions to the dying Cooper, citing survival instinct; Cooper's visor is cracked and he's suffocating.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_077",
+      "start_time": "01:55:53",
+      "end_time": "01:57:38",
+      "location": "Mann's planet, ice field / Ranger",
+      "summary": "Mann recites Dylan Thomas as he walks away; Brand and CASE race to rescue Cooper, who is barely alive.",
+      "annotations": [
+        {
+          "timestamp": "01:57:00",
+          "category": "reference",
+          "title": "Dylan Thomas, fourth recitation, spoken by the villain",
+          "body": "Mann walks away from a man he just left to suffocate, reciting \"Do not go gentle.\" This is the fourth time the poem has appeared in the film, and it's the first time the speaker is the person doing the killing. Thomas wrote the villanelle as a plea not to accept death \u2014 and Mann is using it as a self-justification for refusing to accept his own. The poem has been arguing, all movie, for the dignity of rage against the dying of the light. Mann is demonstrating what that rage looks like when it's completely untethered from anyone else's survival. Nolan is turning the film's most beautiful reference against itself in real time.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_078",
+      "start_time": "01:57:38",
+      "end_time": "02:00:02",
+      "location": "Mann's planet, base camp / Ranger in flight",
+      "summary": "Brand and CASE reach Cooper and revive him; they discover Mann's data was fabricated and realize Mann has stolen the Ranger to reach the Endurance.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_079",
+      "start_time": "02:00:02",
+      "end_time": "02:01:45",
+      "location": "Mann's planet, base camp / Ranger / Cooper farm on Earth",
+      "summary": "KIPP's booby trap explodes, killing Romilly; on Earth, Murph sets a fire at Tom's farm to lure him away so Lois and the children can escape.",
+      "annotations": [
+        {
+          "timestamp": "02:00:48",
+          "category": "craft",
+          "title": "Romilly's death is absence again",
+          "body": "KIPP's booby trap takes out Romilly, and the film treats it the way it treated Doyle on Miller's planet \u2014 without a close-up, without a last exchange, inside the chaos of a larger catastrophe. David Gyasi has spent twenty-three years on this ship. He has been Cooper's counterweight for the entire mission. The film gives him an off-screen explosion. Nolan keeps refusing to dramatize deaths the way movies usually dramatize deaths, and by this point in the film the pattern is an argument: in this universe, the deaths you lose to are the ones you never got to mourn.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_080",
+      "start_time": "02:01:45",
+      "end_time": "02:02:38",
+      "location": "Ranger / orbit above Mann's planet / Cooper farm on Earth",
+      "summary": "Cooper and Brand pursue Mann in the second Ranger; on Earth, Murph evacuates Tom's family from the farmhouse.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_081",
+      "start_time": "02:02:38",
+      "end_time": "02:04:44",
+      "location": "Endurance, orbit / Mann's Ranger",
+      "summary": "Mann attempts to dock with the Endurance despite warnings; the autopilot is disabled and he overrides the security lockout.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_082",
+      "start_time": "02:04:44",
+      "end_time": "02:06:44",
+      "location": "Endurance, airlock / orbit",
+      "summary": "Mann opens the imperfectly sealed hatch, causing an explosive decompression that kills him and sends the Endurance spinning out of control.",
+      "annotations": [
+        {
+          "timestamp": "02:06:35",
+          "category": "science",
+          "title": "Why an \"imperfect contact\" actually kills you",
+          "body": "Mann forces a docking with an imperfect seal and opens the inner hatch anyway. The film's physics isn't exaggerating the consequences. In space, atmospheric pressure on one side of a thin seal will find a weakness and evacuate everything on the pressurized side at supersonic velocity the instant the seal fails. The Endurance doesn't explode because the ship is fragile \u2014 it explodes because Mann took the one action every airlock procedure on Earth is specifically designed to prevent. This is the film spending one of its rare physics-horror moments on an entirely human-caused disaster.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_083",
+      "start_time": "02:06:44",
+      "end_time": "02:08:07",
+      "location": "Ranger / Endurance, orbit",
+      "summary": "Cooper assesses the catastrophic damage and pulls back from the spinning Endurance, preparing for an emergency docking attempt.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_084",
+      "start_time": "02:08:07",
+      "end_time": "02:10:49",
+      "location": "Ranger / Endurance, spinning docking sequence",
+      "summary": "Cooper matches the Endurance's 68 RPM spin in a desperate manual docking maneuver, declaring 'It's not possible \u2014 no, it's necessary.'",
+      "annotations": [
+        {
+          "timestamp": "02:08:19",
+          "category": "theme",
+          "title": "\"It's not possible.\" \"No, it's necessary.\"",
+          "body": "This is Cooper's thesis statement as a pilot. Brand says the docking maneuver \u2014 matching 68 RPM manually on a spinning ship about to burn up in atmosphere \u2014 is impossible. Cooper corrects her: it's not possible, it's necessary. The distinction is the entire difference between Cooper's philosophy and Mann's. Mann believes humans act from survival instinct; Cooper believes humans act from what the situation requires, whether or not the situation leaves room for it. \"Necessary\" is a harder word than \"possible\" \u2014 it doesn't care about odds. Every reckless thing Cooper does in the rest of the film is him choosing this word again.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "02:08:14",
+          "category": "production",
+          "title": "The 68 RPM docking was built as a practical spin",
+          "body": "Nolan shot the docking sequence by actually spinning a practical Endurance miniature on a motion-control rig and flying a Ranger model toward it with matched counter-rotation. The cockpit interiors were shot on a gimbal-mounted set that physically rolled the actors, not just the frame around them. Hoyte van Hoytema's retooled hand-held IMAX camera is doing the interior work \u2014 the reason the scene feels like you're about to lose your lunch is because the camera operator was being rotated with McConaughey and Hathaway in the shot. The G-forces on your eye are choreographed by gravity, not software.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_085",
+      "start_time": "02:10:49",
+      "end_time": "02:11:28",
+      "location": "Endurance, cockpit",
+      "summary": "Cooper fires retro thrusters and main engines to stabilize the Endurance and push it out of orbit.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_086",
+      "start_time": "01:11:28",
+      "end_time": "02:12:31",
+      "location": "Endurance, cockpit",
+      "summary": "Cooper and Brand realize they're slipping toward Gargantua's gravitational pull; Cooper lets the Endurance drift to conserve fuel.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_087",
+      "start_time": "02:12:31",
+      "end_time": "02:14:11",
+      "location": "Endurance, interior",
+      "summary": "TARS reports the damage: navigation destroyed, not enough life support for Earth, but enough fuel for a slingshot around Gargantua to reach Edmunds' planet.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_088",
+      "start_time": "02:14:11",
+      "end_time": "02:15:21",
+      "location": "Endurance, briefing area",
+      "summary": "Cooper reveals the plan to shed TARS and himself into Gargantua to lighten the ship, allowing Brand to reach Edmunds' planet with Plan B.",
+      "annotations": [
+        {
+          "timestamp": "02:14:19",
+          "category": "science",
+          "title": "Newton's third law is the actual plot",
+          "body": "Cooper says it out loud: \"Newton's third law. The only way humans have ever figured out of getting somewhere is to leave something behind.\" That's not a metaphor, it's propulsion. To accelerate forward, you throw mass backward \u2014 which is how every rocket engine in human history works, and it's how the slingshot around Gargantua will work here. TARS detaching into the black hole isn't a sacrifice dressed up as physics. It is physics. The film is being literal about the thing every parent-child separation in it has been gesturing at: you move forward by letting something go.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "02:14:27",
+          "category": "theme",
+          "title": "\"You don't have to ask him to do anything\"",
+          "body": "Cooper's line about TARS \u2014 he's a robot, so you don't have to ask him \u2014 is the scene saying the wrong thing on purpose. The film has spent two hours establishing TARS as a character with a dial for humor and a dial for honesty and a long, dry friendship with Cooper. The idea that TARS is just a machine has been false for a while. Watch Brand's reaction. She calls Cooper an asshole, and Cooper shrugs. He is using the \"he's just a machine\" framing to make it easier to send a friend into a black hole. This is how people ask other people for the unaskable.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_089",
+      "start_time": "02:15:21",
+      "end_time": "02:16:52",
+      "location": "Endurance / Lander / Ranger, Gargantua slingshot",
+      "summary": "The crew executes the slingshot maneuver around Gargantua, firing all engines; TARS detaches in Lander 1 and falls toward the black hole.",
+      "annotations": [
+        {
+          "timestamp": "02:16:21",
+          "category": "science",
+          "title": "51 years gone in a single maneuver",
+          "body": "The slingshot around Gargantua costs the crew 51 years of Earth time. That's what Cooper means when he says \"this little maneuver's gonna cost us 51 years.\" The number isn't arbitrary \u2014 at the speeds required to convert orbital energy into escape velocity near a supermassive black hole's horizon, relativistic time dilation becomes the dominant cost of the approach. The math is Thorne's, and the line is the film saying out loud, one last time, that in this movie the fuel you burn isn't measured in tons, it's measured in birthdays.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_090",
+      "start_time": "02:16:52",
+      "end_time": "02:17:53",
+      "location": "Ranger 2 / Endurance",
+      "summary": "Cooper detaches Ranger 2 against Brand's protests, sacrificing himself to give her enough momentum to escape; he says goodbye.",
+      "annotations": [
+        {
+          "timestamp": "02:17:11",
+          "category": "theme",
+          "title": "Cooper detaches himself as a lie he already told",
+          "body": "Cooper doesn't announce the self-sacrifice. He sets up the maneuver with Brand believing they'll both escape, then triggers his own detach without warning. \"We agreed, Amelia. Ninety percent.\" \u2014 that's a callback to TARS's honesty setting from the hab pod, and Cooper is specifically invoking the ten-percent of honesty he was allowed to withhold. He built a lie about shared survival so Brand would accept the maneuver, and now he's using the word \"honesty\" to confess the lie in the act of committing it. This is the film's most layered goodbye, and it's hidden inside a callback to a joke about robots.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_091",
+      "start_time": "02:17:53",
+      "end_time": "02:20:01",
+      "location": "Ranger 2, falling into Gargantua",
+      "summary": "Cooper descends past the event horizon, narrating what he sees \u2014 flashes of light and darkness, loss of control \u2014 before ejecting from the disintegrating Ranger.",
+      "annotations": [
+        {
+          "timestamp": "02:18:13",
+          "category": "science",
+          "title": "What crossing an event horizon actually looks like",
+          "body": "Cooper narrates his descent in flashes \u2014 lightness, darkness, loss of control, computer failure. That phenomenology is not Hollywood. An observer falling into a spinning Kerr black hole would see exactly this: the universe behind them blue-shifted into a collapsing point, the stars distorting as gravitational lensing warps every light ray in the visible field, and the instruments failing as the local frame of reference becomes unphysical to talk about. Kip Thorne's DNGR software \u2014 the renderer Double Negative built for the film \u2014 was specifically written to simulate this view, and two academic papers were published on the results. What Cooper sees is what a physicist would expect to see.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_092",
+      "start_time": "02:20:01",
+      "end_time": "02:22:30",
+      "location": "The Tesseract (inside Gargantua)",
+      "summary": "Cooper finds himself in a vast multidimensional space behind Murph's bookshelf, seeing infinite moments of her bedroom across time.",
+      "annotations": [
+        {
+          "timestamp": "02:20:01",
+          "category": "reference",
+          "title": "The tesseract is 2001's bedroom, redesigned",
+          "body": "Stanley Kubrick ended 2001: A Space Odyssey with Bowman finding himself in an impossible neoclassical bedroom where he watched older and older versions of himself. Nolan is doing the exact same move, with a specific twist: instead of one bedroom, Cooper is inside infinite copies of Murph's childhood bedroom arrayed as a four-dimensional volume. Kubrick kept his bedroom mysterious; Nolan wants his decoded. The tesseract is Nolan saying the old masterpiece was right that the gate is a room, and also that the room is about a parent and a child, not an astronaut and an alien. It's the most specific and most reverent quotation in the film.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "02:20:43",
+          "category": "science",
+          "title": "What a four-dimensional space would look like from the inside",
+          "body": "The visualization of the tesseract is built from a real problem: how do you show a three-dimensional being experiencing a space that treats time as a physical axis? Thorne's answer in the research notes for the film was that time would appear as a direction you could walk \u2014 every moment of Murph's bedroom visible as a slice you could approach. The infinite repeating library structure is a literal attempt to render what five-dimensional beings would give a three-dimensional visitor as a user interface. This is the film's most speculative sequence and also the one whose geometry was most carefully worked out beforehand.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_093",
+      "start_time": "02:22:30",
+      "end_time": "02:24:18",
+      "location": "The Tesseract / Murph's bedroom (past)",
+      "summary": "Cooper realizes he is the ghost; he desperately pushes books off the shelf and encodes 'STAY' in Morse code, trying to stop his past self from leaving.",
+      "annotations": [
+        {
+          "timestamp": "02:23:41",
+          "category": "theme",
+          "title": "Cooper is the ghost, and he's the one sending STAY",
+          "body": "This is the reveal the film has been building every clue toward from the first scene. The dust patterns, the knocked-over books, the word STAY in binary \u2014 all of it was Cooper, pushing books off the shelf from the other side of the universe, trying to stop his own past self from leaving his daughter. Every time the film called it a ghost, the film was telling the truth. The physics is coherent: a future version of Cooper has access to a four-dimensional volume that includes his own past, and the only force he can exert through that volume is gravity, which is exactly what the ghost was doing. The strangest move of the film \u2014 being the one that tells you the ghost story was real \u2014 is also the one the setup has fully earned.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "02:25:44",
+          "category": "craft",
+          "title": "\"Don't let me leave, Murph!\"",
+          "body": "Cooper watches his past self drive away from the farmhouse and breaks completely, screaming at Murph to stop him, at himself to stop leaving. The scene is almost unwatchable, and it's deliberately shot that way \u2014 McConaughey is crying in a space that doesn't physically exist, begging a version of his daughter who can't hear him, trying to rewrite a decision he made because he loved her. Nolan shoots it as a man failing to save himself from the choice that broke his family. The film's argument, here at its emotional limit: love is a force strong enough to reach across dimensions, and it is still not strong enough to stop you from leaving.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_094",
+      "start_time": "02:24:18",
+      "end_time": "02:26:21",
+      "location": "The Tesseract / Murph's bedroom (past)",
+      "summary": "Cooper watches his past self leave despite the message; he breaks down, screaming for Murph not to let him go, then accepts he was always the ghost.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_095",
+      "start_time": "02:26:21",
+      "end_time": "02:28:00",
+      "location": "The Tesseract",
+      "summary": "TARS contacts Cooper from within the black hole; they realize the five-dimensional beings constructed this space so Cooper can communicate through gravity.",
+      "annotations": [
+        {
+          "timestamp": "02:27:29",
+          "category": "science",
+          "title": "Gravity is the only force that can cross the walls",
+          "body": "TARS confirms what Brand proposed on Miller's planet. In the film's physics, gravity is the single interaction that operates across dimensions because gravity is the only fundamental force that \"leaks\" into dimensions we can't perceive. Electromagnetism, the strong force, the weak force \u2014 all of them are confined to our three spatial dimensions. Gravity, by virtue of being so comparatively weak in the dimensions we can measure, gets treated in some theories as a force whose strength is being diluted across extra dimensions. Cooper pushing books off a shelf from inside a black hole is, in the film's logic, the only possible way to touch the past.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_096",
+      "start_time": "02:28:00",
+      "end_time": "02:29:56",
+      "location": "The Tesseract / Murph's bedroom (past)",
+      "summary": "Cooper realizes he brought himself here and that 'they' chose Murph to save the world; he sends the NASA coordinates in binary through gravity to his past self.",
+      "annotations": [
+        {
+          "timestamp": "02:28:44",
+          "category": "theme",
+          "title": "\"We brought ourselves\"",
+          "body": "Cooper finally corrects a mistake the whole film has been making. There is no \"them.\" The beings who placed the wormhole, who constructed the tesseract, who chose Murph \u2014 all of it was humanity, looking back through time to save itself at the moment it almost died. This is Interstellar's actual theology: there is no external rescuer, no benevolent alien intelligence, no providence. There is only the species loving itself across a gap of millennia. The miracle of the film is that the future is willing to do this, and the cost is that the present had to produce the future that would.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_097",
+      "start_time": "02:29:56",
+      "end_time": "02:32:14",
+      "location": "The Tesseract / Murph's bedroom (past and present)",
+      "summary": "Cooper encodes TARS's quantum data into the second hand of the watch he gave Murph, transmitting it across time through gravity and love.",
+      "annotations": [
+        {
+          "timestamp": "02:30:55",
+          "category": "craft",
+          "title": "The watch finally does its job",
+          "body": "Cooper gave Murph a matching watch an hour and forty minutes ago of screen time, and two hours of dialogue about time dilation, and the watch was a throwaway gesture of paternal sentiment. Now Nolan reveals the watch was load-bearing. The second hand is the delivery vector for the quantum data TARS pulled out of the singularity, encoded in Morse by Cooper pushing gravitational pulses into a physical object he already knew his daughter would be holding. The entire closed-loop architecture of the film \u2014 the ghost, the watch, the dust patterns, the coordinates \u2014 is all built around this one moment of Cooper realizing he already shipped the delivery system twenty-three years ago.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_098",
+      "start_time": "02:32:14",
+      "end_time": "02:33:25",
+      "location": "Cooper farm on Earth, Murph's bedroom / NASA facility",
+      "summary": "Adult Murph returns to her childhood room, picks up the watch, and realizes the second hand is encoding data \u2014 she cries 'Eureka!' and solves the gravity equation.",
+      "annotations": [
+        {
+          "timestamp": "02:33:06",
+          "category": "reference",
+          "title": "\"Eureka!\"",
+          "body": "Murph shouts it from the steps of the NASA building and calls it traditional. Eureka is Greek for \"I have found it\" \u2014 the word Archimedes reportedly shouted in the third century BC when he realized, stepping into a bathtub, that displaced water was the key to measuring irregular volumes. It's the oldest scientific celebration on record, and Nolan puts it in a woman's mouth at the exact moment she solves the problem Archimedes's descendants have been working on for a hundred years: how to reconcile relativity with quantum mechanics. The word connects Murph to a two-thousand-year-old line of people who figured things out in unreasonable rooms.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_099",
+      "start_time": "02:33:25",
+      "end_time": "02:35:17",
+      "location": "The Tesseract",
+      "summary": "Cooper senses the tesseract closing; he tells TARS that 'they' are future humans, and the structure collapses around him.",
+      "annotations": [
+        {
+          "timestamp": "02:33:43",
+          "category": "theme",
+          "title": "\"They're us\"",
+          "body": "Cooper says it out loud: the bulk beings are not aliens. They're humans, far enough in the future to have evolved access to higher dimensions, reaching back to guarantee their own existence. This is an extremely specific theological claim for a mainstream film to make. There is no god in Interstellar. There is no saving intelligence from elsewhere. There is only the species, looking at itself across a span it can barely comprehend, and choosing to help. The entire cosmology of the movie is humanism at the widest possible scale \u2014 the only force strong enough to save you is a later version of you.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_100",
+      "start_time": "02:35:17",
+      "end_time": "02:36:16",
+      "location": "Cooper Station, hospital room",
+      "summary": "Cooper wakes in a hospital bed; a doctor tells him he was found by Rangers near Saturn with minutes of oxygen left.",
+      "annotations": [
+        {
+          "timestamp": "02:35:27",
+          "category": "craft",
+          "title": "The wake-up is an epilogue disguised as a reveal",
+          "body": "Nolan chooses to land the film not in the tesseract, not in the black hole, not in the miracle of Murph solving the equation \u2014 but in a quiet hospital room where a nurse tells Cooper he's 124 years old and was found with minutes of oxygen left. It's the most deflating possible cut, and it's deliberate. The film wants you to land in an ordinary room on an ordinary day because the extraordinary thing \u2014 the save \u2014 is already done. Everything from here on is the film checking in on the cost.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_101",
+      "start_time": "02:36:16",
+      "end_time": "02:37:12",
+      "location": "Cooper Station, hospital room",
+      "summary": "Cooper learns he is on Cooper Station orbiting Saturn, named after his daughter Murphy Cooper, and that she is coming to see him.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_102",
+      "start_time": "02:37:12",
+      "end_time": "02:39:12",
+      "location": "Cooper Station, reconstructed farmhouse",
+      "summary": "Cooper is shown a recreation of his farmhouse; he reactivates TARS and adjusts his settings, feeling displaced in this simulated past.",
+      "annotations": [
+        {
+          "timestamp": "02:39:31",
+          "category": "craft",
+          "title": "The farmhouse is a museum, and Cooper hates it",
+          "body": "Nolan shows Cooper the reconstructed farmhouse and has him refuse to stay in it. \"I don't care much for this pretending we're back where we started.\" The line is the film quietly rebuking a different movie \u2014 the one where the hero comes home at the end and everything is the way he left it. Interstellar refuses that closure. Cooper doesn't belong in a recreation of the place he left. He belongs on the next ship out. The final act is Nolan arguing that the point of leaving Earth was never to come back.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_103",
+      "start_time": "02:39:12",
+      "end_time": "02:41:05",
+      "location": "Cooper Station, hospital room",
+      "summary": "Cooper reunites with the elderly Murph, now surrounded by her family; she confirms she always knew he was the ghost and that he kept his promise.",
+      "annotations": [
+        {
+          "timestamp": "02:41:29",
+          "category": "theme",
+          "title": "\"No parent should watch their own child die\"",
+          "body": "Ellen Burstyn's elderly Murph sends Cooper away from her deathbed. The line inverts the entire weight of the film. Cooper spent the whole movie trying to be a parent reaching across time to his daughter, and now his daughter is the older one, sending him away because she can't bear to make him sit through the thing parents normally sit through. The relativity that cost him her childhood has given her permission to give him his life back. This is the single most emotionally strange exchange in the film, and it works because neither actor plays it as a twist.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "02:40:47",
+          "category": "craft",
+          "title": "\"I knew you'd come back\"",
+          "body": "Murph tells Cooper she always knew he was the ghost, and nobody believed her. That's the through-line of the entire film ending quietly in a hospital room. The ten-year-old who counted dust patterns on her bedroom floor was the only person in the movie who read the situation correctly from the beginning. Everyone else \u2014 her teachers, her brother, Professor Brand, Cooper himself \u2014 dismissed her. The film's payoff is not that Cooper saved the world. It's that Murph was right about the ghost, and she is the one who gets to say so.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_104",
+      "start_time": "02:41:05",
+      "end_time": "02:43:40",
+      "location": "Cooper Station / Edmunds' planet",
+      "summary": "Murph tells Cooper to go find Brand; he steals a ship with TARS, while Brand is shown alone on Edmunds' planet, setting up camp by the light of a new sun.",
+      "annotations": [
+        {
+          "timestamp": "02:42:58",
+          "category": "craft",
+          "title": "Brand alone, in the other movie",
+          "body": "The film ends by cutting away from Cooper entirely and showing Brand on Edmunds' planet, helmet off, setting up camp by the light of a new sun. No dialogue. No score cue punctuating arrival. Just a woman on a world that might be home, beginning. This is Nolan telling you there is another movie that could have been made from these same characters \u2014 the Plan B movie, where the love argument won and the mission went the other way. By ending on Brand instead of Cooper, the film refuses to pick. Both readings of the \"follow your heart\" scene are vindicated. She was right to want to come here; he was right to send her.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "02:41:49",
+          "category": "theme",
+          "title": "The ending is the film refusing the ending you expected",
+          "body": "Cooper reunites with his daughter for about ninety seconds of screen time and then leaves to go find Brand. No extended farewell, no last speech, no catharsis. Nolan refuses to give you the long goodbye. The film's whole second half has been about the impossibility of going back \u2014 you cannot reconstruct a family that relativity has already spent \u2014 so the ending has to honor that impossibility. Cooper goes looking for the person who's still in the future he was promised. Home, in this movie, is never behind you.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    }
+  ]
+}

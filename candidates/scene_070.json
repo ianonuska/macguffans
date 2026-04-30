@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_070",
+  "candidates": {
+    "history": [
+      {
+        "timestamp": "01:45:31",
+        "category": "history",
+        "title": "Murph's ghost echoes real Dust Bowl testimony",
+        "body": "The elderly interview subjects who appear throughout the film aren't actors \u2014 they're real people from Ken Burns's 2012 documentary The Dust Bowl, recounting their childhood memories of 1930s dust storms. Nolan got permission from Burns and producer Dayton Duncan to splice their testimony into his fictional future. The effect is quietly devastating: it makes the film's apocalypse feel like something that already happened, because in a sense it did. The people on screen really did set plates upside-down and breathe through strips of sheet. Murph's conviction that the answer is 'back there, in that room' gains weight from this \u2014 the film keeps insisting that the past isn't just prologue, it's still speaking.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:44:16",
+        "category": "history",
+        "title": "Plan A's lie mirrors real NASA defunding",
+        "body": "Jonathan Nolan wrote the script partly out of frustration with the end of the Space Shuttle program in 2011 and NASA's inability to fund a crewed Mars mission. The revelation that Plan A was always a lie \u2014 that the government kept people building stations it knew would never launch \u2014 is the film's darkest reflection of real history. Nolan is arguing that what happened to NASA after Apollo wasn't just budget cuts; it was a society collectively deciding to stop looking up. The school scene earlier rewrote the moon landings as propaganda. Here, Murph discovers the inverse: the promise of salvation through space was the propaganda.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "01:46:00",
+        "category": "history",
+        "title": "The Irish potato famine parallel is deliberate",
+        "body": "Earlier, Professor Brand compared the corn blight to 'the potatoes in Ireland and the wheat in the Dust Bowl.' That's not throwaway dialogue \u2014 it's a specific historical thesis. The Irish Famine of the 1840s killed roughly a million people not because potatoes failed, but because an entire agricultural system depended on a single crop. The Dust Bowl of the 1930s destroyed topsoil because settlers plowed up native grassland that had held the soil in place for millennia. In both cases, the catastrophe was human-made monoculture meeting natural vulnerability. The film's Earth is the third iteration of that pattern: corn is the last crop standing, and Murph is now watching the pattern complete itself.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:45:46",
+        "category": "history",
+        "title": "Murph's ghost intuition as scientific method",
+        "body": "Murph's insistence that the 'ghost' felt like a person trying to communicate, and that the answer is in her childhood room, inverts a real historical pattern. During the Dust Bowl, superstition and folk explanations flourished as science failed to prevent the crisis \u2014 people prayed for rain, blamed divine punishment, or simply fled. Nolan's film argues the opposite: Murph's seemingly irrational faith in her ghost is actually the most rigorous scientific thinking in the movie. She recorded data, identified patterns, and refused to abandon an anomaly that didn't fit existing models. The film is making a case that the instinct to explore the unknown \u2014 the thing the school tried to stamp out of her \u2014 is what saves civilizations.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "production": [],
+    "craft": [],
+    "theme": []
+  }
+}

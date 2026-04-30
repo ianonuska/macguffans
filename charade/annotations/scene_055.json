@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_055",
+  "annotations": [
+    {
+      "timestamp": "01:52:33",
+      "category": "theme",
+      "title": "Fourth name reveal — Brian Cruikshank",
+      "body": "Reggie walks into the Treasury Department office expecting a stranger and finds Adam already sitting behind the desk. Fourth name reveal: Brian Cruikshank. He's not a thief, he's a U.S. Treasury agent. The structural punchline of the entire film is that the man you've been told to mistrust four times has been a federal employee all along, and the sweet truth is the version that none of the previous lies prepared you for. The script has used the four-name structure to defer the most ordinary possible answer.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:52:53",
+      "category": "craft",
+      "title": "Reggie still doesn't believe him",
+      "body": "Watch the script's cleverness here. Reggie has been lied to so many times that even when the man finally tells her the truth, she demands proof. 'Not until you prove to me that you're really Brian Cruikshank.' Stone refuses to let the four-name gag resolve cleanly — even the fourth name has to fight for credibility. The entire film has been training her, and the audience, to assume the next reveal is also a lie. The marriage proposal is offered as the only available proof of identity ('I wouldn't lie on a license'), which is the screenplay's way of admitting that nothing else can be trusted.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:53:10",
+      "category": "theme",
+      "title": "I hope we have a lot of boys",
+      "body": "Reggie's last line is 'Oh, I love you, Adam, Alex, Peter, Brian, whatever your name is. I hope we have a lot of boys. We can name them all after you.' It's the perfect closing punchline of the four-name structure: the only way to use all four names without lying is to give them to four different children. Cary Grant's reply — 'Well, before we start that, may I have the stamps?' — is the line Peter Stone said in his Criterion commentary was his 'best closing line,' the one Mancini's score had originally swelled over. He finally gets to deliver it.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

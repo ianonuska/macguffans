@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_014",
+  "annotations": [
+    {
+      "timestamp": "00:19:30",
+      "category": "production",
+      "title": "How the screen-entry was actually built",
+      "body": "There is no optical effect here. Keaton built a stage on a soundstage with a giant black cut-out where the screen would be, plus replica front-row seats and an orchestra pit, and lit the stage so a real performance behind it would read on camera as a projected film. He told Kevin Brownlow: \"We built a stage with a big black cut-out screen. Then we built the front-row seats and orchestra pit. We lit the stage so it looked like a motion picture being projected onto a screen.\" The most famous trick in the film is set design and lighting, not optical magic. Keaton always preferred the practical solution.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:19:45",
+      "category": "theme",
+      "title": "The film throws him out",
+      "body": "The Boy walks into his fantasy and the characters in the fantasy IMMEDIATELY grab him and throw him back out. Three times. This is one of the strangest claims a 1924 comedy ever makes about movies — that the wish-fulfillment you bring to the screen actively resists you, that you're not welcome inside the picture you came to lose yourself in. Keaton is anticipating about forty years of psychoanalytic film theory and turning it into a sight gag.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

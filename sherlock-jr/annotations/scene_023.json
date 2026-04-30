@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_023",
+  "annotations": [
+    {
+      "timestamp": "00:30:55",
+      "category": "production",
+      "title": "A trick Keaton carried for forty years",
+      "body": "The suitcase vanish is a vaudeville gag from his father Joe Keaton's act — trap door under the case, an actor lying horizontally below with rigged clothing creating the illusion of a continuous body. Keaton performed it again on the Ed Sullivan Show in 1957 and STILL refused to publicly explain it. He kept the method to himself for the rest of his life because it belonged to a tradition of stage magic that predated film and that he respected enough not to expose. The gag is older than cinema.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:31:00",
+      "category": "theme",
+      "title": "Diving back into a contained space",
+      "body": "Read the suitcase as the screen. The Boy began the dream by diving head-first INTO the projected film. Now he's diving head-first into another small contained rectangle and disappearing through it. The film keeps repeating the same gesture — a body crossing the edge of a frame into a space that shouldn't be able to hold it. Cinema as the suitcase trick the projectionist has been performing on himself every night.",
+      "spoiler_safe": true,
+      "confidence": "low"
+    }
+  ]
+}

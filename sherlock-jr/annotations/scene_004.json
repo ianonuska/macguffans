@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_004",
+  "annotations": [
+    {
+      "timestamp": "00:04:35",
+      "category": "craft",
+      "title": "The plant for the entire frame-up",
+      "body": "Watch carefully — that pencil stroke is going to convict him in eight minutes. Keaton is planting a piece of evidence in his own film with no narration and no close-up to underline it. He's trusting you to remember the price, the alteration, and the shape of the box. The whole frame-up that gets him banished works only because you saw him commit this tiny piece of fraud first.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:04:35",
+      "category": "production",
+      "title": "Pantomime where most filmmakers would write dialogue",
+      "body": "Most 1924 directors would put an intertitle here — \"I'll just change this to four dollars...\" Keaton refuses. Chris Edwards in his Silent Volume essay notes that the entire candy-shop scene is performed in complete pantomime, and that nothing about it is unclear. This is Keaton's working method: if the gesture is good enough you don't need the word, and if you don't need the word you shouldn't write it.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

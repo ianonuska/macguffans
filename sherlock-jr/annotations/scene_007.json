@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_007",
+  "annotations": [
+    {
+      "timestamp": "00:08:50",
+      "category": "craft",
+      "title": "The frame-up is built out of arithmetic",
+      "body": "Watch the math: $4 watch pawned, $3 candy bought, $1 in change, ticket marked $4. The whole frame-up is conveyed in sums you do in your head while watching a wordless action sequence. Keaton's writers — Clyde Bruckman, Jean Havez, and Joe Mitchell — were building plot machines this dense for him five days a week at his house. The candy box and the pawn ticket bear the same price for one reason, and that reason is going to land on the Boy's coat in two minutes.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

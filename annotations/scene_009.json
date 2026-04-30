@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_009",
+  "annotations": [
+    {
+      "timestamp": "00:11:50",
+      "category": "history",
+      "title": "The moon-landing lie is inverted from real conspiracy theories",
+      "body": "The school is teaching kids that the Apollo missions were a Soviet-bankrupting hoax. That is, word for word, the real conspiracy theory that a significant minority of Americans actually believe. Nolan takes it, inverts it, and makes it state curriculum. The joke is that in this future, the lie about Apollo has become official policy — not because the state is evil, but because a civilization that has given up on space exploration can't psychologically afford to remember that Apollo happened. Cooper calling it out is the most pointedly political moment in the whole film.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:12:27",
+      "category": "theme",
+      "title": "The MRI is the better rebuttal than the rocket",
+      "body": "Watch what Cooper does in the argument. He doesn't defend Apollo on its own merits — doesn't invoke the Saturn V, the science, the first-human-on-another-body-in-the-solar-system moment. He defends it through his dead wife's MRI. Because the teachers have framed technology as \"useful food\" versus \"useless rockets,\" Cooper has to show that the \"useless\" technology stack is the one that finds cysts in brains. The film is arguing, in Cooper's voice, that you can't sort technology into useful and useless after the fact — you don't know which branch of the tree saves which grandchild.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_088",
+  "annotations": [
+    {
+      "timestamp": "02:14:19",
+      "category": "science",
+      "title": "Newton's third law is the actual plot",
+      "body": "Cooper says it out loud: \"Newton's third law. The only way humans have ever figured out of getting somewhere is to leave something behind.\" That's not a metaphor, it's propulsion. To accelerate forward, you throw mass backward — which is how every rocket engine in human history works, and it's how the slingshot around Gargantua will work here. TARS detaching into the black hole isn't a sacrifice dressed up as physics. It is physics. The film is being literal about the thing every parent-child separation in it has been gesturing at: you move forward by letting something go.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "02:14:27",
+      "category": "theme",
+      "title": "\"You don't have to ask him to do anything\"",
+      "body": "Cooper's line about TARS — he's a robot, so you don't have to ask him — is the scene saying the wrong thing on purpose. The film has spent two hours establishing TARS as a character with a dial for humor and a dial for honesty and a long, dry friendship with Cooper. The idea that TARS is just a machine has been false for a while. Watch Brand's reaction. She calls Cooper an asshole, and Cooper shrugs. He is using the \"he's just a machine\" framing to make it easier to send a friend into a black hole. This is how people ask other people for the unaskable.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

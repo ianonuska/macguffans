@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_017",
+  "annotations": [
+    {
+      "timestamp": "00:34:11",
+      "category": "theme",
+      "title": "The most-quoted line in the film",
+      "body": "'Do you know what's wrong with you?' / 'No. What?' / 'Nothing.' This is the line every Charade fan remembers, and the structural joke is that the punchline is nothing — Peter is delivering a romantic compliment in the form of a non-answer. The audience expects a setup-and-punchline rhythm and gets a setup-and-deflation. Hepburn's reaction is the actual punchline. Stone wrote this and Grant performed it knowing it was the load-bearing romantic beat of the entire movie.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:33:45",
+      "category": "production",
+      "title": "Age-gap dialogue, openly aired",
+      "body": "Listen to the lines around the famous beat. Grant says 'I don't bite, you know — unless it's called for.' Reggie says 'Stop treating me like a child.' Grant: 'Then stop behaving like one.' Grant: 'I could already be arrested for transporting a minor above the first floor.' Stone is putting the 25-year age gap directly on the surface of every romantic exchange — an explicit Grant request, designed to disarm what would otherwise feel like a 1950s creep dynamic. The romance only works because the script never pretends the gap doesn't exist.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

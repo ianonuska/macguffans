@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_084",
+  "annotations": [
+    {
+      "timestamp": "02:08:19",
+      "category": "theme",
+      "title": "\"It's not possible.\" \"No, it's necessary.\"",
+      "body": "This is Cooper's thesis statement as a pilot. Brand says the docking maneuver — matching 68 RPM manually on a spinning ship about to burn up in atmosphere — is impossible. Cooper corrects her: it's not possible, it's necessary. The distinction is the entire difference between Cooper's philosophy and Mann's. Mann believes humans act from survival instinct; Cooper believes humans act from what the situation requires, whether or not the situation leaves room for it. \"Necessary\" is a harder word than \"possible\" — it doesn't care about odds. Every reckless thing Cooper does in the rest of the film is him choosing this word again.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "02:08:14",
+      "category": "production",
+      "title": "The 68 RPM docking was built as a practical spin",
+      "body": "Nolan shot the docking sequence by actually spinning a practical Endurance miniature on a motion-control rig and flying a Ranger model toward it with matched counter-rotation. The cockpit interiors were shot on a gimbal-mounted set that physically rolled the actors, not just the frame around them. Hoyte van Hoytema's retooled hand-held IMAX camera is doing the interior work — the reason the scene feels like you're about to lose your lunch is because the camera operator was being rotated with McConaughey and Hathaway in the shot. The G-forces on your eye are choreographed by gravity, not software.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

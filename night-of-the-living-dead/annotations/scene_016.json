@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_016",
+  "annotations": [
+    {
+      "timestamp": "00:31:12",
+      "category": "theme",
+      "title": "Harry Cooper's first line is a refusal of comfort",
+      "body": "Harry comes up out of the basement and the first thing he says to Barbra is 'Your brother is dead.' His second move is to assert authority over Ben. The film is staging its central political conflict as a doorway moment: the panicked white patriarch who has been hiding in the basement while Ben fortified the house alone now insists on running the operation. The structural punchline of the first act is that Harry has been there the whole time and did nothing. Robin Wood's reading of the entire film starts here.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:31:30",
+      "category": "production",
+      "title": "Karl Hardman is playing the producer he is",
+      "body": "Harry Cooper is played by Karl Hardman, who is also the film's co-producer, sound mixer, score editor, and the man whose Pittsburgh studio Hardman Associates housed the basement set and the broadcast inserts. Hardman is one of the four co-authors of the film, playing the character the film is going to spend ninety minutes refusing to side with. The producer is on screen in the role of the panicked patriarch, and the production knows it.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

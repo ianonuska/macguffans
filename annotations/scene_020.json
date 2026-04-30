@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_020",
+  "annotations": [
+    {
+      "timestamp": "00:29:32",
+      "category": "science",
+      "title": "\"The last people to starve will be the first to suffocate\"",
+      "body": "Brand's framing is the film's neatest horror image, and it's also the piece of science Kip Thorne himself flagged as aggressive. The blight, as the film describes it, consumes nitrogen and depletes atmospheric oxygen. The astrobiologist David Grinspoon pointed out that even a voracious blight would take millions of years to measurably tilt Earth's 80-percent nitrogen atmosphere. Thorne accepted a handful of concessions like this because the story needed a time pressure, and \"the air is becoming unbreathable\" is a much better ticking clock than \"the soil quality is dropping.\" The science is doing narrative work here, not the other way around.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

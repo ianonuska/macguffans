@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_013",
+  "annotations": [
+    {
+      "timestamp": "00:24:30",
+      "category": "production",
+      "title": "The rifles in the film are mostly real",
+      "body": "Hunting rifles in Night of the Living Dead were almost all owned by the men carrying them. This was an Image Ten cost decision and a Pittsburgh-area cultural fact: people owned hunting rifles. The dawn posse at the end of the film is also armed with their actual guns. The film is moving real period firearms around real Butler County locations because that was the cheapest way to do it, and the realism of the gear is doing some of the documentary work.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

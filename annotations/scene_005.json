@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_005",
+  "annotations": [
+    {
+      "timestamp": "00:06:05",
+      "category": "reference",
+      "title": "Cooper's Murphy's Law is not Murphy's Law",
+      "body": "Cooper is romanticizing the wrong version. The actual Murphy's Law was coined by USAF Captain Edward A. Murphy Jr. during 1948 rocket sled tests as a safety-engineering principle: if there are multiple ways to do something and one will cause catastrophe, someone will do it that way, so design against the possibility. The pessimistic pop version — \"anything that can go wrong will go wrong\" — got popularized later. Cooper's \"whatever can happen will happen\" is actually closer to an 1866 line from the mathematician Augustus De Morgan. And Cooper gives it a twist nobody else does: he frames it as hope. His daughter is named after the proposition that the universe contains possibilities, not catastrophes. The whole movie is trying to earn that reading.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

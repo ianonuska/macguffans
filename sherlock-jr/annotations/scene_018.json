@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_018",
+  "annotations": [
+    {
+      "timestamp": "00:24:10",
+      "category": "craft",
+      "title": "The glass-switch is one take",
+      "body": "Watch where the camera doesn't go: there's no insert of the hands, no close-up of the switch, no reaction shot of the Villain noticing too late. Keaton stages the entire poison gag in a single wide and trusts you to track both glasses with your eyes the whole time. Sherlock is unflappable, the camera is unflappable, only the Villain panics — and the panic is what's funny. Cutting to the switch would tell the audience what Sherlock is doing; not cutting tells the audience that Sherlock has already done it.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "00:24:30",
+      "category": "theme",
+      "title": "Sherlock can't be touched",
+      "body": "Three assassination attempts are about to fail in a row, and the failure is the wish. The Boy isn't dreaming of cleverness — he's dreaming of INVULNERABILITY, of being the man whose stupidity can't hurt him. In the real world he just got framed for theft and banished. In the dream the world bends so that nothing can land on him. That's what fantasy in this film is for: not winning, but not being touched.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

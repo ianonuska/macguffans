@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_026",
+  "annotations": [
+    {
+      "timestamp": "00:38:04",
+      "category": "theme",
+      "title": "\"Once you're a parent, you're the ghost of your children's future\"",
+      "body": "Cooper says this trying to be profound, and it's a nice line, but the film is doing something with it that goes past metaphor. He is telling Murph he cannot be her ghost because he has to exist in the world. The problem is that in this film, being a parent and being a ghost are not different things — they're the same job at different scales of time. Cooper hasn't figured out yet that \"the ghost of your children's future\" is a literal job description. He thinks he's giving a speech. He's actually reading his own resume.",
+      "spoiler_safe": false,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "00:38:56",
+      "category": "craft",
+      "title": "STAY is planted where you won't hear it",
+      "body": "Murph tells Cooper she has decoded the ghost's message: it says \"Stay.\" Cooper refuses to listen. The scene is shot and played as a child's desperation — Mackenzie Foy is heartbreaking — and the film dares you to dismiss the word the same way Cooper does. Nolan is betting you'll register STAY as emotional noise. It isn't.",
+      "spoiler_safe": false,
+      "confidence": "medium"
+    }
+  ]
+}

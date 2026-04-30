@@ -1,0 +1,226 @@
+[
+  {
+    "scene_id": "scene_001",
+    "start_time": "00:00:00",
+    "end_time": "00:00:50",
+    "location": "Title cards / opening proverb",
+    "summary": "Opening title cards and the framing proverb intertitle: a boy who tries to be both projectionist and detective at once."
+  },
+  {
+    "scene_id": "scene_002",
+    "start_time": "00:00:50",
+    "end_time": "00:01:50",
+    "location": "Empty theater auditorium",
+    "summary": "The Projectionist sits in the empty auditorium reading 'How to Be a Detective.' The Theatre Manager interrupts and tells him to clean the theater first."
+  },
+  {
+    "scene_id": "scene_003",
+    "start_time": "00:01:50",
+    "end_time": "00:04:15",
+    "location": "Theater aisle and lobby",
+    "summary": "Sweeping the aisles, the Projectionist finds a dollar in a trash pile. Three strangers each claim a lost dollar; he eventually surrenders the entire wallet to a menacing fourth claimant and is left with nothing."
+  },
+  {
+    "scene_id": "scene_004",
+    "start_time": "00:04:15",
+    "end_time": "00:05:00",
+    "location": "The candy shop",
+    "summary": "The Projectionist buys a $1 box of chocolates and carefully alters the price tag to $4 with a pencil so the gift will look more impressive."
+  },
+  {
+    "scene_id": "scene_005",
+    "start_time": "00:05:00",
+    "end_time": "00:07:30",
+    "location": "The Girl's parlor",
+    "summary": "Character intertitles introduce the Girl, the Father, the Hired Man, and the Sheik. The Projectionist presents his $1/$4 candy box and a small engagement ring. The Girl is moved."
+  },
+  {
+    "scene_id": "scene_006",
+    "start_time": "00:07:30",
+    "end_time": "00:08:25",
+    "location": "The Girl's parlor",
+    "summary": "The Sheik enters the parlor and, while everyone is distracted by the courtship, picks the gold pocket watch from the Father's vest. Only the audience sees the theft."
+  },
+  {
+    "scene_id": "scene_007",
+    "start_time": "00:08:25",
+    "end_time": "00:09:40",
+    "location": "Pawnshop and candy shop",
+    "summary": "The Sheik pawns the watch for $4, then walks to the same candy shop and buys a $3 box of chocolates with the pawn money."
+  },
+  {
+    "scene_id": "scene_008",
+    "start_time": "00:09:40",
+    "end_time": "00:10:30",
+    "location": "The Girl's parlor",
+    "summary": "The Sheik returns with his more expensive box of chocolates and casually plants the $4 pawn ticket in the Projectionist's coat pocket. The Father suddenly realizes his watch is missing."
+  },
+  {
+    "scene_id": "scene_009",
+    "start_time": "00:10:30",
+    "end_time": "00:12:35",
+    "location": "The Girl's parlor",
+    "summary": "Quoting his detective manual ('Search everybody'), the Projectionist insists on searching everyone and is in turn searched himself. The pawn ticket is found in his pocket. The Girl removes his ring and the Father banishes him."
+  },
+  {
+    "scene_id": "scene_010",
+    "start_time": "00:12:35",
+    "end_time": "00:14:00",
+    "location": "Town streets",
+    "summary": "The Projectionist shadows the Sheik through the streets, comically walking too close behind him. The banana-peel gag: the Projectionist plants a peel for the Sheik, the Sheik steps over it, and the Projectionist slips on it himself."
+  },
+  {
+    "scene_id": "scene_011",
+    "start_time": "00:14:00",
+    "end_time": "00:15:25",
+    "location": "Railway yard",
+    "summary": "The chase moves into the rail yard. The Projectionist climbs atop a moving boxcar, grabs a water-tower release rope, and is slammed off the train by a deluge — the real injury that fractured Keaton's neck."
+  },
+  {
+    "scene_id": "scene_012",
+    "start_time": "00:15:25",
+    "end_time": "00:17:30",
+    "location": "Pawnshop and projection booth",
+    "summary": "Cross-cut: the Girl visits the pawnshop herself and the pawnbroker identifies the Sheik as the watch-seller. The Projectionist, defeated and soaked, returns to the projection booth and starts the night's feature."
+  },
+  {
+    "scene_id": "scene_013",
+    "start_time": "00:17:30",
+    "end_time": "00:19:30",
+    "location": "Projection booth and auditorium",
+    "summary": "'Hearts and Pearls' begins. The Projectionist falls asleep at the projector. A double-exposed dream-self stands up out of his sleeping body, walks down the aisle, and watches the on-screen characters transform into the Real Girl and the Real Sheik."
+  },
+  {
+    "scene_id": "scene_014",
+    "start_time": "00:19:30",
+    "end_time": "00:20:15",
+    "location": "The film-within-the-film / theater stage",
+    "summary": "The Projectionist climbs onto the stage and walks INTO the screen. The villains in the projected film notice him and physically throw him back out. He climbs up again and is thrown out again."
+  },
+  {
+    "scene_id": "scene_015",
+    "start_time": "00:20:15",
+    "end_time": "00:21:30",
+    "location": "The shifting environments montage",
+    "summary": "The cut becomes the antagonist. The Projectionist is propelled instantaneously between the mansion door, a garden wall, a busy street, a mountain crag, a den of lions, a cliff over the ocean, a snowdrift, a desert grave, and back — surveying instruments holding him in identical positions while the world flickers around him."
+  },
+  {
+    "scene_id": "scene_016",
+    "start_time": "00:21:30",
+    "end_time": "00:22:15",
+    "location": "Outside the mansion",
+    "summary": "The Projectionist is now transformed into Sherlock Jr.: top hat, morning dress, spats, cane. He walks toward the aristocratic house with a detective's swagger."
+  },
+  {
+    "scene_id": "scene_017",
+    "start_time": "00:22:15",
+    "end_time": "00:23:10",
+    "location": "Mansion vault",
+    "summary": "The Father shows the Girl a string of pearls in a vault. The Sheik-as-Villain steals them. The Father calls for the world's greatest detective: Sherlock Jr."
+  },
+  {
+    "scene_id": "scene_018",
+    "start_time": "00:23:10",
+    "end_time": "00:24:50",
+    "location": "Mansion parlor",
+    "summary": "Sherlock Jr. arrives with his assistant Gillette. First assassination attempt: the Butler offers a poisoned drink. Sherlock smoothly switches glasses; the Villain unwittingly poisons a potted plant, which wilts and dies."
+  },
+  {
+    "scene_id": "scene_019",
+    "start_time": "00:24:50",
+    "end_time": "00:26:00",
+    "location": "Mansion parlor",
+    "summary": "Second assassination attempt: a chair rigged with a battle-axe overhead. The Sheik tells the Butler 'When he's dead I'll put you in there.' Sherlock seats himself elsewhere, untouched."
+  },
+  {
+    "scene_id": "scene_020",
+    "start_time": "00:26:00",
+    "end_time": "00:28:35",
+    "location": "Billiards room",
+    "summary": "Third assassination attempt: an exploding 13 ball planted on the pool table. Sherlock Jr. runs the table with impossible trick shots, sinking every ball but the 13 — until he sinks the 13 too, with no effect. The bomb goes off harmlessly in the Butler's hand later."
+  },
+  {
+    "scene_id": "scene_021",
+    "start_time": "00:28:35",
+    "end_time": "00:30:15",
+    "location": "Warehouse hideout",
+    "summary": "Sherlock Jr. tracks the gang to a warehouse where they are negotiating with a fence. He discovers the Girl has been kidnapped and is held in a back room. He is spotted and chased."
+  },
+  {
+    "scene_id": "scene_022",
+    "start_time": "00:30:15",
+    "end_time": "00:30:55",
+    "location": "Warehouse second-story window / street",
+    "summary": "The window-dress-disguise gag: Sherlock dives through a paper hoop in a second-story window and on the way through changes into an old-lady costume, landing on the street as a stooped grandmother the gang runs right past."
+  },
+  {
+    "scene_id": "scene_023",
+    "start_time": "00:30:55",
+    "end_time": "00:31:30",
+    "location": "Sidewalk outside warehouse",
+    "summary": "The suitcase-vanish trick: Gillette holds open a vendor's suitcase at chest height and Sherlock dives head-first into it, disappearing entirely. The vaudeville gag Joe Keaton invented."
+  },
+  {
+    "scene_id": "scene_024",
+    "start_time": "00:31:30",
+    "end_time": "00:32:35",
+    "location": "Country road",
+    "summary": "Sherlock and Gillette steal a motorcycle. Sherlock perches on the handlebars facing forward; Gillette drives. They hit a bump and Gillette is launched off the back. Sherlock, oblivious, continues riding the now-driverless motorcycle."
+  },
+  {
+    "scene_id": "scene_025",
+    "start_time": "00:32:35",
+    "end_time": "00:34:00",
+    "location": "Country roads, construction site, bridge",
+    "summary": "The riderless motorcycle obstacle gauntlet: Sherlock rides, oblivious to the missing driver, through a construction crew, an Irish bachelor party, a picnic blanket, a high bridge with a missing section bridged by passing trucks, and across the path of an oncoming train."
+  },
+  {
+    "scene_id": "scene_026",
+    "start_time": "00:34:00",
+    "end_time": "00:35:00",
+    "location": "Gang's hideout cabin",
+    "summary": "The motorcycle reaches the cabin where the Girl is held. Sherlock is launched feet-first through a window directly into the Butler's chest, knocking him out. He fights the Villain and frees the Girl."
+  },
+  {
+    "scene_id": "scene_027",
+    "start_time": "00:35:00",
+    "end_time": "00:36:30",
+    "location": "Country road and lakeside",
+    "summary": "Sherlock and the Girl flee in a convertible. The car-becomes-boat gag: Sherlock brakes hard at the lake, the chassis stops cleanly, but the unsecured car body slides off the frame and floats out as a boat. He raises the convertible top as a sail."
+  },
+  {
+    "scene_id": "scene_028",
+    "start_time": "00:36:30",
+    "end_time": "00:40:00",
+    "location": "On the lake / projection booth fade",
+    "summary": "Sherlock returns the pearls to the Girl on the floating car. They embrace. The boat fills with water and abruptly sinks beneath them. The dream begins to dissolve back to reality."
+  },
+  {
+    "scene_id": "scene_029",
+    "start_time": "00:40:00",
+    "end_time": "00:40:50",
+    "location": "Projection booth",
+    "summary": "The dream-self fades back into the sleeping Projectionist's body. The Projectionist wakes up at the projector, dazed."
+  },
+  {
+    "scene_id": "scene_030",
+    "start_time": "00:40:50",
+    "end_time": "00:41:45",
+    "location": "Projection booth doorway",
+    "summary": "The Girl appears in the projection-booth doorway. She has come to find the Projectionist and tell him she knows the truth — that she went to the pawnshop and the Sheik is the real thief."
+  },
+  {
+    "scene_id": "scene_031",
+    "start_time": "00:41:45",
+    "end_time": "00:43:30",
+    "location": "Projection booth window, screen visible below",
+    "summary": "The Projectionist mimics the on-screen romance through the projection-booth window: takes the Girl's hand, slides on a ring, kisses her — copying each gesture in real time from the movie playing below."
+  },
+  {
+    "scene_id": "scene_032",
+    "start_time": "00:43:30",
+    "end_time": "00:45:00",
+    "location": "Projection booth window, screen visible below",
+    "summary": "The on-screen scene dissolves to the leading couple holding two infant children. The Projectionist looks at the Girl beside him, baffled, with no idea how to imitate this part. The film cuts to THE END."
+  }
+]

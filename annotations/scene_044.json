@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_044",
+  "annotations": [
+    {
+      "timestamp": "01:01:01",
+      "category": "craft",
+      "title": "\"The first handshake\"",
+      "body": "Brand reaches out and touches a distortion inside the wormhole and says \"the first handshake.\" The scene plays as a beautiful, mysterious moment of contact with the beings who built the shortcut. The film will later redefine who exactly was on the other end of that handshake, and the redefinition is going to reach back through every second of footage you just watched. Nolan shoots the moment with enough reverence that you don't question it the first time. On a rewatch, that reverence is the point.",
+      "spoiler_safe": false,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "00:59:59",
+      "category": "production",
+      "title": "There is no sound in space and the film means it",
+      "body": "Listen to what Nolan strips out of the wormhole crossing. The Endurance passes through an entire higher-dimensional transit and the soundtrack drops almost everything that would normally carry the moment — there's Zimmer's organ doing the lifting, but the ship itself is silent in a way most sci-fi refuses to be. This is Nolan importing Kubrick's 2001 rule: in vacuum, you hear what the characters hear, which is nothing, or what the composer wants you to hear instead. The sequence is as close as the film gets to Strauss and the space station.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

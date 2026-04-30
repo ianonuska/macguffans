@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_001",
+  "annotations": [
+    {
+      "timestamp": "00:00:30",
+      "category": "theme",
+      "title": "Murder before the title card",
+      "body": "The film opens with a body. Donen is announcing the genre before a single line of dialogue: this is a thriller, the wrong-man template, the man-on-the-run plot. The corpse is in pajamas — an image the film will repeat twice more as a running visual rhyme until the audience finds it both sinister and absurd. By the time Inspector Grandpierre says the line 'C'est ridicule' an hour later, the joke has been earned by Donen's patience here.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:00:45",
+      "category": "reference",
+      "title": "The Hitchcock cold open, on purpose",
+      "body": "Donen has openly named North by Northwest as his model for the entire film, and the corpse-first opening is the most direct piece of the borrowing. Hitchcock had been doing this since Foreign Correspondent and Notorious — body first, questions later. The Crowther review at release called Charade 'halfway between the 1930s screwball comedy and North by Northwest.' Donen wants you to start the movie having already mentally placed it on a Hitchcock shelf.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

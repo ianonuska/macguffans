@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_092",
+  "candidates": {
+    "production": [
+      {
+        "timestamp": "02:20:01",
+        "category": "production",
+        "title": "The tesseract was built practically",
+        "body": "This isn't a green-screen void. Production designer Nathan Crowley built a massive physical set of interlocking bookshelves and corridor structures that the crew called the tesseract. The infinite-regression effect was then extended with visual effects, but McConaughey is actually climbing through and reaching between real shelves. Nolan's insistence on practical sets meant McConaughey had something tangible to act against in what could easily have been an entirely digital sequence \u2014 and you can feel the difference in the physicality of his performance.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "02:21:55",
+        "category": "production",
+        "title": "VFX projected behind actors, not composited later",
+        "body": "For Interstellar, DNEG created visual effects first and displayed them on digital projectors behind the actors during filming, rather than using green screens. This technique \u2014 used for about 150 in-camera shots \u2014 meant McConaughey could see the warped, repeating bedroom imagery while performing. It's a subtle but significant reason the emotion in this scene lands: he's reacting to something real in the room with him, not a tennis ball on a stick.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:22:06",
+        "category": "production",
+        "title": "Nolan gave Zimmer no script \u2014 just fatherhood",
+        "body": "When Nolan first approached Hans Zimmer about scoring Interstellar, he didn't give him a screenplay or even a genre. He handed Zimmer a single page describing a father who leaves his child for work, and asked him to write from that. The swelling organ theme you hear as Cooper screams Murph's name grew directly from that one-page prompt. Zimmer recorded it on the 1926 Harrison & Harrison organ at Temple Church in London, and ran 45 scoring sessions \u2014 three times more than Inception. The organ was chosen because its sound evokes both the sacred and the mechanical, which is exactly what this scene needs.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:20:01",
+        "category": "production",
+        "title": "Thorne's equations built this space",
+        "body": "The tesseract's visual logic isn't arbitrary. Kip Thorne provided the DNEG team with theoretical equations describing how a five-dimensional space might project three-dimensional \"slices\" of time as navigable physical dimensions. The effects team wrote entirely new rendering software \u2014 called DNGR (Double Negative Gravitational Renderer) \u2014 to visualize these concepts. Some individual frames in the black hole sequences took up to 100 hours to render, and the film's effects data totaled 800 terabytes. What you're seeing isn't just art direction \u2014 it's a physicist's best guess at what perceiving time as a spatial dimension might actually look like.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "history": [],
+    "craft": [],
+    "theme": []
+  }
+}

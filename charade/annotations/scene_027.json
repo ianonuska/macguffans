@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_027",
+  "annotations": [
+    {
+      "timestamp": "00:53:00",
+      "category": "production",
+      "title": "Cary Grant fights on a roof at 59",
+      "body": "Watch the body in this scene. Grant is 59 years old and Donen is asking him to do a hand-to-hand fight on slate tiles five stories above Paris with a bigger, younger character actor. Grant's discomfort with action work is part of why he was about to retire — he made only three more films after this one. The fight is staged in cuts and middle shots, never the wide aerial a 35-year-old action lead would have gotten. Donen is filming a movie star who is openly aware that he can't do this kind of thing much longer, and the fight is better for the visible effort.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:55:00",
+      "category": "craft",
+      "title": "The metal hand becomes the weapon",
+      "body": "George Kennedy's prosthetic — the visual gag introduced at the funeral 35 minutes earlier — finally pays off as actual armament. He uses it to hook ledges, grip throats, and ultimately gets it impaled on a window-cleaning bracket and left dangling. Stone has been holding the metal hand in his pocket the whole movie waiting for this scene. The payoff is the kind of mechanical-cartoon violence Hitchcock would never quite commit to, and the kind a Donen musical would have used as choreography. It's both, at once.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

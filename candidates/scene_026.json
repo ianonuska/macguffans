@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_026",
+  "candidates": {
+    "reference": [
+      {
+        "timestamp": "00:38:04",
+        "category": "reference",
+        "title": "Cooper becomes his own ghost story",
+        "body": "\"Once you're a parent, you're the ghost of your children's future.\" This line is doing triple duty. It's a metaphor about parenthood. It's an unwitting literal description of what Cooper will become inside the tesseract \u2014 a ghost pushing books off Murph's shelf across time. And it's a quiet inversion of the Hamlet tradition where ghosts task the living with unfinished business; here the \"ghost\" is the one who has to leave. The film is building a bootstrap paradox in plain sight, disguised as a dad saying goodbye.",
+        "spoiler_safe": false,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:38:56",
+        "category": "reference",
+        "title": "Murph decodes the message as Morse",
+        "body": "Murph has been treating the gravitational anomaly like a scientific problem \u2014 recording gaps, testing Morse code \u2014 exactly as Cooper told her to at the breakfast table. \"Record the facts, analyze, get to the how and the why, then present your conclusions.\" She's a ten-year-old doing empiricism on a signal from a five-dimensional tesseract, and she's right. The film is arguing that the scientific method works even when the phenomenon looks supernatural. This is Interstellar's thesis in miniature.",
+        "spoiler_safe": false,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:38:56",
+        "category": "reference",
+        "title": "\"Stay\" as the film's inversion of the Odyssey",
+        "body": "The word Murph decodes \u2014 \"STAY\" \u2014 is the opposite of what the Odyssey demands of its hero. Homer's Odysseus is always trying to get home; Cooper is being told not to leave in the first place. Nolan has cited 2001: A Space Odyssey as a key touchstone, and Kubrick chose that title explicitly to evoke Homer's epic of the sea voyage into the unknown. Interstellar accepts the comparison but reverses the emotional charge: the adventure isn't the heroic part. The heroic part is what you sacrifice by going.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:39:00",
+        "category": "reference",
+        "title": "The watch as relativistic keepsake",
+        "body": "Cooper gives Murph his watch so they can \"compare\" when he returns \u2014 a direct, physical embodiment of Einstein's twin paradox, in which two clocks diverge when one travels near a massive gravitational field. It's also a nod to the long tradition of the token left behind in fairy tales and myth \u2014 the ring, the half-coin, the object that proves identity upon return. Nolan is welding hard SF to folklore structure. The watch will become the film's most important piece of scientific equipment.",
+        "spoiler_safe": false,
+        "confidence": "high"
+      }
+    ],
+    "science": [],
+    "history": [],
+    "production": [],
+    "craft": [],
+    "theme": []
+  }
+}

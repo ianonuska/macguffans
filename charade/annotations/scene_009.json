@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_009",
+  "annotations": [
+    {
+      "timestamp": "00:16:00",
+      "category": "craft",
+      "title": "The funeral as a casting card",
+      "body": "Donen introduces all three thieves in a single scene by walking them past the corpse one at a time. James Coburn, Ned Glass, and George Kennedy each get a beat that defines their character forever — Coburn the spitting cowboy, Glass the allergic sneezer, Kennedy the silent giant with the metal hand. No exposition. Three character actors at the inflection points of their careers, each handed the funeral aisle as a one-shot audition.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:16:50",
+      "category": "production",
+      "title": "George Kennedy four years from his Oscar",
+      "body": "Kennedy is doing one of his first major roles here. He'll win Best Supporting Actor for Cool Hand Luke in 1968. The metal hand is a Stone invention; the silent menace is Kennedy's. He says nothing across the entire funeral and still leaves the strongest impression — Donen and Stone are letting an unknown character actor steal the introduction of the antagonists, which only works if you trust the actor to do it.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:17:55",
+      "category": "theme",
+      "title": "If Charles had died in bed, we wouldn't even have him",
+      "body": "Reggie's line at the funeral establishes the film's tonal register: violent death is the only thing in this world that draws a crowd, and the only people who came to her husband's funeral are the people who killed him. The black comedy is doing genre-establishment work. This is not Roman Holiday. The audience is being told that Charade is going to keep its rom-com tone in close contact with corpses, and you should not flinch.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

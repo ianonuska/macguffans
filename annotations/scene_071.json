@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_071",
+  "annotations": [
+    {
+      "timestamp": "01:46:28",
+      "category": "science",
+      "title": "Romilly's \"gentle singularity\" is a real idea",
+      "body": "Romilly says Gargantua is a \"gentle singularity\" because it's old and spinning fast. This is a Kip Thorne term, and it describes a specific kind of black hole interior: at a rapidly rotating Kerr black hole, tidal forces near the event horizon can be weak enough that a compact object — a probe, a person — could theoretically cross without being torn apart by differential gravity. That's why Romilly thinks TARS might survive long enough to transmit data back out. It's physics serving a specific plot problem: the film needs a way for its crew to approach the horizon without being spaghettified on the way in, and Thorne actually published the math that allows it.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_079",
+  "candidates": {
+    "production": [
+      {
+        "timestamp": "02:00:02",
+        "category": "production",
+        "title": "KIPP was a real puppet, not CGI",
+        "body": "Like TARS and CASE, the dismantled robot KIPP was a practical prop physically operated by Bill Irwin on set. Nolan insisted all three robots avoid anthropomorphic design \u2014 they're quadrilateral slabs whose segments subdivide mathematically. Irwin performed them live during takes and was digitally erased in post. The explosion here destroyed a real miniature set piece, not a digital one; Nolan's preference for practical pyrotechnics over CGI was a production-wide mandate.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:00:14",
+        "category": "production",
+        "title": "Iceland doubled for two alien worlds",
+        "body": "Mann's icy planet was filmed at the Sv\u00ednafellsj\u00f6kull glacier in Iceland, where a crew of about 350 people \u2014 including 130 locals \u2014 transported mock spaceships weighing around 10,000 pounds each. Iceland also doubled for Miller's water planet. Nolan had previously filmed there for Batman Begins and knew the landscapes could sell extraterrestrial desolation without any digital environment work.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:01:26",
+        "category": "production",
+        "title": "Projected effects replaced green screens",
+        "body": "For Interstellar, DNEG created visual effects first and then projected them behind the actors on set using digital projectors \u2014 150 shots were composited this way, in-camera. So when you see fire, ice, or starfield through a window or visor, the actors are often reacting to real projected light rather than imagining a green void. VFX supervisor Paul Franklin said this approach gave the performances a grounded quality that green screen couldn't match.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:00:54",
+        "category": "production",
+        "title": "The corn was real \u2014 500 acres of it",
+        "body": "The Cooper farm scenes cutting into this sequence were shot in Alberta, Canada, where production designer Nathan Crowley planted 500 acres of actual corn. Nolan grew the crop specifically for the film's dust storm and farm sequences. The corn was later sold at profit, partially offsetting the production cost \u2014 the entire film came in $10 million under its $165 million budget.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "history": [],
+    "craft": [],
+    "theme": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_011",
+  "annotations": [
+    {
+      "timestamp": "00:14:30",
+      "category": "production",
+      "title": "Keaton breaks his neck on camera",
+      "body": "This is the stunt where Keaton fractured his top vertebra. The water spout dropped roughly two thousand gallons of water onto his head and shoulders, blew him off the train, and slammed the back of his neck into a steel rail. He blacked out, had blinding headaches for weeks, kept filming. The footage you're watching is the actual injury. He didn't find out he had broken his neck for nine years — until 1935, when an X-ray for an unrelated condition showed a calcified callus on his top vertebra and a doctor asked when the accident had happened. The film is a real document of a real fracture nobody on set knew had occurred.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:14:30",
+      "category": "craft",
+      "title": "Why he can't cut the shot",
+      "body": "Keaton's whole stunt philosophy is that if you cut, the audience won't believe it. So he doesn't cut. The water hits him, the body falls, the impact is real, and the camera holds the wide. This is the rule he carries from vaudeville: \"Stuntmen don't get you laughs.\" The unbroken shot is the contract with the viewer. The cost of honoring it, in this scene, was a vertebra he carried for the rest of his life.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

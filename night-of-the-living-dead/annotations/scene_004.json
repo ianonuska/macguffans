@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_004",
+  "annotations": [
+    {
+      "timestamp": "00:05:50",
+      "category": "theme",
+      "title": "The only theology the film has is a memory of a joke",
+      "body": "Johnny remembers Grandpa shouting 'Boy, you'll be damned to hell!' after he jumped out from behind a tree as a child. This is the only piece of religious cosmology in the film, and it arrives as a punchline about a child's prank. Night of the Living Dead is going to refuse every theological frame for what is about to happen. There is no devil, no demonic, no providence. The dead come back, the living are eaten, and there is no one to pray to.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

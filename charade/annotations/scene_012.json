@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_012",
+  "annotations": [
+    {
+      "timestamp": "00:24:20",
+      "category": "theme",
+      "title": "$250,000 in 1944 OSS gold",
+      "body": "Bartholomew lays out the backstory: five OSS men, $250,000 in gold meant for the French Resistance, buried instead, four came back to dig it up after the war. The number $250,000 is the film's Hitchcockian MacGuffin — specifically engineered to be specific enough to feel real and small enough to feel embarrassingly trivial as a death-toll-justifier. The sum is roughly $4.6 million in today's money, which is just enough to kill four people for and not quite enough to retire on. Stone is calibrating the moral weight precisely.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:25:40",
+      "category": "craft",
+      "title": "Your government is counting on you",
+      "body": "Bartholomew locks the spy plot in by recruiting Reggie. The line is delivered with Matthau's mouth half-full and is doing the structural work of every Hitchcock recruitment scene — the innocent civilian deputized into the conspiracy. Donen plays it for casual menace; he doesn't lean on the line. The audience is supposed to feel that Reggie has just signed something she didn't read.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

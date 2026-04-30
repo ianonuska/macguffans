@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_003",
+  "annotations": [
+    {
+      "timestamp": "00:02:46",
+      "category": "history",
+      "title": "Real 1930s testimony describing the fictional future",
+      "body": "Every detail in these interviews is historical, not invented. Dust on the table, plates set upside-down, strips of cloth over the mouth, the constant blow of dirt — those are transcribed from people who lived through the actual Dust Bowl. Nolan is arguing, by using real testimony to describe his fictional collapse, that the 21st century version isn't going to be unprecedented. We already know what ecological catastrophe looks like on the American plains. We lived it once. The film is saying we forgot.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

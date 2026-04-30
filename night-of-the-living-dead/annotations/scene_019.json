@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_019",
+  "annotations": [
+    {
+      "timestamp": "00:39:30",
+      "category": "theme",
+      "title": "The film's central political referendum",
+      "body": "Ben's position is improvisational, situational, willing to act under uncertainty. Harry's position is hierarchical, defensive, willing to die in a small room rather than try anything that might fail. The film gives Ben the upper hand on the merits at every turn. This is not a writer's-room idea of a horror-movie disagreement. This is the central political argument of Night of the Living Dead, and Romero stages it as a fight between two men over who gets to decide what 'safety' means. Robin Wood's American Nightmare reading is in this scene.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:40:30",
+      "category": "craft",
+      "title": "The geometry is the politics",
+      "body": "Romero shoots the argument in wides that contain both men and the basement door at once. Ben is up at the parlor level. Harry is down on the cellar steps. The vertical separation in the frame is the entire ideological separation between them: the man who is willing to be in the open, and the man who wants to lock himself underground. The film is doing its political argument with the staging.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

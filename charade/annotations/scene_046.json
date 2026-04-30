@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_046",
+  "annotations": [
+    {
+      "timestamp": "01:34:42",
+      "category": "history",
+      "title": "Three real famous rare stamps",
+      "body": "Stone chose existing rare stamps for the reveal. The Swedish four shilling — 'Den Gula Fyraskillingen,' the Treskilling Yellow — is one of the most famous philatelic rarities in the world; the unique known specimen sold at auction in 1996 for $2.3 million. The Hawaiian Blue Missionaries are a real series whose collector did die under suspicious circumstances. The 'Gazette Maldave' is fictional but plausible. By using two real stamp legends, Stone makes the MacGuffin physically true in a way most movie MacGuffins aren't.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:35:29",
+      "category": "theme",
+      "title": "I'm not a thief, madame",
+      "body": "Mr. Felix the philatelist hands the stamps back. 'For a few minutes they were mine. That is enough.' It's the only purely virtuous character in the film — a man who could keep $250,000 worth of paper and instead returns it because he is interested in stamps, not money. Stone gives the moment to a minor French character actor and lets it sit. In a movie where everybody else has been lying for two hours, the philatelist's honesty is shocking enough that the screen has to pause for it.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

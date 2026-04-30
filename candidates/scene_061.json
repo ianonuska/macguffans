@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_061",
+  "candidates": {
+    "production": [
+      {
+        "timestamp": "01:29:24",
+        "category": "production",
+        "title": "The corn was real and profitable",
+        "body": "Production designer Nathan Crowley planted 500 acres of actual corn in Alberta, Canada for the farm sequences. Nolan later noted that they turned a profit selling the corn after filming \u2014 one of the few times a film set has paid for itself as agriculture.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:30:20",
+        "category": "production",
+        "title": "Real Dust Bowl survivors are speaking",
+        "body": "The elderly interview subjects you hear throughout the Earth scenes aren't actors \u2014 they're real people from Ken Burns's 2012 documentary The Dust Bowl, recounting their actual memories of the 1930s crisis. Nolan contacted Burns and producer Dayton Duncan directly to get permission to weave their testimony into a science fiction film. It's a disorienting choice: documentary truth threaded into a fictional future, collapsing the distance between the two catastrophes.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:29:30",
+        "category": "production",
+        "title": "Dust storms built with fans and cellulose",
+        "body": "The dust clouds blanketing the farm weren't CGI. In Fort Macleod, Alberta, the crew used massive industrial fans to blow cellulose-based synthetic dust through the air on location. Nolan wanted the actors to physically experience the choking atmosphere rather than imagine it against green screen \u2014 so what you're seeing on the actors' faces is real discomfort in real dust.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:30:06",
+        "category": "production",
+        "title": "Jessica Chastain got a script, not a meeting",
+        "body": "Chastain was working on Miss Julie in Northern Ireland when a script simply showed up for her. Unlike McConaughey, who got a personal visit from Nolan during True Detective filming, or Hathaway, who was invited to read at Nolan's home, Chastain's casting was handled at arm's length \u2014 fitting for a character defined by distance from the people she loves.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "history": [],
+    "craft": [],
+    "theme": []
+  }
+}

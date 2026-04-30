@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_002",
+  "annotations": [
+    {
+      "timestamp": "00:01:30",
+      "category": "production",
+      "title": "Maurice Binder is also doing James Bond",
+      "body": "The man designing this sequence had just made the gun-barrel opening of Dr. No (October 1962) and was about to make Thunderball. Charade arrives in December 1963, two months after From Russia With Love. Binder is in the middle of inventing the visual grammar of the James Bond franchise and using Charade as his playground — the kinetic geometric style, the shifting color fields, the dancer-silhouette syntax he was about to apply to Bond credits for the next 26 years. This is the first major non-Bond title in Binder's career and it's basically a Bond title with a Cary Grant film attached.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:02:00",
+      "category": "production",
+      "title": "The most famous public-domain mistake in film history",
+      "body": "The credit you're watching reads MCMLXIII BY UNIVERSAL PICTURES COMPANY, INC. AND STANLEY DONEN FILMS, INC. ALL RIGHTS RESERVED. The word 'copyright' is missing. So is its abbreviation 'copr.,' and so is the © symbol. Under the Copyright Act of 1909, that omission was fatal: Charade entered the public domain the instant it was released. Universal lost a major Cary Grant / Audrey Hepburn picture to the public domain because of one missing word in the title card you are looking at right now. It's the reason this film is freely available on YouTube and the Internet Archive.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:02:30",
+      "category": "craft",
+      "title": "Mancini's title song doing the genre work",
+      "body": "Henry Mancini said he wrote the 'Charade' theme in under an hour, picturing Audrey Hepburn finding her stripped Paris apartment. The waltz tempo, the minor key, and the masquerade-themed lyric are doing the genre work the title cards aren't. The song will return as a romantic leitmotif at the most uncertain moment of the romance, and it was nominated for the Best Original Song Oscar. The opening is teaching the audience the central musical instrument of the film.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

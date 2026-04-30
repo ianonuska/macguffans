@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_047",
+  "candidates": {
+    "reference": [],
+    "science": [
+      {
+        "timestamp": "01:05:53",
+        "category": "science",
+        "title": "Why Romilly can't extract data from Gargantua",
+        "body": "Romilly's line \u2014 \"the answer's there, just no way to see it\" \u2014 is a precise statement of a real problem in physics. A black hole's event horizon is a one-way boundary: information (light, radiation, anything) can fall in but nothing comes back out. The quantum gravity data needed to complete Brand's equation lives inside the singularity, behind that horizon. This isn't a technological limitation; it's a law of nature. General relativity's \"cosmic censorship\" conjecture holds that singularities are always hidden from outside observers. The entire plot hinges on this being true \u2014 and on eventually finding a way around it.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:05:56",
+        "category": "science",
+        "title": "The singularity is the pearl inside",
+        "body": "Romilly will later use the metaphor of an oyster and a pearl to describe a black hole's singularity, but here he's laying the groundwork: the singularity \u2014 the point of infinite density where general relativity breaks down \u2014 is where spacetime curvature becomes so extreme that quantum gravitational effects dominate. That's exactly the regime where Einstein's equations need to be reconciled with quantum mechanics. Kip Thorne specified that Gargantua is a spinning (Kerr) black hole, which means its singularity is ring-shaped rather than a point, and the physics near it is different from a static Schwarzschild black hole.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:06:03",
+        "category": "science",
+        "title": "Not even light escapes \u2014 literally",
+        "body": "\"Not even light\" isn't poetic exaggeration. The event horizon is defined as the boundary at which the escape velocity equals the speed of light. Since nothing with mass or energy can exceed light speed, nothing escapes. This is why the hole appears black \u2014 photons that cross the horizon are captured forever. The DNEG team built their renderer (called DNGR) to solve Einstein's field equations for light-ray propagation around a Kerr black hole, and the resulting darkness at Gargantua's center is physically correct: it's the shadow cast by the event horizon itself.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:06:06",
+        "category": "science",
+        "title": "Gargantua's visual is scientifically unprecedented",
+        "body": "The black hole filling the viewport here was rendered by tracing light-ray bundles through curved Kerr spacetime using equations Thorne provided to Double Negative's team of 30 engineers. Some individual frames took up to 100 hours to render, and the total dataset approached 800 terabytes. The resulting images were so physically accurate that Thorne co-authored three peer-reviewed papers based on new insights the visualization revealed about gravitational lensing near spinning black holes. One deliberate inaccuracy: the Doppler effect was removed. A real accretion disk would appear asymmetrically bright \u2014 one side blue-shifted, the other red-shifted \u2014 but Nolan felt audiences wouldn't understand the lopsidedness, so it was omitted.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "history": [],
+    "production": [],
+    "craft": [],
+    "theme": []
+  }
+}

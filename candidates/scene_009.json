@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_009",
+  "candidates": {
+    "reference": [
+      {
+        "timestamp": "00:11:45",
+        "category": "reference",
+        "title": "The corrected textbooks echo real history",
+        "body": "The school's claim that the Apollo missions were faked to bankrupt the Soviets is an inversion of actual Cold War propaganda \u2014 both sides really did use space achievements as ideological weapons. But the film is also pointing at something contemporary: the rising distrust of expertise and institutional science that Nolan saw accelerating in American culture. The scene's horror isn't that people believe a conspiracy theory; it's that the conspiracy theory has become the official curriculum.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:12:27",
+        "category": "reference",
+        "title": "Cooper's MRI speech echoes Sagan",
+        "body": "Cooper's argument \u2014 that the same technology dismissed as 'useless' could have saved his wife \u2014 carries the spirit of Carl Sagan's persistent case that space exploration produces life-saving spinoffs. Sagan is a ghostly presence throughout Interstellar: he introduced Kip Thorne and Lynda Obst (the film's producer) on a blind date, and his novel Contact used Thorne's wormhole physics first. Cooper is essentially making Sagan's argument in a world that has stopped listening.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:11:12",
+        "category": "reference",
+        "title": "The Dust Bowl interviews are real",
+        "body": "The elderly voices you've been hearing in the film's documentary-style interludes are actual interviews from Ken Burns's 2012 documentary The Dust Bowl. Nolan contacted Burns and producer Dayton Duncan for permission to weave them into a science fiction film set in the future. It's a disorienting choice \u2014 real witnesses to the 1930s catastrophe speaking as if they lived through this fictional one \u2014 and it collapses the distance between historical disaster and the one the film is imagining.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:12:55",
+        "category": "reference",
+        "title": "Apollo denial as anti-Enlightenment",
+        "body": "The school scene is Nolan's most direct nod to the anti-science currents he wanted the film to push back against. In interviews, he said he wanted Interstellar to 'encourage the goal of human spaceflight.' Rewriting the Apollo landings as propaganda isn't just a world-building detail \u2014 it's the film staking out its thesis. This is a world that has turned inward, and the film is arguing that's a form of dying.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "science": [],
+    "history": [],
+    "craft": [],
+    "theme": [],
+    "production": []
+  }
+}

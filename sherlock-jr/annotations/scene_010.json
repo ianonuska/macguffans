@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_010",
+  "annotations": [
+    {
+      "timestamp": "00:13:00",
+      "category": "craft",
+      "title": "The shadowing gag is a literal reading",
+      "body": "The detective book says \"shadow your man closely.\" The Boy walks four inches behind the Sheik, hand almost touching his coat. The whole running joke of Act 1 is the Boy taking instructions literally — the manual says shadow, so he shadows; the manual says search everybody, so he searches; the manual is going to put him in an empty boxcar in two minutes. The dream sequence will free him from manuals and let him improvise. Watch how much better he gets the moment he stops following instructions.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "00:13:30",
+      "category": "reference",
+      "title": "Even the banana peel is meta",
+      "body": "By 1924 the slipping-on-a-banana-peel gag was already a slapstick cliché so worn-in it had become a cartoon shorthand for slapstick itself. Keaton uses it once, deploys it on his own protagonist, and has the Boy slip on the peel he planted for someone else. Even Keaton's clichés are self-aware. The amateur detective is also an amateur slapstick comedian, and both vocations punish him equally.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

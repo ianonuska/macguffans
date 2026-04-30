@@ -1,0 +1,1168 @@
+{
+  "film": {
+    "title": "Charade",
+    "year": 1963,
+    "runtime_minutes": 113,
+    "director": "Stanley Donen"
+  },
+  "generated_at": "2026-04-09T23:01:08.086814",
+  "pipeline_version": "2.0-direct",
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "start_time": "00:00:00",
+      "end_time": "00:01:30",
+      "location": "Paris–Bordeaux railway",
+      "summary": "Pre-credits sequence: a man in pajamas is thrown from a moving train onto the tracks. The audience does not yet know this is Charles Lampert.",
+      "annotations": [
+        {
+          "timestamp": "00:00:30",
+          "category": "theme",
+          "title": "Murder before the title card",
+          "body": "The film opens with a body. Donen is announcing the genre before a single line of dialogue: this is a thriller, the wrong-man template, the man-on-the-run plot. The corpse is in pajamas — an image the film will repeat twice more as a running visual rhyme until the audience finds it both sinister and absurd. By the time Inspector Grandpierre says the line 'C'est ridicule' an hour later, the joke has been earned by Donen's patience here.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:00:45",
+          "category": "reference",
+          "title": "The Hitchcock cold open, on purpose",
+          "body": "Donen has openly named North by Northwest as his model for the entire film, and the corpse-first opening is the most direct piece of the borrowing. Hitchcock had been doing this since Foreign Correspondent and Notorious — body first, questions later. The Crowther review at release called Charade 'halfway between the 1930s screwball comedy and North by Northwest.' Donen wants you to start the movie having already mentally placed it on a Hitchcock shelf.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_002",
+      "start_time": "00:01:30",
+      "end_time": "00:04:00",
+      "location": "Title sequence",
+      "summary": "Maurice Binder's animated title sequence over Henry Mancini's 'Charade' theme — kinetic graphic design in the same year Binder is establishing the visual grammar of the James Bond films.",
+      "annotations": [
+        {
+          "timestamp": "00:01:30",
+          "category": "production",
+          "title": "Maurice Binder is also doing James Bond",
+          "body": "The man designing this sequence had just made the gun-barrel opening of Dr. No (October 1962) and was about to make Thunderball. Charade arrives in December 1963, two months after From Russia With Love. Binder is in the middle of inventing the visual grammar of the James Bond franchise and using Charade as his playground — the kinetic geometric style, the shifting color fields, the dancer-silhouette syntax he was about to apply to Bond credits for the next 26 years. This is the first major non-Bond title in Binder's career and it's basically a Bond title with a Cary Grant film attached.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:02:00",
+          "category": "production",
+          "title": "The most famous public-domain mistake in film history",
+          "body": "The credit you're watching reads MCMLXIII BY UNIVERSAL PICTURES COMPANY, INC. AND STANLEY DONEN FILMS, INC. ALL RIGHTS RESERVED. The word 'copyright' is missing. So is its abbreviation 'copr.,' and so is the © symbol. Under the Copyright Act of 1909, that omission was fatal: Charade entered the public domain the instant it was released. Universal lost a major Cary Grant / Audrey Hepburn picture to the public domain because of one missing word in the title card you are looking at right now. It's the reason this film is freely available on YouTube and the Internet Archive.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:02:30",
+          "category": "craft",
+          "title": "Mancini's title song doing the genre work",
+          "body": "Henry Mancini said he wrote the 'Charade' theme in under an hour, picturing Audrey Hepburn finding her stripped Paris apartment. The waltz tempo, the minor key, and the masquerade-themed lyric are doing the genre work the title cards aren't. The song will return as a romantic leitmotif at the most uncertain moment of the romance, and it was nominated for the Best Original Song Oscar. The opening is teaching the audience the central musical instrument of the film.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_003",
+      "start_time": "00:04:00",
+      "end_time": "00:05:30",
+      "location": "Megève ski resort terrace, French Alps",
+      "summary": "Reggie Lampert tells Sylvie at lunch that she is divorcing Charles. Sylvie's son Jean-Louis interrupts the conversation by squirting Reggie with a water pistol.",
+      "annotations": [
+        {
+          "timestamp": "00:04:30",
+          "category": "craft",
+          "title": "Open the Paris film away from Paris",
+          "body": "Donen makes a structural choice the rest of the movie pays off: the romantic-thriller-set-in-Paris opens at a French Alps ski resort. Megève puts Reggie in expensive leisure first so the apartment-stripped reveal half a reel later lands as a class displacement, not just a mystery setup. The audience sees what she has before they see what she's lost.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "00:04:25",
+          "category": "theme",
+          "title": "The wife who has already left the marriage",
+          "body": "Reggie announces the divorce twenty minutes before she finds out her husband is dead. Stone places her grief at zero from the first scene — she's closing a transaction. By the time the police hand her a body, the audience already knows her emotional answer. This is Stone's first move on the central problem of the screenplay: how to keep a thriller heroine from being an object of pity.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_004",
+      "start_time": "00:05:30",
+      "end_time": "00:07:30",
+      "location": "Megève ski resort terrace",
+      "summary": "Reggie meets Peter Joshua. The 'I already know an awful lot of people. Until one of them dies I couldn't possibly meet anyone else' exchange — the screenplay's opening statement that the younger woman is the romantic pursuer.",
+      "annotations": [
+        {
+          "timestamp": "00:05:42",
+          "category": "theme",
+          "title": "The pursuer/pursued inversion announces itself",
+          "body": "Cary Grant was 59 and uncomfortable about it. He insisted on screenplay rewrites that made Audrey Hepburn the active romantic agent and made him the reluctant one. The inversion is loaded into the very first line of their meeting: 'I already know an awful lot of people. Until one of them dies I couldn't possibly meet anyone else.' Hepburn moves toward Grant, not the other way around. Without this rewrite Charade is a 1950s May–December fantasy. With it, it's a self-aware comedy in which a smart younger woman is in charge of her own life and choosing this man knowingly.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:06:23",
+          "category": "reference",
+          "title": "Cary Grant playing 'Cary Grant'",
+          "body": "Grant has done this routine before — the charming cipher who may or may not be lying, met by chance in a glamorous European setting. He did it for Hitchcock in Notorious (1946), To Catch a Thief (1955), and North by Northwest (1959). By 1963 the act is fully self-conscious. The 'Peter Joshua' he gives Reggie is a Grant performance about being a Grant performance — the audience is supposed to feel they've already met this man four times.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:06:45",
+          "category": "production",
+          "title": "Grant's penultimate film",
+          "body": "Charade is Grant's third-to-last picture. He retires after Walk, Don't Run in 1966, three years from now. By the time he meets Hepburn at this railing, he is already deciding to leave acting. Grant reportedly told colleagues afterward: 'All I want for Christmas is to make another movie with Audrey Hepburn.' His late-career discomfort with romantic leads got met here with a screenplay engineered to defuse it.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_005",
+      "start_time": "00:07:30",
+      "end_time": "00:09:00",
+      "location": "5 Avenue Velasquez, Paris (Lampert apartment)",
+      "summary": "Reggie returns from Megève to find her Paris apartment completely stripped. She calls for Honorine the housekeeper. Inspector Grandpierre arrives at the door.",
+      "annotations": [
+        {
+          "timestamp": "00:08:10",
+          "category": "craft",
+          "title": "An empty room is a thesis statement",
+          "body": "Charles has sold the entire apartment at auction and disappeared with the cash. Donen films Reggie's first walk through the bare rooms in long takes that let the audience read the empty walls as character information. The gold-heist plot doesn't kick in for another four scenes; the stripped apartment does the heavy lifting first — the husband is gone, the marriage is gone, the woman is alone in a vacuum of objects.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:08:16",
+          "category": "production",
+          "title": "5 Avenue Velasquez, real address",
+          "body": "The exterior is 5 Avenue Velasquez in Paris's 8th arrondissement — an actual building. About half of Charade was shot on location, and Donen uses real Paris addresses partly as authentication and partly as a rebuke to the Hollywood-backlot Hitchcocks he is competing with. North by Northwest had been built on the MGM lot. Donen brought his cameras to the actual Paris.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_006",
+      "start_time": "00:09:00",
+      "end_time": "00:11:00",
+      "location": "Police morgue / interrogation",
+      "summary": "Reggie identifies Charles's body. Grandpierre tells her Charles was found in his pajamas next to the Paris–Bordeaux tracks, that he had a steamship ticket to Venezuela, and that he'd sold the entire contents of the apartment for $250,000.",
+      "annotations": [
+        {
+          "timestamp": "00:10:00",
+          "category": "craft",
+          "title": "Grandpierre at the wrong wavelength",
+          "body": "Jacques Marin plays Inspector Grandpierre at exactly the wrong tone for a grieving widow — bored, technical, working through a list while she shivers. Donen films the morgue interrogation as bureaucratic violence. Reggie is asked to identify her dead husband and immediately handed an inventory. The misalignment of tone is doing the work: the audience sits in Reggie's discomfort because nobody on screen is letting her be a widow.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_007",
+      "start_time": "00:11:00",
+      "end_time": "00:13:30",
+      "location": "Police office",
+      "summary": "Grandpierre walks Reggie through the contents of Charles's travel bag — a wallet, a comb, a fountain pen, a tin of tooth powder, and four passports in four different names. The film's first signal that identity itself is not stable.",
+      "annotations": [
+        {
+          "timestamp": "00:13:16",
+          "category": "theme",
+          "title": "The four-name structure starts here",
+          "body": "The bag yields four passports, each with a different name. We have not yet met any character with multiple identities — the only one we know with one name is Charles, and now we learn Charles had four. The film is announcing its central structural joke five minutes after the title sequence: in this movie, no name belongs to any one person. The audience is being trained to mistrust every introduction for the next 100 minutes.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:11:30",
+          "category": "craft",
+          "title": "MacGuffin theatre, item by item",
+          "body": "Stone has Grandpierre lay out each item from Charles's bag verbally and physically: wallet, agenda, ticket, key, comb, pen, toothbrush, tin of tooth powder. The audience is being told to remember every object — and an hour and twenty minutes later the film will pay off exactly one of them in a way that seemed unimportant the first time. This is Hitchcockian MacGuffin staging at its purest: announce the inventory, defer the meaning. Watch what's on the table.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_008",
+      "start_time": "00:13:30",
+      "end_time": "00:15:30",
+      "location": "Stripped Lampert apartment",
+      "summary": "Peter Joshua appears at the apartment, having read about the murder in the afternoon papers. He helps Reggie arrange a hotel and the relationship is set in motion. 'It's a drip-dry,' he says of his suit — a setup line.",
+      "annotations": [
+        {
+          "timestamp": "00:14:39",
+          "category": "craft",
+          "title": "The drip-dry seed",
+          "body": "'That's all right. It's a drip-dry.' Watch this line. Peter says it as a throwaway in the empty apartment as he comforts Reggie about getting his suit wet. An hour later — at 01:13:00 — the entire shower-with-suit-on physical-comedy set piece will pay it off. Stone is screenwriting on a 60-minute fuse, planting his rom-com biggest gag in his weakest emotional scene because he knows you'll only remember the line if it bothered you slightly the first time.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:14:53",
+          "category": "theme",
+          "title": "Hepburn's working-woman job is unusual",
+          "body": "Reggie says she'll go back to her old job: simultaneous translator at EURESCO. The film treats this as obvious, but a 1963 American leading lady with a competent multilingual job — French to English in real time — is structurally unusual. Most Hepburn romances of the period gave her princesses, fashion students, or rich-girl ingenues. Stone's screenplay puts her in a UN-style headset and makes her professional skill the reason she has options at all.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_009",
+      "start_time": "00:15:30",
+      "end_time": "00:18:00",
+      "location": "Charles's funeral, Paris cemetery",
+      "summary": "A nearly-empty funeral. Three strange men file past the coffin, each one inspecting the body — Tex Panthollow (cowboy), Leopold Gideon (allergic, sneezing), and Herman Scobie (a metal hand instead of flesh). 'Arrivederci, Charlie.'",
+      "annotations": [
+        {
+          "timestamp": "00:16:00",
+          "category": "craft",
+          "title": "The funeral as a casting card",
+          "body": "Donen introduces all three thieves in a single scene by walking them past the corpse one at a time. James Coburn, Ned Glass, and George Kennedy each get a beat that defines their character forever — Coburn the spitting cowboy, Glass the allergic sneezer, Kennedy the silent giant with the metal hand. No exposition. Three character actors at the inflection points of their careers, each handed the funeral aisle as a one-shot audition.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:16:50",
+          "category": "production",
+          "title": "George Kennedy four years from his Oscar",
+          "body": "Kennedy is doing one of his first major roles here. He'll win Best Supporting Actor for Cool Hand Luke in 1968. The metal hand is a Stone invention; the silent menace is Kennedy's. He says nothing across the entire funeral and still leaves the strongest impression — Donen and Stone are letting an unknown character actor steal the introduction of the antagonists, which only works if you trust the actor to do it.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:17:55",
+          "category": "theme",
+          "title": "If Charles had died in bed, we wouldn't even have him",
+          "body": "Reggie's line at the funeral establishes the film's tonal register: violent death is the only thing in this world that draws a crowd, and the only people who came to her husband's funeral are the people who killed him. The black comedy is doing genre-establishment work. This is not Roman Holiday. The audience is being told that Charade is going to keep its rom-com tone in close contact with corpses, and you should not flinch.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_010",
+      "start_time": "00:18:00",
+      "end_time": "00:19:30",
+      "location": "Cemetery exit",
+      "summary": "Tex approaches Reggie with a coded warning ('Charlie had no call of doin' it thataway'). A French civil servant hands her an embassy summons addressed to Mrs. Charles Lampert.",
+      "annotations": [
+        {
+          "timestamp": "00:18:00",
+          "category": "theme",
+          "title": "Tex's coded warning is the first false courtesy",
+          "body": "James Coburn's first line is structured as a southern condolence ('Charlie had no call of doin' it thataway') and is functionally a death threat. The film is teaching the audience to mistrust the surface of any line of dialogue, and it's using a cowboy-actor accent as the camouflage. From here on, every polite remark in Charade is suspect by default — it's a movie about people who lie casually and well.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_011",
+      "start_time": "00:19:30",
+      "end_time": "00:23:00",
+      "location": "U.S. Embassy, Hamilton Bartholomew's office",
+      "summary": "Reggie meets the CIA administrator Hamilton Bartholomew. He eats sandwiches throughout the meeting, shows her family snapshots, and reveals her husband's real name was Charles Voss. Photographs identify the three funeral mourners as Penthollow, Gideon, and Scobie.",
+      "annotations": [
+        {
+          "timestamp": "00:20:07",
+          "category": "production",
+          "title": "Walter Matthau before he was Walter Matthau",
+          "body": "This is one of Matthau's biggest roles to date — he won't make The Fortune Cookie with Lemmon for another three years and he won't be a household name until The Odd Couple in 1968. Donen casts him here as a counterweight to Cary Grant: a rumpled, sandwich-eating, slightly pathetic civil servant standing opposite the most polished movie star alive. The contrast is the joke. Watch how much screen time Matthau wins by not trying to compete with Grant's elegance.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:20:45",
+          "category": "craft",
+          "title": "The sandwich routine as defense",
+          "body": "Bartholomew offers Reggie a chicken sandwich, eats one himself, fishes through a lunch bag, complains about his dry cleaner. Donen lets Matthau dominate a static office scene with the most mundane physical business he can find. The actor isn't reaching for menace; he's burying it under lunch. The scene is doing two things: it's giving Reggie (and the audience) a reason to trust the man, and it's letting a character actor disappear into someone you'd never look twice at.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_012",
+      "start_time": "00:23:00",
+      "end_time": "00:25:30",
+      "location": "Hamilton Bartholomew's office",
+      "summary": "Bartholomew explains that her husband stole $250,000 from the U.S. government and that the three men want it back. He gives her his direct phone number and warns her to tell no one about the meeting. 'Please remember what happened to your husband.'",
+      "annotations": [
+        {
+          "timestamp": "00:24:20",
+          "category": "theme",
+          "title": "$250,000 in 1944 OSS gold",
+          "body": "Bartholomew lays out the backstory: five OSS men, $250,000 in gold meant for the French Resistance, buried instead, four came back to dig it up after the war. The number $250,000 is the film's Hitchcockian MacGuffin — specifically engineered to be specific enough to feel real and small enough to feel embarrassingly trivial as a death-toll-justifier. The sum is roughly $4.6 million in today's money, which is just enough to kill four people for and not quite enough to retire on. Stone is calibrating the moral weight precisely.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:25:40",
+          "category": "craft",
+          "title": "Your government is counting on you",
+          "body": "Bartholomew locks the spy plot in by recruiting Reggie. The line is delivered with Matthau's mouth half-full and is doing the structural work of every Hitchcock recruitment scene — the innocent civilian deputized into the conspiracy. Donen plays it for casual menace; he doesn't lean on the line. The audience is supposed to feel that Reggie has just signed something she didn't read.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_013",
+      "start_time": "00:25:30",
+      "end_time": "00:27:30",
+      "location": "Théâtre Vrai Guignolet, Carré Marigny (puppet theatre)",
+      "summary": "Reggie meets Peter at a children's Punch and Judy show. Punch fakes his own death to teach Judy a lesson. 'Only he is dead, Peter. I saw him.' She asks Peter to help her.",
+      "annotations": [
+        {
+          "timestamp": "00:25:46",
+          "category": "craft",
+          "title": "The puppet show as miniature thesis",
+          "body": "Donen literalizes the title of his own film. A children's Punch and Judy show in the Carré Marigny gardens. Punch fakes his own death to teach Judy a lesson; Judy is wrongly accused of murder. The puppet show is the entire plot of Charade in two minutes — fake deaths, mistaken identities, an innocent woman accused — staged at child scale while Reggie watches with adult dread. The screen rate of children's laughter against adult terror is doing all the work.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:27:10",
+          "category": "production",
+          "title": "Théâtre Vrai Guignolet, real puppet stage",
+          "body": "The puppet theatre is the real Théâtre Vrai Guignolet at the Carré Marigny — still operating today off the Champs-Élysées. Donen could have built a puppet stage on a Boulogne soundstage. He didn't. The choice to film at the working theatre is part of the larger Donen strategy: shoot Paris as Paris, not as a Hollywood reconstruction of Paris. The kids in the wide shot are real Parisian children, not extras.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_014",
+      "start_time": "00:27:30",
+      "end_time": "00:30:00",
+      "location": "The Black Sheep Club, Paris",
+      "summary": "Peter takes Reggie to a nightclub. The orange-passing game forces strangers to press their faces close together — a humiliation game that the film stages as flirtation. Reggie is paired off with Peter.",
+      "annotations": [
+        {
+          "timestamp": "00:28:01",
+          "category": "craft",
+          "title": "The musical director's choreography sneaks in",
+          "body": "Donen made Singin' in the Rain. He directed Funny Face. He spent the 1950s figuring out how to point a camera at bodies in motion. The orange-passing party game in this scene is the most overtly choreographed thing in Charade — strangers being forced into close-faced choreography, an entire club moving in time. It's a musical number disguised as a party game. Donen the musical director cannot help himself, and the film is better for it.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_015",
+      "start_time": "00:30:00",
+      "end_time": "00:31:00",
+      "location": "The Black Sheep Club",
+      "summary": "Herman Scobie corners Reggie during the orange game. 'Any morning now you could wake up dead, Mrs. Lampert.' She breaks free and tries to phone Bartholomew.",
+      "annotations": [
+        {
+          "timestamp": "00:30:07",
+          "category": "craft",
+          "title": "Threat staged inside flirtation",
+          "body": "Scobie's first direct threat to Reggie ('any morning now you could wake up dead, Mrs. Lampert') happens inside the orange-passing game, at face-touching distance, with a giggling crowd as the soundtrack. Donen is overlaying menace and play in the same frame — the pleasure of the party makes the threat unhearable to anyone but Reggie. The audience hears it because Donen has held the close-up. Everyone else in the room is laughing.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_016",
+      "start_time": "00:31:00",
+      "end_time": "00:32:00",
+      "location": "Hotel elevator",
+      "summary": "Tex Panthollow ambushes Reggie in the hotel elevator. He uses a lit match to threaten her — the film's first overt physical threat to the lead. She finds Peter waiting in her room afterward.",
+      "annotations": [
+        {
+          "timestamp": "00:31:25",
+          "category": "craft",
+          "title": "James Coburn before he was the star",
+          "body": "Coburn made The Magnificent Seven in 1960 and The Great Escape earlier in 1963. Charade is the moment a character actor is being tested as a leading-quality screen presence. Donen lets him do the thing Coburn does — slow southern menace — at close range with a lit match and a movie star. The match-trick threat is staged in elevator-close blocking that wouldn't work with a less physically present actor.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_017",
+      "start_time": "00:32:00",
+      "end_time": "00:34:30",
+      "location": "Hotel hallway and Reggie's room",
+      "summary": "Peter walks Reggie home. The 'Do you know what's wrong with you? / No. What? / Nothing.' exchange — the film's most-quoted line and the formal beginning of the romance.",
+      "annotations": [
+        {
+          "timestamp": "00:34:11",
+          "category": "theme",
+          "title": "The most-quoted line in the film",
+          "body": "'Do you know what's wrong with you?' / 'No. What?' / 'Nothing.' This is the line every Charade fan remembers, and the structural joke is that the punchline is nothing — Peter is delivering a romantic compliment in the form of a non-answer. The audience expects a setup-and-punchline rhythm and gets a setup-and-deflation. Hepburn's reaction is the actual punchline. Stone wrote this and Grant performed it knowing it was the load-bearing romantic beat of the entire movie.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:33:45",
+          "category": "production",
+          "title": "Age-gap dialogue, openly aired",
+          "body": "Listen to the lines around the famous beat. Grant says 'I don't bite, you know — unless it's called for.' Reggie says 'Stop treating me like a child.' Grant: 'Then stop behaving like one.' Grant: 'I could already be arrested for transporting a minor above the first floor.' Stone is putting the 25-year age gap directly on the surface of every romantic exchange — an explicit Grant request, designed to disarm what would otherwise feel like a 1950s creep dynamic. The romance only works because the script never pretends the gap doesn't exist.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_018",
+      "start_time": "00:34:30",
+      "end_time": "00:36:30",
+      "location": "Reggie's hotel room",
+      "summary": "Scobie breaks in with his metal hand and demands the money. Peter chases him out the window across rooftops. Reggie is unhurt but Peter takes a fall and 'sprains his pride.'",
+      "annotations": [
+        {
+          "timestamp": "00:35:00",
+          "category": "craft",
+          "title": "First action set piece, brief by design",
+          "body": "Donen handles the rooftop pursuit in under two minutes and keeps it physical and small. He is not Hitchcock — Frame Rated's reviewer notes Donen 'doesn't really have the thriller chops to convincingly deliver suspense.' Donen knows this about himself. Watch how he refuses the long, aerial set piece a Hitchcock would build here. He gets in, executes the chase, gets out, and lets Cary Grant return to a hotel room with a sprained pride a minute later. The film is using Hitchcock's grammar but at half scale.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_019",
+      "start_time": "00:36:30",
+      "end_time": "00:38:30",
+      "location": "Hotel room (Tex's)",
+      "summary": "The three thieves meet to argue. Tex rebukes Scobie for going at Reggie alone. Tex makes Scobie give up his room so the gang can station themselves next to Reggie. The reveal that Scobie carries a second hidden weapon — a small backup.",
+      "annotations": [
+        {
+          "timestamp": "00:36:44",
+          "category": "production",
+          "title": "Three character actors at peak inflection",
+          "body": "This scene puts Coburn, Glass, and Kennedy in a room together. All three are within years of breakout. Coburn — The Great Escape, three months earlier. Kennedy — Cool Hand Luke Oscar, four years away. Glass — character work for the rest of the decade. Stone has written the trio as a comic-villain ensemble (the 'three Marx Brothers' line is in the script) and Donen lets them function as one. Watch the geometry: nobody upstages anyone else, and the metal hand stays in frame the whole time as a fourth character.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_020",
+      "start_time": "00:38:30",
+      "end_time": "00:40:30",
+      "location": "Reggie's room / hallway",
+      "summary": "Peter returns. Reggie tells him the truth — that the three men think she has $250,000 and they will kill her for it. He promises to help. The first time she calls him by name and asks him not to lie to her.",
+      "annotations": [
+        {
+          "timestamp": "00:40:17",
+          "category": "theme",
+          "title": "Promise me you'll never lie to me",
+          "body": "Reggie asks Peter to promise he'll never lie to her. He doesn't promise. The script gives him a non-answer about how people lie because they want something. The audience is being warned in the most direct way Stone is willing to write — the man Reggie is falling in love with will not commit to telling the truth, in this exact frame, while she is asking for it. The romance is built on a refusal that the script underlines and the actors play through.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_021",
+      "start_time": "00:40:30",
+      "end_time": "00:42:30",
+      "location": "Reggie's room",
+      "summary": "Scobie phones Reggie from next door, asks for 'Dyle.' Reggie hears this name for the first time and learns Peter has been operating under an alias. Peter calmly leaves and tells her to lock the door.",
+      "annotations": [
+        {
+          "timestamp": "00:40:51",
+          "category": "theme",
+          "title": "First name reveal — the structure begins",
+          "body": "'Is Dyle with you?' Scobie's phone call is the first time Reggie hears that the man she has been calling Peter Joshua has another name. From here the screenplay will deliver three more name reveals over the next 70 minutes — each staged as if it's the truth and the previous name was the lie, each one undermining what the audience just learned. Stone is announcing the four-name structure as a formal device. Watch how the reveal lands not on Peter's face but on Reggie's.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_022",
+      "start_time": "00:42:30",
+      "end_time": "00:44:00",
+      "location": "Reggie's hotel phone",
+      "summary": "Reggie phones Bartholomew in a panic. 'He says his name is Peter Joshua, but it isn't. It's Dyle.' Bartholomew agrees to meet her at Les Halles.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_023",
+      "start_time": "00:44:00",
+      "end_time": "00:46:30",
+      "location": "Les Halles meat market, Paris",
+      "summary": "Bartholomew meets Reggie among hanging carcasses. He explains the OSS gold operation: in 1944, five men were sent to deliver $250,000 in gold to the French Resistance. They buried it instead. The five were Charles, the three at the funeral, and a fifth man — Carson Dyle.",
+      "annotations": [
+        {
+          "timestamp": "00:44:30",
+          "category": "production",
+          "title": "Les Halles, Paris's belly",
+          "body": "Donen shoots the meat-market exposition scene at the actual Les Halles — the central food market of Paris, hung with carcasses, six years from being demolished by the city in 1971. This is documentary footage of a place that no longer exists. Donen could have set this scene in any office in Paris; he picked the market because the meat was the joke. Walter Matthau delivering CIA backstory while Reggie stands among hanging cattle is the visual gag that the entire scene hinges on, and the location was a one-shot.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:44:55",
+          "category": "craft",
+          "title": "Comic-relief exposition",
+          "body": "The hardest scene to write in any thriller is the one where someone has to explain the plot. Stone solves it by giving Hepburn punchlines while Matthau delivers the briefing — 'It's just lucky I'm not hanging next to one of those things right now,' 'It's like drinking coffee through a veil.' Donen lets Hepburn be funny across the entire exposition dump, which is the only thing that keeps the scene watchable. Compare to a Hitchcock exposition scene, which is normally played absolutely straight.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_024",
+      "start_time": "00:46:30",
+      "end_time": "00:48:30",
+      "location": "Les Halles",
+      "summary": "Bartholomew finishes the story: a German ambush wounded Scobie and killed Carson Dyle. Charles double-crossed the other three after the war. Bartholomew tells Reggie to find out who 'Mr. Dyle' really is. 'Your government is counting on you.'",
+      "annotations": [
+        {
+          "timestamp": "00:46:50",
+          "category": "history",
+          "title": "OSS, the actual organization",
+          "body": "The Office of Strategic Services was real — the U.S. wartime intelligence agency that ran covert operations in occupied Europe, including supply drops to the French Resistance. It dissolved in 1945 and was reconstituted in 1947 as the CIA, exactly as Bartholomew explains. Stone's premise (a five-man OSS detail going behind German lines with a $250,000 gold delivery) is the kind of operation OSS actually ran, with the kind of money it actually used. The thriller is hung on a real institutional history, which is part of why the backstory plays as plausible rather than as movie nonsense.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_025",
+      "start_time": "00:48:30",
+      "end_time": "00:50:00",
+      "location": "Hotel lobby",
+      "summary": "Reggie evades a tail in the streets and returns to her hotel. She has the front desk page 'Mr. Dyle' to a phone cabin and watches to see who answers.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_026",
+      "start_time": "00:50:00",
+      "end_time": "00:52:00",
+      "location": "Phone cabins / hotel",
+      "summary": "Peter answers under the name Dyle. Reggie confronts him by phone. He claims he is Carson Dyle's brother — that he is investigating the murder of his sibling and is on her side. Their call is cut off when Scobie ambushes Peter.",
+      "annotations": [
+        {
+          "timestamp": "00:50:59",
+          "category": "theme",
+          "title": "Second name reveal — Carson Dyle's brother",
+          "body": "Peter is now Alexander Dyle, brother of the dead OSS agent Carson Dyle, claiming to be working independently to avenge his sibling. The audience is being asked to throw out Peter Joshua and accept Alexander Dyle as the real man. Watch the script's craft: Stone delivers this reveal as if it solves the problem and Reggie can now trust him. The whole structural game of Charade is that each new name is offered as the truth and accepted by the audience as plausible, which is why the eventual deflation works.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_027",
+      "start_time": "00:52:00",
+      "end_time": "00:57:00",
+      "location": "Hotel rooftops",
+      "summary": "Scobie marches Peter at gunpoint to the rooftops above Paris. They fight along the slate tiles, Scobie trying to throw him off. Peter survives by impaling Scobie's metal hand on a window-cleaning bracket and leaving him hanging.",
+      "annotations": [
+        {
+          "timestamp": "00:53:00",
+          "category": "production",
+          "title": "Cary Grant fights on a roof at 59",
+          "body": "Watch the body in this scene. Grant is 59 years old and Donen is asking him to do a hand-to-hand fight on slate tiles five stories above Paris with a bigger, younger character actor. Grant's discomfort with action work is part of why he was about to retire — he made only three more films after this one. The fight is staged in cuts and middle shots, never the wide aerial a 35-year-old action lead would have gotten. Donen is filming a movie star who is openly aware that he can't do this kind of thing much longer, and the fight is better for the visible effort.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:55:00",
+          "category": "craft",
+          "title": "The metal hand becomes the weapon",
+          "body": "George Kennedy's prosthetic — the visual gag introduced at the funeral 35 minutes earlier — finally pays off as actual armament. He uses it to hook ledges, grip throats, and ultimately gets it impaled on a window-cleaning bracket and left dangling. Stone has been holding the metal hand in his pocket the whole movie waiting for this scene. The payoff is the kind of mechanical-cartoon violence Hitchcock would never quite commit to, and the kind a Donen musical would have used as choreography. It's both, at once.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_028",
+      "start_time": "00:57:00",
+      "end_time": "00:59:30",
+      "location": "Reggie's hotel room",
+      "summary": "Reggie cleans Peter's wounds with stinging antiseptic. He gives her his second alias: 'Alexander.' She tells the truthful Whitefoot / lying Blackfoot Indian riddle and asks if he is wearing moccasins.",
+      "annotations": [
+        {
+          "timestamp": "00:59:34",
+          "category": "theme",
+          "title": "The Whitefoot/Blackfoot riddle is the whole movie",
+          "body": "Reggie asks Alex how you can tell if anyone is lying. He tells her the riddle: there are two tribes, the Whitefeet always tell the truth and the Blackfeet always lie. You meet an Indian. He says he's a Whitefoot. Which is he? You can't tell — he's wearing moccasins. The riddle is the entire structural problem of Charade in two sentences. The film is a story about whether you can ever know if a man wearing moccasins is lying. The answer the script keeps returning is no, but you should fall in love with him anyway.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_029",
+      "start_time": "00:59:30",
+      "end_time": "01:01:30",
+      "location": "Reggie's hotel room",
+      "summary": "Reggie kisses Peter / Alex first. The age-gap line: 'Stop treating me like a child.' / 'Then stop behaving like one.' She tells him 'I think I love you' as the phone rings.",
+      "annotations": [
+        {
+          "timestamp": "01:00:24",
+          "category": "theme",
+          "title": "She kisses him",
+          "body": "Reggie is the one who initiates the kiss, the one who says 'I think I love you,' the one who makes the joke about the cleft in his chin. Grant doesn't move. The pursuer/pursued inversion that started at the Megève railing is now complete: at the romantic-commitment moment, the woman is the active partner and the man is the receiver. This was not in the original screenplay. It's there because Grant insisted, and it's the entire reason the romance lands without grossness.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:00:46",
+          "category": "production",
+          "title": "Stone wrote it for these two specifically",
+          "body": "Peter Stone said he 'had written with Cary Grant and Audrey Hepburn in mind.' He also said he chose Donen as director because Donen 'got stars.' The screenplay's romantic geometry is calibrated for two specific bodies and two specific reputations — Grant's late-career charm-cipher and Hepburn's wide-eyed determination. The line 'Alex, I think I love you' is written in Hepburn's voice, not the character's. Stone is screenwriting at the actor.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_030",
+      "start_time": "01:01:30",
+      "end_time": "01:03:30",
+      "location": "Tex's hotel room",
+      "summary": "Tex has kidnapped Sylvie's son Jean-Louis as leverage. The three remaining thieves and Peter and Reggie all crowd into the room. Peter floats his theory that one of the thieves has already killed Charles and is hiding it from the others.",
+      "annotations": [
+        {
+          "timestamp": "01:02:23",
+          "category": "craft",
+          "title": "Five characters and a child in one room",
+          "body": "Donen does the hardest blocking of the film here: five adult characters with conflicting motives, plus a small French boy, all crammed into a single hotel room. The shot has to keep all six legible without cutting too fast. Watch how Donen uses depth — Tex on the bed with the boy, the others standing, Reggie at the door — and how Stone gives every adult one motive to verbalize. The result feels like an Agatha Christie drawing-room scene, which is roughly the comparison Slant Magazine made (Charade as 'And Then There Were None').",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_031",
+      "start_time": "01:03:30",
+      "end_time": "01:06:30",
+      "location": "Hotel rooms — search montage",
+      "summary": "All five split up to search each other's rooms. Reggie and Peter tackle Charles's airline bag. Jean-Louis treats it as a game. Cross-cuts between Tex and Gideon searching, Reggie tossing the room with the boy.",
+      "annotations": [
+        {
+          "timestamp": "01:05:00",
+          "category": "craft",
+          "title": "The treasure hunt as Donen choreography",
+          "body": "Reggie and Jean-Louis tear apart the room like it's a game. Donen plays the search as physical comedy with a child as the partner — Hepburn and the boy as a duet, his unselfconscious delight pushing her panic into something close to play. The musical-director's instinct surfaces again: take a tense scene and choreograph it as a dance with a small partner. Compare to the Funny Face dance sequences, where Hepburn was paired with Astaire as a willing student.",
+          "spoiler_safe": true,
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_032",
+      "start_time": "01:06:30",
+      "end_time": "01:08:30",
+      "location": "Scobie's bathroom",
+      "summary": "Reggie finds Scobie face-down in his bathtub, drowned in his pajamas. The film's first dead-thief and the cleanest beat: a man named Scobie reduced to 'last week's news,' the same phrase he used to threaten Reggie.",
+      "annotations": [
+        {
+          "timestamp": "01:06:55",
+          "category": "reference",
+          "title": "Three years after Psycho",
+          "body": "A man drowned in his bathtub, in pajamas, found by the woman who thought she'd just heard him breathing. Charade comes out three years after Psycho (1960) and two years after Hitchcock has trained every Western audience to associate violence with bathrooms. Donen is borrowing the visual association without doing the explicit violence — he stages the body as found and still, never the act itself. He's leaning on Hitchcock's already-installed shower-room dread to do the work of his own scene.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "01:07:09",
+          "category": "theme",
+          "title": "The pajama gag becomes the body count",
+          "body": "Charles died in pajamas. Now Scobie has died in pajamas. The visual rhyme that started as a strange detail at the morgue is becoming a counting mechanism: every time the film shows you a man in pajamas, you should expect a body. Stone is engineering a running visual gag that the audience tracks pre-consciously and the police will state out loud at scene 33. By the third pajama-death the running joke will become a punchline Inspector Grandpierre delivers in French.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_033",
+      "start_time": "01:08:30",
+      "end_time": "01:10:00",
+      "location": "Hotel room — police arrival",
+      "summary": "Inspector Grandpierre returns. He chastises everyone for the absurdity of two pajama-related deaths in a row. He warns the survivors about the guillotine. Peter is now openly registered under his second name.",
+      "annotations": [
+        {
+          "timestamp": "01:09:16",
+          "category": "craft",
+          "title": "The guillotine speech as comic register check",
+          "body": "Grandpierre's monologue about how he's always wondered whether the guillotine blade causes 'no more than a slight tickling sensation' is the film stopping for forty seconds to make sure you're still in the right tonal lane. The script keeps refreshing the rom-com voice between deaths so the body count never becomes oppressive. Jacques Marin is playing the inspector as a continental Columbo with the menace half-buried under fussiness, and Donen lets him have the speech in a single uninterrupted shot.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_034",
+      "start_time": "01:10:00",
+      "end_time": "01:12:00",
+      "location": "Quai de Montebello, Seine riverside",
+      "summary": "Reggie and Peter walk along the Seine in front of Notre Dame, eating ice cream cones. Reggie's reference to 'Gene Kelly... when he danced down here by the river in An American in Paris' — Donen's home turf invoked by name in his own film.",
+      "annotations": [
+        {
+          "timestamp": "01:10:31",
+          "category": "reference",
+          "title": "Donen names his own movie",
+          "body": "Reggie says: 'Wouldn't it be nice if we were like that? Gene Kelly. Remember when he danced down here by the river in An American in Paris, without a care in the world?' Donen co-directed Singin' in the Rain with Kelly. He directed Funny Face. The line is Donen, in his own film, with Audrey Hepburn, on the actual quai in Paris, naming the Gene Kelly Paris musical out loud. It's the closest the film gets to Donen acknowledging that the romantic-thriller and the musical are the same form to him — both are about choreographing two bodies through a city.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:10:00",
+          "category": "production",
+          "title": "Quai de Montebello, real Notre Dame",
+          "body": "Reggie and Peter walk along the Quai de Montebello with the actual Notre-Dame cathedral in the background. Donen could have shot the scene against a process-screen plate. He didn't. Half of Charade is on location specifically so that scenes like this can use the real Paris as the visual argument for why you should believe the romance — these are two bodies in real space, not on a soundstage. Critics have called Paris 'the third lead in the movie,' and this is the scene that earns it.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_035",
+      "start_time": "01:12:00",
+      "end_time": "01:14:00",
+      "location": "Reggie's hotel bathroom",
+      "summary": "The drip-dry shower scene. Peter takes a shower fully clothed in his suit, demonstrating its waterproof construction. The most physical-comedy beat in the film and Cary Grant's most overt 'I am still that Cary Grant' moment.",
+      "annotations": [
+        {
+          "timestamp": "01:13:00",
+          "category": "craft",
+          "title": "The drip-dry payoff, an hour later",
+          "body": "Remember 'It's a drip-dry' from the empty apartment at the 14-minute mark? Here is the payoff. Cary Grant takes a shower fully clothed in his suit to demonstrate that the suit is waterproof, while reading the label out loud. It's the most overt physical-comedy beat in the film and the most overt 'I am still that Cary Grant' moment of his late career — a 59-year-old movie star letting his suit do slapstick because the script asked nicely. Stone planted the gag an hour earlier and trusted you to remember it. That's screenplay engineering on a 60-minute fuse.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:12:21",
+          "category": "reference",
+          "title": "The shower scene Hitchcock would not film",
+          "body": "Three years after Psycho made the shower a cinematic site of horror, Donen stages a shower scene as a flirtation. Reggie won't go in alone because she's afraid; Grant takes the shower for her, fully dressed, in a moment of physical comedy that is also genuinely romantic. The bathroom in this film has now hosted two scenes — Scobie's drowning and Grant's drip-dry suit demonstration — and Donen is openly using the comedic register against the horror register Hitchcock built. The contrast is the joke.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_036",
+      "start_time": "01:14:00",
+      "end_time": "01:15:00",
+      "location": "Reggie's hotel room",
+      "summary": "Bartholomew phones with the news that Carson Dyle had no brother. The second name is now exposed as a lie. Reggie's face does the entire scene.",
+      "annotations": [
+        {
+          "timestamp": "01:14:35",
+          "category": "craft",
+          "title": "A single line destroys the second alias",
+          "body": "'Carson Dyle had no brother.' Bartholomew delivers it as a phone call and the entire previous identity collapses on Hepburn's face in real time. Stone has built the second name's credibility for 25 minutes of screen time and demolished it in seven seconds. This is the script teaching the audience the rhythm of the four-name structure: each name will be confidently established and then knocked over by a single piece of new information, and you should not get attached to whichever name is current.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_037",
+      "start_time": "01:15:00",
+      "end_time": "01:17:30",
+      "location": "Outdoor restaurant",
+      "summary": "Reggie confronts Peter / Alex at dinner. He admits he is Adam Canfield, a professional thief. Third name reveal. 'Wonderful. Do you realize you've had three names in the past two days?' He admits openly that he wants the money.",
+      "annotations": [
+        {
+          "timestamp": "01:17:27",
+          "category": "theme",
+          "title": "Third name reveal — Adam Canfield, thief",
+          "body": "'Sorry. The name's Adam Canfield.' Reggie's reaction is the line of the scene: 'Wonderful. Do you realize you've had three names in the past two days? I don't even know who I'm talking to anymore.' Stone is making the screenplay's structural joke fully visible to the audience. The film is now openly admitting that the man Reggie loves has been three different people in 48 hours, and that the only stable thing about him is that whichever name he gives next is also probably a lie.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:17:54",
+          "category": "craft",
+          "title": "'Yes, but we're divorced.'",
+          "body": "Listen for this exchange — it's the script's running gag. Every time Reggie asks if there's a Mrs. [whatever-the-current-name-is], Grant says 'Yes, but we're divorced.' Stone uses the line at every name reveal: Mrs. Joshua, Mrs. Dyle, Mrs. Canfield, Mrs. Cruikshank. The joke is that the line is a noncommittal honest deflection — Grant is technically telling the truth about a different ex-wife each time, depending on which name is current. It's the most efficient piece of character work in the script.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_038",
+      "start_time": "01:17:30",
+      "end_time": "01:20:30",
+      "location": "Bateau-Mouche, Seine",
+      "summary": "Adam takes Reggie on a tourist boat down the Seine. The 'Charade' theme song plays diegetically over a shipboard performer. Adam and Reggie kiss as the title song goes by — the only place in the film the song is heard with vocals.",
+      "annotations": [
+        {
+          "timestamp": "01:19:56",
+          "category": "production",
+          "title": "The 'Charade' title song, sung",
+          "body": "Henry Mancini wrote the music. Johnny Mercer wrote the lyric. The song was nominated for the 1963 Academy Award for Best Original Song (it lost to 'Call Me Irresponsible'). Mancini said he composed it in under an hour, picturing Audrey Hepburn finding her stripped Paris apartment. This is the only place in the film where you hear the song with vocals — a shipboard performer on the Bateau-Mouche delivering a 'sad little Parisian waltz' as Adam and Reggie kiss. Donen has held the title song back for 80 minutes and deploys it now, at the most uncertain moment of the romance.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:19:46",
+          "category": "craft",
+          "title": "Romantic leitmotif at the dishonesty peak",
+          "body": "Watch when Donen chooses to play the love theme. It's not at the first kiss. It's not at the bedside scene. It's here, on a tourist boat, while Reggie is kissing a man she just learned is a professional thief and whose third alias she has no reason to trust. The song is doing the work of saying 'this is romantic' against a scene that, structurally, has no business being romantic. Donen is using the score to override the script's content. It's the move of a director whose first instinct is musical-theatre.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_039",
+      "start_time": "01:20:30",
+      "end_time": "01:22:30",
+      "location": "Hotel — Adam's room",
+      "summary": "Adam gets a 3:30 AM phone call summoning him to the lobby. He takes the elevator down. Mid-descent the elevator goes dark and stalls. The film's shortest, most claustrophobic beat: a body is in the elevator with him.",
+      "annotations": [
+        {
+          "timestamp": "01:21:30",
+          "category": "reference",
+          "title": "The elevator as Vertigo's spiral",
+          "body": "Critics have specifically called out this scene as Donen's borrowing from Hitchcock's love of the staircase as suspense apparatus — with the joke that here it's an elevator running up the center of one. Adam descends in a dark cage, the lights cut, the elevator stops, and a body is in the box with him. The vertical-claustrophobia move is straight out of Vertigo. Donen acknowledges the borrowing the way you'd expect: by overlaying it with a children's-game absurdity (a man in pajamas, again) so the suspense doesn't take itself fully seriously.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_040",
+      "start_time": "01:22:30",
+      "end_time": "01:23:30",
+      "location": "Hotel lobby",
+      "summary": "Gideon is found dead in the hotel elevator — also in his pajamas. Inspector Grandpierre returns again. 'Three of them, all in their pajamas? C'est ridicule.'",
+      "annotations": [
+        {
+          "timestamp": "01:22:03",
+          "category": "theme",
+          "title": "The pajama gag becomes the police complaint",
+          "body": "'Three of them, all in their pajamas? C'est ridicule.' Inspector Grandpierre states the running visual joke out loud. The audience has watched Charles, Scobie, and now Gideon all die in their pajamas, and the script makes the policeman speak the recurring image as evidence of how absurd this case has become. Stone is paying off the gag at the moment the cumulative weight is heavy enough to land. By the time you hear Grandpierre say 'pajamas' the fourth time, you understand it as the structural rhyme of the film.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_041",
+      "start_time": "01:23:30",
+      "end_time": "01:25:30",
+      "location": "Reggie's hotel room",
+      "summary": "Adam goes back to the airline bag. He tastes the tooth powder for heroin. Each item — passports, comb, pen, key, tin of tooth powder — is examined and rejected. Reggie tells Adam she loves him, but uses the wrong name.",
+      "annotations": [
+        {
+          "timestamp": "01:24:23",
+          "category": "craft",
+          "title": "The bag, looked at again",
+          "body": "Adam dumps the airline bag on the bed and goes through the inventory item by item, the same items Inspector Grandpierre listed at the morgue. Wallet. Comb. Pen. Key. Tooth powder. The film is making the audience look at these objects a second time, knowing that one of them is the answer and we're missing it. Stone does not let us see the answer in this scene. He is engineering the failure to find the MacGuffin so the eventual realization can land twenty minutes later. Note what is and isn't on the bed.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:25:59",
+          "category": "theme",
+          "title": "I love you Adam — using the wrong name",
+          "body": "Reggie says 'I love you, Adam.' She corrects: 'No. The last time I said, I love you, Alex.' The script is making the four-name structure into a problem you can't even confess love through. She has to date-stamp her affection. Stone gives the line as a sad joke and Hepburn plays it that way. The romance is partly a story about how two people can love each other when one of them won't tell the other his name.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_042",
+      "start_time": "01:25:30",
+      "end_time": "01:27:30",
+      "location": "UNESCO Headquarters (EURESCO conference)",
+      "summary": "Reggie is interpreting at the UNESCO/EURESCO conference. Adam slips in with a torn-up paper from Tex's wastebasket — the original police receipt. Charles's appointment book is missing, and Reggie remembers his last appointment was the Champs-Élysées gardens at 5 PM Thursday.",
+      "annotations": [
+        {
+          "timestamp": "01:25:30",
+          "category": "production",
+          "title": "UNESCO Headquarters playing 'EURESCO'",
+          "body": "The conference scene is shot inside the actual UNESCO Headquarters in Paris — the modernist Marcel Breuer / Pier Luigi Nervi building near the Eiffel Tower. Donen renames it 'EURESCO' for the film but uses the real architecture, the real translation booths, and real translation rigging. The scene is doing the same thing the Les Halles scene did: borrowing a working Paris institution as set dressing because it's cheaper and more credible than building one. The interior of UNESCO HQ is a real working multinational facility and Donen got 90 seconds inside it.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "01:26:45",
+          "category": "craft",
+          "title": "Hepburn's job becomes the scene's blocking",
+          "body": "Reggie is in a translator's booth, headphones on, mid-sentence in two languages. Adam is leaning over her trying to whisper plot information without disrupting the diplomatic feed. The blocking is the joke: a thriller exposition scene staged inside a job that requires the protagonist to keep talking through it in another language. Stone gave Hepburn a working-woman job 70 minutes ago specifically so this scene could exist. It's the screenwriter pre-loading a setting for a beat he wants to play later.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_043",
+      "start_time": "01:27:30",
+      "end_time": "01:30:00",
+      "location": "Champs-Élysées gardens",
+      "summary": "Adam and Reggie hunt through the open-air market for Charles's appointment. They realize they don't know what they're looking for. Then they spot Tex Panthollow in the crowd — he is also looking. The film cross-cuts the parallel discovery.",
+      "annotations": [
+        {
+          "timestamp": "01:29:20",
+          "category": "craft",
+          "title": "Parallel discovery, cross-cut",
+          "body": "Donen stages the stamp-market hunt as cross-cut: Adam looking, Reggie looking, Tex looking, all three converging on the same spot of grass without any of them knowing the other two are there. It's a Hitchcock-style geometric suspense beat — three characters, one location, the audience holds the only complete picture. Donen handles it efficiently and without a music sting. The discovery isn't the chase, it's the collision.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_044",
+      "start_time": "01:30:00",
+      "end_time": "01:32:30",
+      "location": "Champs-Élysées gardens",
+      "summary": "Tex catches up to Reggie demanding 'the envelope with the stamps on it.' He realizes he has been outmaneuvered: 'You greenhorn. You block-headed jackass. You nincompoop.' The MacGuffin is finally on screen.",
+      "annotations": [
+        {
+          "timestamp": "01:31:18",
+          "category": "theme",
+          "title": "You greenhorn — the MacGuffin lands",
+          "body": "Tex grabs the envelope expecting the fortune and finds the stamps already torn off, given away by Charles to a small boy. He explodes: 'You greenhorn. You block-headed jackass. You nincompoop.' This is the moment the film admits its central joke. The $250,000 has been hiding on the surface of an envelope the whole movie, in plain view of every character including the police, in plain view of the audience. It's the purest Hitchcockian MacGuffin reveal — the object pursued turns out to be both physically trivial and emotionally meaningless to everyone who ever cared about it.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:31:44",
+          "category": "reference",
+          "title": "Hitchcock's MacGuffin theory, executed",
+          "body": "Hitchcock famously defined a MacGuffin as the thing that drives the plot but doesn't matter in itself: the wine bottle uranium in Notorious, the microfilm in North by Northwest, the money in Psycho. Stone's stamps are the perfected version: physically tiny, technically valuable, and entirely beside the point of the actual story. The reveal of what the MacGuffin is doesn't unlock anything except how stupid everyone has been to chase it. This is the film's most explicit Hitchcock-borrowing and its most Hitchcockian flourish.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_045",
+      "start_time": "01:32:30",
+      "end_time": "01:34:00",
+      "location": "Champs-Élysées gardens / Sylvie's bench",
+      "summary": "Reggie finds Sylvie waiting and learns Jean-Louis took the rare stamps to the same market to trade them. The boy reappears with a fistful of common stamps and a wad of receipts. Tex is dead by the time they find him.",
+      "annotations": [
+        {
+          "timestamp": "01:32:53",
+          "category": "craft",
+          "title": "The boy as accidental thief",
+          "body": "Stone solves the where-did-the-stamps-go problem with the cleanest possible answer: Jean-Louis traded them for a stack of common stamps because he is six years old and they were pretty. The film has been showing us the boy's stamp-collecting hobby since the Megève scene 90 minutes ago. Watch how Stone has been planting the boy's trade book throughout — every appearance of Jean-Louis was a setup for this. This is screenplay engineering at its quietest.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_046",
+      "start_time": "01:34:00",
+      "end_time": "01:36:30",
+      "location": "Mr. Felix's stamp shop",
+      "summary": "The philatelist Mr. Felix appraises the three stamps: a Swedish four shilling ($85,000), a Hawaiian Blue ($65,000), and the Gazette Maldave ($100,000) — exactly the original $250,000 fortune. The MacGuffin resolution scene.",
+      "annotations": [
+        {
+          "timestamp": "01:34:42",
+          "category": "history",
+          "title": "Three real famous rare stamps",
+          "body": "Stone chose existing rare stamps for the reveal. The Swedish four shilling — 'Den Gula Fyraskillingen,' the Treskilling Yellow — is one of the most famous philatelic rarities in the world; the unique known specimen sold at auction in 1996 for $2.3 million. The Hawaiian Blue Missionaries are a real series whose collector did die under suspicious circumstances. The 'Gazette Maldave' is fictional but plausible. By using two real stamp legends, Stone makes the MacGuffin physically true in a way most movie MacGuffins aren't.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:35:29",
+          "category": "theme",
+          "title": "I'm not a thief, madame",
+          "body": "Mr. Felix the philatelist hands the stamps back. 'For a few minutes they were mine. That is enough.' It's the only purely virtuous character in the film — a man who could keep $250,000 worth of paper and instead returns it because he is interested in stamps, not money. Stone gives the moment to a minor French character actor and lets it sit. In a movie where everybody else has been lying for two hours, the philatelist's honesty is shocking enough that the screen has to pause for it.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_047",
+      "start_time": "01:36:30",
+      "end_time": "01:38:00",
+      "location": "Phone booth",
+      "summary": "Reggie phones Bartholomew. She tells him Tex is dead, that Tex wrote 'Dyle' on the floor, that Adam is the murderer. Bartholomew tells her to bring the stamps to the colonnade at the Palais Royale immediately.",
+      "annotations": [
+        {
+          "timestamp": "01:37:01",
+          "category": "craft",
+          "title": "Reggie tells Bartholomew the wrong man is the killer",
+          "body": "Reggie phones the man she trusts most and tells him Adam is the murderer. The audience does not yet know that the man on the other end of the phone is the actual murderer. Donen plays the call straight — Bartholomew sounds concerned, helpful, calm. The whole structural reversal of the climax is being set up in this 60-second phone call, and the only sign that anything is wrong is that the phone booth feels too small for what Reggie is doing in it.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_048",
+      "start_time": "01:38:00",
+      "end_time": "01:40:30",
+      "location": "Paris streets / metro",
+      "summary": "Reggie flees from Adam through the Paris streets and ducks down into the metro. She is followed and trapped in a phone booth at the Saint-Jacques station.",
+      "annotations": [
+        {
+          "timestamp": "01:38:30",
+          "category": "production",
+          "title": "Real Paris streets as chase scenery",
+          "body": "Donen films the chase sequence in actual Paris — Reggie ducks through traffic, into a real metro station, down real platforms, into a real phone booth. Compare to the equivalent moment in North by Northwest, which Hitchcock shot largely on the MGM backlot with Mount Rushmore as a process plate. Donen's strategy throughout has been the opposite: the city as documentary. The chase is more frightening because you can locate it on a Paris map. This is what 'Paris is the third lead' actually means — geography as protagonist.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_049",
+      "start_time": "01:40:30",
+      "end_time": "01:43:00",
+      "location": "Metro phone booth",
+      "summary": "Reggie phones the actual American Embassy and discovers that Hamilton Bartholomew left for the day and 'doesn't know any Mrs. Lampert.' The CIA contact she has been trusting is not who he claimed to be. Adam appears outside the booth.",
+      "annotations": [
+        {
+          "timestamp": "01:42:19",
+          "category": "craft",
+          "title": "The rug-pull, played in real time",
+          "body": "'Mr. Bartholomew? I don't know any Mrs. Lampert.' The actual American Embassy receptionist says Bartholomew left for the day and has no idea who Reggie is. The audience and Reggie discover the lie at the same instant — the CIA contact she has been trusting since the funeral is not who he claimed. Donen plays the discovery on Hepburn's face inside a glass phone booth in a metro station, in a single tight close-up. The film has been constructing this moment since the second scene at Bartholomew's office; the trick is that the entire previous trust relationship was a lie planted by the killer.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_050",
+      "start_time": "01:43:00",
+      "end_time": "01:46:00",
+      "location": "Palais-Royal Colonnade",
+      "summary": "Reggie surfaces into the Palais Royale gardens. Both Adam and 'Bartholomew' are waiting. Adam reveals from across the colonnade that Bartholomew is actually Carson Dyle, the supposedly-dead fifth man, who survived the war and has been killing the others one by one for revenge.",
+      "annotations": [
+        {
+          "timestamp": "01:43:32",
+          "category": "theme",
+          "title": "The fifth man is alive",
+          "body": "Adam reveals across the colonnade that 'Bartholomew' is actually Carson Dyle — the supposedly-dead OSS agent the entire backstory was built around. Carson survived the German ambush, spent ten months in a prison camp with bullets in his stomach, and has been killing the original four for revenge ever since. The reveal is the film's structural clean swap: the man we assumed was the last name on the list of victims turns out to be the killer of all the others. Stone has been hiding him in plain sight since the embassy office scene at the 20-minute mark.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:43:00",
+          "category": "production",
+          "title": "Palais-Royal Colonnade as itself",
+          "body": "The climactic showdown is staged at the Palais-Royal — the real 17th-century arcaded garden in central Paris, just north of the Louvre. Donen positions Adam and 'Bartholomew' on opposite sides of the wooden colonnade walkways with Reggie between them. The actual Palais-Royal columns are doing the work of separating the three. A Hollywood backlot version would have built three pretty arches; the real Palais-Royal gives Donen 60 columns in receding perspective and a working garden. Geography is the reason this scene reads as a chess problem.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:44:39",
+          "category": "reference",
+          "title": "Walter Matthau's villain monologue",
+          "body": "Matthau gets the kind of grief-driven killer monologue Hitchcock would normally give Bruno from Strangers on a Train or the wrong man's accuser in Notorious — a survivor's case for personal revenge. 'They left me there with five of them in my legs and my stomach. Ten months in a German prison camp.' Matthau plays it small, like a man who has rehearsed the speech for nineteen years. It is the only moment the film grants the antagonist any moral weight. Stone is borrowing Hitchcock's habit of letting the villain almost win the argument.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_051",
+      "start_time": "01:46:00",
+      "end_time": "01:47:30",
+      "location": "Comédie-Française portico",
+      "summary": "Reggie runs into the empty Comédie-Française portico. Carson Dyle pursues, monologuing to her about the German prison camp and the bullets he took. 'They left me there, Mrs. Lampert. They deserved to die.'",
+      "annotations": [
+        {
+          "timestamp": "01:46:30",
+          "category": "production",
+          "title": "Comédie-Française as the climactic stage",
+          "body": "The film's final pursuit happens on the steps and inside the Comédie-Française, the real French national theatre, founded by Molière. Donen ends his film about masks and false identities inside the building where French actors have been performing other people's identities since 1680. It's the most pointed location choice in the film. The villain is hunting the heroine through the home of theatrical pretense. The metaphor is right there in the architecture; you don't have to dig.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_052",
+      "start_time": "01:47:30",
+      "end_time": "01:49:30",
+      "location": "Theatre stage trapdoor",
+      "summary": "Reggie hides on a darkened stage. Carson Dyle stalks her among the props. Adam appears and triggers the stage trapdoor, dropping Carson Dyle to his death below. The vengeance plot resolves.",
+      "annotations": [
+        {
+          "timestamp": "01:48:00",
+          "category": "craft",
+          "title": "The literal stage trapdoor",
+          "body": "Adam triggers a trapdoor on the Comédie-Française stage and Carson Dyle drops to his death below. Donen has been escalating set-piece literalism throughout the film — the puppet show, the meat market, the elevator — and the finale resolves on the most theatrical machinery in the building. A villain killed by stage machinery is the kind of thing a musical-theatre director would write into a thriller. The murder weapon is the floor of a literal stage. It is the most Donen-esque kill possible.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_053",
+      "start_time": "01:49:30",
+      "end_time": "01:51:00",
+      "location": "Reggie's hotel room",
+      "summary": "Reggie is bandaging Adam's foot. She insists he turn the stamps over to the U.S. Embassy in the morning. He resists. She demands he tell her to do it. He won't.",
+      "annotations": [
+        {
+          "timestamp": "01:50:14",
+          "category": "theme",
+          "title": "Reggie sets the moral terms",
+          "body": "Adam wants to keep the stamps. Reggie demands he tell her — 'tell me to go to the embassy first thing in the morning and turn in those stamps.' He won't, so she will. The script has been giving Reggie agency since Megève, and the climactic ethical decision belongs to her, not to him. She will take the stamps to the U.S. government in spite of the man she loves, because that is what kind of woman the screenplay has built her into. Stone is paying off 110 minutes of pursuer/pursued inversion in a single domestic argument.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_054",
+      "start_time": "01:51:00",
+      "end_time": "01:52:30",
+      "location": "U.S. Embassy waiting area",
+      "summary": "Reggie arrives at the Treasury Department office on the second floor to surrender the stamps to a Mr. Cruikshank. Adam stays in the hall, claiming the sight of money being given away will give him hives.",
+      "annotations": []
+    },
+    {
+      "scene_id": "scene_055",
+      "start_time": "01:52:30",
+      "end_time": "01:53:30",
+      "location": "Brian Cruikshank's office",
+      "summary": "Reggie walks into Cruikshank's office and finds Adam already sitting behind the desk. Fourth name reveal: he is Brian Cruikshank, Treasury Department. The marriage proposal — 'I hope we have a lot of boys, we can name them all after you.' / 'Well, before we start that, may I have the stamps?'",
+      "annotations": [
+        {
+          "timestamp": "01:52:33",
+          "category": "theme",
+          "title": "Fourth name reveal — Brian Cruikshank",
+          "body": "Reggie walks into the Treasury Department office expecting a stranger and finds Adam already sitting behind the desk. Fourth name reveal: Brian Cruikshank. He's not a thief, he's a U.S. Treasury agent. The structural punchline of the entire film is that the man you've been told to mistrust four times has been a federal employee all along, and the sweet truth is the version that none of the previous lies prepared you for. The script has used the four-name structure to defer the most ordinary possible answer.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:52:53",
+          "category": "craft",
+          "title": "Reggie still doesn't believe him",
+          "body": "Watch the script's cleverness here. Reggie has been lied to so many times that even when the man finally tells her the truth, she demands proof. 'Not until you prove to me that you're really Brian Cruikshank.' Stone refuses to let the four-name gag resolve cleanly — even the fourth name has to fight for credibility. The entire film has been training her, and the audience, to assume the next reveal is also a lie. The marriage proposal is offered as the only available proof of identity ('I wouldn't lie on a license'), which is the screenplay's way of admitting that nothing else can be trusted.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:53:10",
+          "category": "theme",
+          "title": "I hope we have a lot of boys",
+          "body": "Reggie's last line is 'Oh, I love you, Adam, Alex, Peter, Brian, whatever your name is. I hope we have a lot of boys. We can name them all after you.' It's the perfect closing punchline of the four-name structure: the only way to use all four names without lying is to give them to four different children. Cary Grant's reply — 'Well, before we start that, may I have the stamps?' — is the line Peter Stone said in his Criterion commentary was his 'best closing line,' the one Mancini's score had originally swelled over. He finally gets to deliver it.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}

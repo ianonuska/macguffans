@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_103",
+  "annotations": [
+    {
+      "timestamp": "02:41:29",
+      "category": "theme",
+      "title": "\"No parent should watch their own child die\"",
+      "body": "Ellen Burstyn's elderly Murph sends Cooper away from her deathbed. The line inverts the entire weight of the film. Cooper spent the whole movie trying to be a parent reaching across time to his daughter, and now his daughter is the older one, sending him away because she can't bear to make him sit through the thing parents normally sit through. The relativity that cost him her childhood has given her permission to give him his life back. This is the single most emotionally strange exchange in the film, and it works because neither actor plays it as a twist.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "02:40:47",
+      "category": "craft",
+      "title": "\"I knew you'd come back\"",
+      "body": "Murph tells Cooper she always knew he was the ghost, and nobody believed her. That's the through-line of the entire film ending quietly in a hospital room. The ten-year-old who counted dust patterns on her bedroom floor was the only person in the movie who read the situation correctly from the beginning. Everyone else — her teachers, her brother, Professor Brand, Cooper himself — dismissed her. The film's payoff is not that Cooper saved the world. It's that Murph was right about the ghost, and she is the one who gets to say so.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

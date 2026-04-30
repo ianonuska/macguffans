@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_021",
+  "annotations": [
+    {
+      "timestamp": "00:30:16",
+      "category": "reference",
+      "title": "Why it's called the Lazarus mission",
+      "body": "The explorers are named after a specific resurrection. In the Gospel of John, Lazarus is the man Jesus raises from the dead after four days in the tomb — but the miracle only works because Lazarus had to die first. Cooper clocks this immediately: \"Sure, but he had to die in the first place.\" The name isn't NASA being cheerful. It's NASA being honest. The astronauts on these twelve missions were sent with the understanding that they were going into their own graves, and that any return was going to be a second life, not a continuation of the first one.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

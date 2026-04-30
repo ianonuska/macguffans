@@ -1,0 +1,37 @@
+{
+  "scene_id": "scene_050",
+  "annotations": [
+    {
+      "timestamp": "01:10:37",
+      "category": "theme",
+      "title": "Brand's disobedience is the first Plan A vs Plan B",
+      "body": "When Brand refuses Cooper's order and sprints for the data recorder, she's making the whole movie's ethical argument in one reckless choice: mission over people. She's right — the data is what they came for, and without it the Lazarus assessment is worthless. She's also wrong — going back costs Doyle his life. Nolan plants this exact dilemma here on purpose. When Brand later makes her 'love transcends dimensions' argument to defy orders again, you're supposed to remember she's already broken the chain of command once, under water, for a different reason that was also valid.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "01:11:48",
+      "category": "craft",
+      "title": "Doyle dies without ceremony",
+      "body": "Watch how the film refuses to dramatize Doyle's death. No slow motion, no cut to his face, no last exchange of looks, no beat where the chaos stops for him. He's there, then he's not, swept inside the same continuous catastrophe as everything else going wrong. Scorsese does the same thing when Tommy shoots Spider in Goodfellas — the refusal to ceremonially acknowledge a death is the point. Cooper and Brand don't get to mourn because the wave is still coming, and Nolan doesn't want you to have the emotional release either. The death only registers as a gap on the Ranger after the water passes.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "01:10:35",
+      "category": "craft",
+      "title": "The dialogue you can't hear",
+      "body": "Cooper is screaming at Brand. You can barely parse what he's saying. That isn't a mistake — it's Nolan's sound mix doing what he told engineers to let it do: drown the voices in the roar, because that's what the inside of an emergency actually sounds like. You are not supposed to follow the commands cleanly. You're supposed to feel as lost in the chaos as the people in it. Theatres complained about inaudible dialogue on Interstellar's release; Nolan refused to remix it. Scenes like this are the reason why.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:11:16",
+      "category": "theme",
+      "title": "\"Yes, you are. Yes, you are.\"",
+      "body": "Cooper's answer to 'I'm not gonna make it' isn't reassurance. It's refusal. He says it twice because the first time is to Brand and the second time is to himself — he's already lost Murph, not to death but to distance and his own choice, and he can't afford to lose anyone else on the same trip. Watch Cooper's whole arc through this line. Every time the film hands him a situation where he should accept an outcome, he refuses, and the refusals get more impossible as the movie goes on.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

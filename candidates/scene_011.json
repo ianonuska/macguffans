@@ -1,0 +1,36 @@
+{
+  "scene_id": "scene_011",
+  "candidates": {
+    "science": [
+      {
+        "timestamp": "00:15:04",
+        "category": "science",
+        "title": "Gravity as communication across dimensions",
+        "body": "Murph is trying Morse code, but the signal is actually binary \u2014 and it's not electromagnetic, it's gravitational. The film is building toward one of its core scientific ideas: that gravity is unique among the fundamental forces because, in certain theoretical frameworks involving extra dimensions (like brane cosmology), it can propagate across dimensional boundaries that light and other forces cannot cross. Kip Thorne's guidelines for the film required that all speculative physics \"spring from science,\" and this is rooted in real proposals from string theory and braneworld scenarios where gravity leaks between branes precisely because gravitons aren't confined to a single brane the way photons are.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:14:52",
+        "category": "science",
+        "title": "Murph is doing real science here",
+        "body": "Cooper told Murph earlier to \"record the facts, analyze, get to the how and the why, then present your conclusions.\" That's exactly what she's doing \u2014 counting intervals, looking for patterns, testing a hypothesis (Morse code). She's wrong about the encoding (it's binary, not Morse), but her methodology is sound. The film is quietly demonstrating that the scientific method works even when your initial hypothesis is off. You get closer to the truth by being systematic, not by being right on the first try.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:14:52",
+        "category": "science",
+        "title": "The anomaly is gravitational, not magnetic",
+        "body": "Cooper just finished resetting every compass and GPS on the farm to compensate for an anomaly he can't explain. Now Murph is showing him books knocked off shelves in specific patterns. The film is distinguishing between two different anomalies \u2014 the regional magnetic/gravitational disturbance affecting the combines, and this localized gravitational phenomenon in Murph's room. Both are caused by gravity manipulated from a higher dimension, but Cooper doesn't have the framework to connect them yet. The dust patterns that fell in the previous scene formed lines \u2014 not random scatter \u2014 because gravity was selectively pulling particles downward in a structured way.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "production": [],
+    "reference": [],
+    "history": [],
+    "craft": [],
+    "theme": []
+  }
+}

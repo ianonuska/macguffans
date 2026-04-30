@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_042",
+  "annotations": [
+    {
+      "timestamp": "01:25:30",
+      "category": "production",
+      "title": "UNESCO Headquarters playing 'EURESCO'",
+      "body": "The conference scene is shot inside the actual UNESCO Headquarters in Paris — the modernist Marcel Breuer / Pier Luigi Nervi building near the Eiffel Tower. Donen renames it 'EURESCO' for the film but uses the real architecture, the real translation booths, and real translation rigging. The scene is doing the same thing the Les Halles scene did: borrowing a working Paris institution as set dressing because it's cheaper and more credible than building one. The interior of UNESCO HQ is a real working multinational facility and Donen got 90 seconds inside it.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "01:26:45",
+      "category": "craft",
+      "title": "Hepburn's job becomes the scene's blocking",
+      "body": "Reggie is in a translator's booth, headphones on, mid-sentence in two languages. Adam is leaning over her trying to whisper plot information without disrupting the diplomatic feed. The blocking is the joke: a thriller exposition scene staged inside a job that requires the protagonist to keep talking through it in another language. Stone gave Hepburn a working-woman job 70 minutes ago specifically so this scene could exist. It's the screenwriter pre-loading a setting for a beat he wants to play later.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

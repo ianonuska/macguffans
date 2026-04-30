@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_001",
+  "annotations": [
+    {
+      "timestamp": "00:00:25",
+      "category": "theme",
+      "title": "The film's thesis is on a card",
+      "body": "Keaton tells you the joke before the film starts: don't try to do two things at once. The Boy is going to try anyway, the dream sequence is going to let him do it for twenty minutes, and the final shot is going to admit it can't last. This is the only intertitle in the film that explains anything. From here on the movie shows.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:00:25",
+      "category": "craft",
+      "title": "Keaton minimizes intertitles on principle",
+      "body": "A 1924 comedy this length would normally be carrying 60-100 intertitles. Sherlock Jr. has roughly two dozen, and most of them are character names. Keaton trusted the audience to read faces, props, and pantomime — and he's signaling that intent in the first card by burying his only direct piece of authorial commentary in the form of a proverb, like he's slightly embarrassed to be telling you anything at all.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

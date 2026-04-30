@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_017",
+  "annotations": [
+    {
+      "timestamp": "00:22:15",
+      "category": "reference",
+      "title": "Hearts and Pearls is a parody",
+      "body": "The film-within-the-film has a subtitle: \"Hearts and Pearls or The Lounge Lizard's Lost Love.\" That title is making fun of every society-crook melodrama in 1924 release — pearls in a vault, slick villain, summoning of a great detective. Keaton is doing the genre and mocking it at the same time, the way a kid who's seen too many movies can love and ridicule the same scene. The dream's whole architecture is built out of clichés the projectionist has been screening for years, which is the most honest thing the film can say about how movies live in the mind of someone who watches them for a living.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

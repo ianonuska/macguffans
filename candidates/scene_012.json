@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_012",
+  "candidates": {
+    "reference": [
+      {
+        "timestamp": "00:16:00",
+        "category": "reference",
+        "title": "The Dust Bowl interviews are real",
+        "body": "The elderly voices you've been hearing throughout the film \u2014 describing dust on plates, sheets over faces \u2014 are not actors. They're real interview subjects from Ken Burns's 2012 documentary The Dust Bowl. Nolan contacted Burns and producer Dayton Duncan and got permission to weave actual testimony from 1930s survivors into a science fiction film set in the future. It's a disorienting choice: the film is telling you this future has already happened once before.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:16:45",
+        "category": "reference",
+        "title": "\"We used to look up at the stars\"",
+        "body": "Cooper's lament \u2014 that humanity has gone from looking up at the stars to looking down at the dirt \u2014 is the film's most direct echo of the real-world debate around the end of the Space Shuttle program in 2011. Jonathan Nolan has said he was \"pessimistic about the Space Shuttle program ending and how NASA lacked financing for a human mission to Mars.\" The entire first act is built on that anxiety: a world that has decided exploration is a luxury it can't afford.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:16:29",
+        "category": "reference",
+        "title": "Donald channels the Dust Bowl's survivors",
+        "body": "Donald's line \u2014 \"six billion people, every last one of them trying to have it all\" \u2014 frames the blight as a consequence of consumption, which tracks directly with the historical Dust Bowl. That crisis wasn't purely natural either: settlers destroyed native grasses with deep plowing, and when drought came, the topsoil simply blew away. Nolan planted 500 acres of real corn in Alberta and destroyed it on camera to make the parallel visceral rather than metaphorical.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:15:55",
+        "category": "reference",
+        "title": "Tarkovsky's wind and dust",
+        "body": "Nolan has cited Andrei Tarkovsky's Mirror (1975) as an influence on \"elemental things in the story to do with wind and dust and water.\" This porch conversation \u2014 two men staring out at a dying landscape while the wind blows \u2014 has a Tarkovskian patience to it. Quentin Tarantino noticed the same thing: \"That's almost something you expect from Tarkovsky or Malick, not a science fiction adventure movie.\"",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "history": [],
+    "production": [],
+    "theme": [],
+    "craft": [],
+    "science": []
+  }
+}

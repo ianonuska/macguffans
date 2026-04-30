@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_018",
+  "candidates": {
+    "science": [],
+    "craft": [
+      {
+        "timestamp": "00:24:38",
+        "category": "craft",
+        "title": "TARS is a puppet, not CGI",
+        "body": "That blocky monolith walking toward Cooper is actor Bill Irwin inside a practical puppet rig, filmed on set and then digitally cleaned to remove Irwin's body. Nolan deliberately rejected anthropomorphic robot designs \u2014 no face, no arms, no humanoid proportions. The result is a machine that moves with uncanny weight and physicality precisely because it's a real object interacting with real light and real actors. Most of TARS's scenes were achieved this way, with CGI used only to erase Irwin, not to create the robot.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:25:03",
+        "category": "craft",
+        "title": "The interrogation uses IMAX handheld",
+        "body": "Van Hoytema retooled an IMAX camera to be hand-held for interior scenes like this \u2014 something that hadn't really been done before on a Nolan film. IMAX cameras are enormous and deafeningly loud, so shooting a tense close-quarters interrogation with one is a deliberate choice to give these intimate, dialogue-heavy moments the same visual density and resolution as the space sequences. The grain, the shallow focus, the sheer amount of visual information in the frame \u2014 that's 70mm film doing what digital can't quite replicate.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:25:19",
+        "category": "craft",
+        "title": "Cooper fights a robot, not a person",
+        "body": "Notice how Nolan stages Cooper's defiance here: he's physically grappling with a machine, not a human guard. It's a small but telling directorial choice. The film keeps asserting that the line between human and mechanical is blurry \u2014 TARS has a humor setting and a discretion setting, and Cooper instinctively treats him as a sparring partner rather than an appliance. Nolan lets the comedy of Cooper trash-talking a rectangle do the character work that exposition would fumble.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:24:38",
+        "category": "craft",
+        "title": "Nolan withholds the reveal",
+        "body": "This scene is a masterclass in delayed information. The facility is shot as a threat \u2014 armed robots, tasers, interrogation lighting \u2014 before the audience or Cooper learns it's NASA. Nolan could have scored this with warmth or wonder, but instead he plays it as a capture sequence. The craft choice is to make the audience feel Cooper's disorientation first, so that the eventual reveal of what this place actually is lands as relief rather than exposition.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "reference": [],
+    "history": [],
+    "production": [],
+    "theme": []
+  }
+}

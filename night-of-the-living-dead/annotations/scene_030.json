@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_030",
+  "annotations": [
+    {
+      "timestamp": "01:18:06",
+      "category": "history",
+      "title": "'Search and destroy' inside the broadcast",
+      "body": "The Pentagon's actual term for Westmoreland-era counterinsurgency strategy in Vietnam is in the diegetic broadcasts of Night of the Living Dead. By October 1968, every American who watched the network news every night knew the phrase. To put it inside a horror film about armed Americans hunting bodies in a Pennsylvania field is not a subtle move. The Vietnam reading of the film \u2014 Sumiko Higashi's canonical academic close-reading, Elliot Stein's Village Voice piece \u2014 has its central textual evidence in this two-minute insert.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:20:15",
+      "category": "production",
+      "title": "Bill Cardille and George Kosana playing themselves",
+      "body": "Bill 'Chilly Billy' Cardille is the actual host of Chiller Theatre on Pittsburgh WIIC Channel 11, on screen in the role of himself. To a Pittsburgh audience in the Fulton Theater on October 1, 1968, his face was already a fixture of late-night television. George Kosana, who plays Sheriff McClellan, was the production manager of the film, not a working actor \u2014 his improvised line 'Yeah, they're dead. They're all messed up' is the way a real Pittsburgh production manager would talk to a real Pittsburgh television personality. The seam between the diegesis and 1968 Pittsburgh is hidden because the people on screen are themselves.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:20:37",
+      "category": "craft",
+      "title": "The most overt journalism mimicry in the film",
+      "body": "The Cardille interview is composed exactly the way a real local-news man-on-the-street piece would be composed. The microphone, the field framing, the sheriff's affect, the conversational bureaucracy of the answer about timelines. Romero is not parodying TV news. He is doing it. Every later horror film that pretended to be a documentary \u2014 The Blair Witch Project, Cannibal Holocaust, Cloverfield, the entire found-footage cycle \u2014 is a child of this Cardille interview, even though most of them came thirty years later.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_048",
+  "annotations": [
+    {
+      "timestamp": "01:07:14",
+      "category": "theme",
+      "title": "The whole film in one cockpit line",
+      "body": "CASE offers to disable the flight feedback and Cooper says, 'No. I need to feel the air.' That line is Interstellar's entire thesis. The film keeps arguing that human intuition — the pilot's feel, the parent's love, the hunch that can't be reduced to math — is a form of information the machine can't access. Every later choice Cooper makes and every argument Brand makes about love being a quantifiable force is pre-stated right here, in a throwaway exchange with a robot.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:06:30",
+      "category": "craft",
+      "title": "The argument about fuel is about Murph",
+      "body": "When Cooper tells CASE he'll use aerodynamic braking instead of retro-thrusters, it reads like a cowboy move. It isn't. They're descending into the zone where one hour on the surface equals seven Earth years — every liter of fuel they burn is time, and time on Miller's planet is Murph's life. Cooper isn't arguing about flying technique. He's calculating how many years of his daughter he's willing to spend on a safer approach.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:06:25",
+      "category": "craft",
+      "title": "Why the camera feels wrong",
+      "body": "Hoyte van Hoytema retooled an IMAX camera to be hand-held specifically for interior shots like this one — nobody had done that before. IMAX is usually the format of awe: vast, locked-down, monumental. Nolan uses it the other way in the cockpit — a 70mm frame that shakes because a person is holding it, which your eye doesn't expect from this format. That's why the descent feels unstable in a way the exterior space shots don't. The camera is doing the G-forces for you.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

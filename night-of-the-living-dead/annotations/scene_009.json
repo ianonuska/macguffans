@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_009",
+  "annotations": [
+    {
+      "timestamp": "00:13:54",
+      "category": "production",
+      "title": "Duane Jones's first thirty seconds",
+      "body": "This is Duane Jones's entrance and he does not get a hero introduction. He walks in, scans the room, asks the practical questions ('Is there a key?' 'Truck is outta gas'), and starts moving objects. Within three minutes he has killed two ghouls and started a fire. The casting decision \u2014 Black actor in the lead role of a 1968 horror film \u2014 is in the room from the first second of his presence, and Romero refuses to underline it. The film just cuts to him working.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:14:26",
+      "category": "production",
+      "title": "Jones rewrote his own dialogue",
+      "body": "Russo's original draft of Ben had stereotypical phonetic dialogue \u2014 'Ahm outa gas,' 'Soons they fin' out about us,' the dialect cues that 1960s American screenwriting routinely attached to Black supporting characters. Jones, a University of Pittsburgh graduate who had also studied at the Sorbonne and held an M.A. from NYU, refused to read it that way. Karl Hardman's account: 'Duane simply refused to do the role as it was written. Duane himself upgraded his own dialogue.' What the audience hears is Jones writing his own character on set so it could not be heard the way American horror cinema had been used to hearing Black characters.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_092",
+  "annotations": [
+    {
+      "timestamp": "02:20:01",
+      "category": "reference",
+      "title": "The tesseract is 2001's bedroom, redesigned",
+      "body": "Stanley Kubrick ended 2001: A Space Odyssey with Bowman finding himself in an impossible neoclassical bedroom where he watched older and older versions of himself. Nolan is doing the exact same move, with a specific twist: instead of one bedroom, Cooper is inside infinite copies of Murph's childhood bedroom arrayed as a four-dimensional volume. Kubrick kept his bedroom mysterious; Nolan wants his decoded. The tesseract is Nolan saying the old masterpiece was right that the gate is a room, and also that the room is about a parent and a child, not an astronaut and an alien. It's the most specific and most reverent quotation in the film.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "02:20:43",
+      "category": "science",
+      "title": "What a four-dimensional space would look like from the inside",
+      "body": "The visualization of the tesseract is built from a real problem: how do you show a three-dimensional being experiencing a space that treats time as a physical axis? Thorne's answer in the research notes for the film was that time would appear as a direction you could walk — every moment of Murph's bedroom visible as a slice you could approach. The infinite repeating library structure is a literal attempt to render what five-dimensional beings would give a three-dimensional visitor as a user interface. This is the film's most speculative sequence and also the one whose geometry was most carefully worked out beforehand.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

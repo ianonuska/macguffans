@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_018",
+  "annotations": [
+    {
+      "timestamp": "00:25:16",
+      "category": "production",
+      "title": "TARS is a refusal of the anthropomorphic robot",
+      "body": "Nolan specifically didn't want a robot with a face. TARS is a 1.5-meter quadrilateral — four blocks that hinge and subdivide in strict proportion, because Nolan built the design philosophy around mathematics instead of biology. Bill Irwin physically puppeteered and voiced TARS on set; his body was digitally painted out in post. The reason TARS feels like a character despite having no features is that the movement underneath is a trained Broadway mime, not an animator's approximation of one. When TARS pivots a block to \"look\" at Cooper, there is a human making it look, one frame at a time.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

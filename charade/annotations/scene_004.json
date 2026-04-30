@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_004",
+  "annotations": [
+    {
+      "timestamp": "00:05:42",
+      "category": "theme",
+      "title": "The pursuer/pursued inversion announces itself",
+      "body": "Cary Grant was 59 and uncomfortable about it. He insisted on screenplay rewrites that made Audrey Hepburn the active romantic agent and made him the reluctant one. The inversion is loaded into the very first line of their meeting: 'I already know an awful lot of people. Until one of them dies I couldn't possibly meet anyone else.' Hepburn moves toward Grant, not the other way around. Without this rewrite Charade is a 1950s May–December fantasy. With it, it's a self-aware comedy in which a smart younger woman is in charge of her own life and choosing this man knowingly.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:06:23",
+      "category": "reference",
+      "title": "Cary Grant playing 'Cary Grant'",
+      "body": "Grant has done this routine before — the charming cipher who may or may not be lying, met by chance in a glamorous European setting. He did it for Hitchcock in Notorious (1946), To Catch a Thief (1955), and North by Northwest (1959). By 1963 the act is fully self-conscious. The 'Peter Joshua' he gives Reggie is a Grant performance about being a Grant performance — the audience is supposed to feel they've already met this man four times.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:06:45",
+      "category": "production",
+      "title": "Grant's penultimate film",
+      "body": "Charade is Grant's third-to-last picture. He retires after Walk, Don't Run in 1966, three years from now. By the time he meets Hepburn at this railing, he is already deciding to leave acting. Grant reportedly told colleagues afterward: 'All I want for Christmas is to make another movie with Audrey Hepburn.' His late-career discomfort with romantic leads got met here with a screenplay engineered to defuse it.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_011",
+  "annotations": [
+    {
+      "timestamp": "00:20:07",
+      "category": "production",
+      "title": "Walter Matthau before he was Walter Matthau",
+      "body": "This is one of Matthau's biggest roles to date — he won't make The Fortune Cookie with Lemmon for another three years and he won't be a household name until The Odd Couple in 1968. Donen casts him here as a counterweight to Cary Grant: a rumpled, sandwich-eating, slightly pathetic civil servant standing opposite the most polished movie star alive. The contrast is the joke. Watch how much screen time Matthau wins by not trying to compete with Grant's elegance.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:20:45",
+      "category": "craft",
+      "title": "The sandwich routine as defense",
+      "body": "Bartholomew offers Reggie a chicken sandwich, eats one himself, fishes through a lunch bag, complains about his dry cleaner. Donen lets Matthau dominate a static office scene with the most mundane physical business he can find. The actor isn't reaching for menace; he's burying it under lunch. The scene is doing two things: it's giving Reggie (and the audience) a reason to trust the man, and it's letting a character actor disappear into someone you'd never look twice at.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

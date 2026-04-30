@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_038",
+  "annotations": [
+    {
+      "timestamp": "01:34:17",
+      "category": "theme",
+      "title": "The visual vocabulary of Birmingham 1963",
+      "body": "The men with rifles, the hunting dogs, the unceremonious sweep of an open Pennsylvania field at dawn, the dragging of a Black man's body across the ground. David Pilgrim of the Jim Crow Museum: 'the posse \u2014 heavily-armed white people with aggressive police dogs \u2014 recalls patrollers, lynch mobs, and police forces used against Civil Rights protesters.' The 1968 audience for this film had been seeing the same visual vocabulary on the network news for years \u2014 Bull Connor's police dogs in Birmingham in 1963, the Selma photographs in 1965, the Pittsburgh Hill District in April 1968 after the King assassination. Romero does not have to point at any of this. The audience brings it into the theater.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:34:30",
+      "category": "production",
+      "title": "Stills shot on a separate camera",
+      "body": "Romero had a still photographer on set during the dawn-posse sequence shooting black-and-white stills of the disposal, framed and captured the way a newspaper photographer would frame and capture them. These were not behind-the-scenes shots. They were composed for use in the film itself. The stills you see in the closing-credits sequence were photographed on different equipment, in a different format, by a different process from the moving footage. The shift in register at the climax is engineered.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

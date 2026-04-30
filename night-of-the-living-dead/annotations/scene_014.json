@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_014",
+  "annotations": [
+    {
+      "timestamp": "00:25:11",
+      "category": "craft",
+      "title": "Romero gives Ben a monologue instead of a montage",
+      "body": "We never see the gas truck and the fifty ghouls outside Beekman's diner. We hear Ben tell us about it. This is partly a budget decision \u2014 Image Ten could not afford to stage a tanker-truck stunt with a horde \u2014 and partly a craft decision. The audience does the imagining, and the imagining is more frightening than any cutaway could have been. The film is treating Ben as a witness in a documentary, not a hero in a horror picture, and the testimonial mode is the documentary's mode.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:27:57",
+      "category": "craft",
+      "title": "'They scattered through the air, like bugs'",
+      "body": "Ben's quietest line is the most disturbing one. He drove the truck through them and they did not run. They scattered like bugs. The film has not told the audience yet that the things outside have no self-preservation instinct, no fear, no negotiation, no stopping. Ben tells us in seven words. Every later zombie film inherits this fact and most of them are not as economical about it.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

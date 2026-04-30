@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_050",
+  "annotations": [
+    {
+      "timestamp": "01:43:32",
+      "category": "theme",
+      "title": "The fifth man is alive",
+      "body": "Adam reveals across the colonnade that 'Bartholomew' is actually Carson Dyle — the supposedly-dead OSS agent the entire backstory was built around. Carson survived the German ambush, spent ten months in a prison camp with bullets in his stomach, and has been killing the original four for revenge ever since. The reveal is the film's structural clean swap: the man we assumed was the last name on the list of victims turns out to be the killer of all the others. Stone has been hiding him in plain sight since the embassy office scene at the 20-minute mark.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:43:00",
+      "category": "production",
+      "title": "Palais-Royal Colonnade as itself",
+      "body": "The climactic showdown is staged at the Palais-Royal — the real 17th-century arcaded garden in central Paris, just north of the Louvre. Donen positions Adam and 'Bartholomew' on opposite sides of the wooden colonnade walkways with Reggie between them. The actual Palais-Royal columns are doing the work of separating the three. A Hollywood backlot version would have built three pretty arches; the real Palais-Royal gives Donen 60 columns in receding perspective and a working garden. Geography is the reason this scene reads as a chess problem.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:44:39",
+      "category": "reference",
+      "title": "Walter Matthau's villain monologue",
+      "body": "Matthau gets the kind of grief-driven killer monologue Hitchcock would normally give Bruno from Strangers on a Train or the wrong man's accuser in Notorious — a survivor's case for personal revenge. 'They left me there with five of them in my legs and my stomach. Ten months in a German prison camp.' Matthau plays it small, like a man who has rehearsed the speech for nineteen years. It is the only moment the film grants the antagonist any moral weight. Stone is borrowing Hitchcock's habit of letting the villain almost win the argument.",
+      "spoiler_safe": false,
+      "confidence": "medium"
+    }
+  ]
+}

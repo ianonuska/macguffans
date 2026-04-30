@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_065",
+  "candidates": {
+    "theme": [
+      {
+        "timestamp": "01:37:23",
+        "category": "theme",
+        "title": "Mann's tears reveal the film's central fear",
+        "body": "Mann's weeping at the sight of another human face is the most emotionally naked moment in the film so far \u2014 and the film is using it to set a trap. Interstellar is arguing that the survival instinct and the need for human connection are not the same thing, and that confusing them is catastrophic. Mann's overwhelming relief here is genuine, but it's also the emotion of a man who has already betrayed the mission to satisfy it. Nolan is showing you that love and need can look identical from the outside, and that the difference between Cooper's bond with Murph and Mann's desperation is the difference between selflessness and self-preservation wearing the same mask.",
+        "spoiler_safe": false,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "01:37:40",
+        "category": "theme",
+        "title": "Lazarus is not just a name",
+        "body": "\"You have literally raised me from the dead.\" Mann says this like gratitude, but the film means it as warning. The Lazarus missions are named for the biblical figure who returned from death \u2014 but Interstellar keeps asking what comes back and whether it's whole. Mann was dead to the world, and what revives is not the heroic explorer Brand described. The film is quietly arguing that isolation doesn't purify people; it breaks them. This is the anti-2001 position: Kubrick's astronauts were too calm to be human, but Nolan's are too human to be trusted.",
+        "spoiler_safe": false,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "01:37:43",
+        "category": "theme",
+        "title": "The cost of being \"the best of us\"",
+        "body": "Earlier, Brand called Mann \"remarkable\" and \"the best of us\" \u2014 the person who inspired eleven others to volunteer for near-certain death. Now watch how the film frames his revival: he's shaking, weeping, clinging to Cooper like a child. The film isn't mocking him. It's making a serious claim that heroism and fragility are not opposites. The same qualities that made Mann brave enough to go also made him vulnerable enough to crack. Interstellar refuses the comforting idea that courage is a permanent state.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "01:36:00",
+        "category": "theme",
+        "title": "The frozen world mirrors Mann's interior",
+        "body": "Nolan cited Tarkovsky's Mirror as an influence on the elemental imagery of the film \u2014 wind, dust, water. Mann's planet extends this logic: it is a world of frozen surfaces concealing nothing underneath. The beauty is real but the promise of life beneath it is not. Every planet the crew visits is a thesis statement about hope and its limits. Miller's planet was time devouring itself. Mann's is a world where the surface is a lie. The film is building toward the argument that the only honest signal in the universe is the one between people who love each other.",
+        "spoiler_safe": false,
+        "confidence": "medium"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "production": [],
+    "history": [],
+    "craft": []
+  }
+}

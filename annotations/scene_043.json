@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_043",
+  "annotations": [
+    {
+      "timestamp": "00:58:06",
+      "category": "science",
+      "title": "Why the wormhole is a sphere",
+      "body": "Every pop-culture wormhole you've seen is a flat portal — a door you walk through. That depiction is a lie of dimensional convenience. A real wormhole in three-dimensional space is a three-dimensional object, and a three-dimensional hole in space is a sphere: a closed surface you can approach from any angle. Romilly gets the scene where he explains this with two chalkboard gestures, and the film makes sure it's shot as a sphere because the physics requires it. Kip Thorne's equations produced the visualization, and the DNEG team actually wrote a new renderer to draw it, because standard light-ray tracing assumes light travels in straight lines and this sphere doesn't.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

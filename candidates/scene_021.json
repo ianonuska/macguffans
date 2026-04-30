@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_021",
+  "candidates": {
+    "reference": [],
+    "production": [],
+    "theme": [
+      {
+        "timestamp": "00:30:02",
+        "category": "theme",
+        "title": "Leaving as salvation, not abandonment",
+        "body": "\"We're not meant to save the world. We're meant to leave it.\" This line is the film's thesis statement, and it's designed to make you uncomfortable. Interstellar is arguing that the deepest form of love for a place \u2014 or a person \u2014 might be the willingness to let go of it. The entire rest of the movie will test whether Cooper can hold this belief without it destroying his relationship with his daughter.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:31:01",
+        "category": "theme",
+        "title": "The wormhole as a moral argument",
+        "body": "Brand frames the wormhole as evidence of benevolent intent: \"Whoever they are, they appear to be looking out for us.\" The film is sneaking in a theological structure \u2014 something unexplained has opened a door at the exact moment humanity needs it. Nolan is asking whether the universe is indifferent or responsive. Cooper's willingness to walk through that door is presented not as recklessness but as a kind of faith, which the film will later argue is indistinguishable from love.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:30:14",
+        "category": "theme",
+        "title": "Lazarus: the cost of hope",
+        "body": "The Lazarus missions are named after the man Jesus raised from the dead \u2014 but Cooper immediately catches the dark half: \"He had to die in the first place.\" This is the film tipping its hand about what it thinks heroism costs. Every act of salvation in Interstellar requires someone to sacrifice something irreplaceable. The twelve volunteers gave up any chance of return. The film is arguing that hope isn't optimism \u2014 it's what you're willing to lose.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:31:12",
+        "category": "theme",
+        "title": "Cooper chosen or choosing?",
+        "body": "\"Something sent you here. They chose you.\" Brand is offering Cooper a narrative that absolves him \u2014 he's not abandoning his children, he's answering a cosmic summons. The film is genuinely ambiguous about whether this is true or just the story a father needs to hear so he can leave. Nolan will spend the rest of the movie circling this question: is Cooper a chosen hero, or a man who wanted to fly and found a noble excuse?",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "history": [],
+    "science": [],
+    "craft": []
+  }
+}

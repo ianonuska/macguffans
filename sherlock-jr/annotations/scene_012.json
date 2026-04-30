@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_012",
+  "annotations": [
+    {
+      "timestamp": "00:16:15",
+      "category": "theme",
+      "title": "The Girl solves the case in 30 seconds",
+      "body": "While the Boy is being beaten up by trains, the Girl walks into the pawnshop and asks the pawnbroker who sold him the watch. That's it. That's the case. The film's quietest joke and its sharpest one: the woman who didn't read the detective book did the detective's job in one move. Keaton is undermining his own protagonist's whole project before the dream takes over and lets the Boy pretend to be competent. The dream is going to be glorious. It's also going to be unnecessary.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:16:55",
+      "category": "craft",
+      "title": "The cross-cut sets up the dream",
+      "body": "Keaton intercuts the Girl's pawnshop visit with the Boy slumping back into the projection booth — and the audience now knows the case is already solved while the Boy doesn't. From here, every minute the Boy spends being heroic in his head is a minute the audience knows is wasted. Keaton has rigged the dream sequence to be both spectacular and pointless before the dream even begins.",
+      "spoiler_safe": false,
+      "confidence": "medium"
+    }
+  ]
+}

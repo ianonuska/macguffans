@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_045",
+  "annotations": [
+    {
+      "timestamp": "01:03:04",
+      "category": "science",
+      "title": "One hour equals seven years — and it's real physics",
+      "body": "Kip Thorne worked the time-dilation number backwards from the dramatic requirement. Nolan wanted a planet where every hour on the surface cost years back home, and Thorne had to find a configuration where general relativity would actually deliver that ratio. The answer: park the planet extremely close to a spinning supermassive black hole, at the innermost stable circular orbit. At that distance, gravitational time dilation around Gargantua is severe enough to stretch local time by roughly 61,000 to one. The 1-hour-to-7-years ratio is not a screenwriter's invention; it's a solution to a Kerr metric equation Thorne published.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

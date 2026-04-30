@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_003",
+  "annotations": [
+    {
+      "timestamp": "00:04:30",
+      "category": "craft",
+      "title": "Open the Paris film away from Paris",
+      "body": "Donen makes a structural choice the rest of the movie pays off: the romantic-thriller-set-in-Paris opens at a French Alps ski resort. Megève puts Reggie in expensive leisure first so the apartment-stripped reveal half a reel later lands as a class displacement, not just a mystery setup. The audience sees what she has before they see what she's lost.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "00:04:25",
+      "category": "theme",
+      "title": "The wife who has already left the marriage",
+      "body": "Reggie announces the divorce twenty minutes before she finds out her husband is dead. Stone places her grief at zero from the first scene — she's closing a transaction. By the time the police hand her a body, the audience already knows her emotional answer. This is Stone's first move on the central problem of the screenplay: how to keep a thriller heroine from being an object of pity.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

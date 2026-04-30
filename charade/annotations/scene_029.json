@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_029",
+  "annotations": [
+    {
+      "timestamp": "01:00:24",
+      "category": "theme",
+      "title": "She kisses him",
+      "body": "Reggie is the one who initiates the kiss, the one who says 'I think I love you,' the one who makes the joke about the cleft in his chin. Grant doesn't move. The pursuer/pursued inversion that started at the Megève railing is now complete: at the romantic-commitment moment, the woman is the active partner and the man is the receiver. This was not in the original screenplay. It's there because Grant insisted, and it's the entire reason the romance lands without grossness.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:00:46",
+      "category": "production",
+      "title": "Stone wrote it for these two specifically",
+      "body": "Peter Stone said he 'had written with Cary Grant and Audrey Hepburn in mind.' He also said he chose Donen as director because Donen 'got stars.' The screenplay's romantic geometry is calibrated for two specific bodies and two specific reputations — Grant's late-career charm-cipher and Hepburn's wide-eyed determination. The line 'Alex, I think I love you' is written in Hepburn's voice, not the character's. Stone is screenwriting at the actor.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

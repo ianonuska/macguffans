@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_090",
+  "annotations": [
+    {
+      "timestamp": "02:17:11",
+      "category": "theme",
+      "title": "Cooper detaches himself as a lie he already told",
+      "body": "Cooper doesn't announce the self-sacrifice. He sets up the maneuver with Brand believing they'll both escape, then triggers his own detach without warning. \"We agreed, Amelia. Ninety percent.\" — that's a callback to TARS's honesty setting from the hab pod, and Cooper is specifically invoking the ten-percent of honesty he was allowed to withhold. He built a lie about shared survival so Brand would accept the maneuver, and now he's using the word \"honesty\" to confess the lie in the act of committing it. This is the film's most layered goodbye, and it's hidden inside a callback to a joke about robots.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

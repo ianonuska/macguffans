@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_041",
+  "annotations": [
+    {
+      "timestamp": "01:24:23",
+      "category": "craft",
+      "title": "The bag, looked at again",
+      "body": "Adam dumps the airline bag on the bed and goes through the inventory item by item, the same items Inspector Grandpierre listed at the morgue. Wallet. Comb. Pen. Key. Tooth powder. The film is making the audience look at these objects a second time, knowing that one of them is the answer and we're missing it. Stone does not let us see the answer in this scene. He is engineering the failure to find the MacGuffin so the eventual realization can land twenty minutes later. Note what is and isn't on the bed.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:25:59",
+      "category": "theme",
+      "title": "I love you Adam — using the wrong name",
+      "body": "Reggie says 'I love you, Adam.' She corrects: 'No. The last time I said, I love you, Alex.' The script is making the four-name structure into a problem you can't even confess love through. She has to date-stamp her affection. Stone gives the line as a sad joke and Hepburn plays it that way. The romance is partly a story about how two people can love each other when one of them won't tell the other his name.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

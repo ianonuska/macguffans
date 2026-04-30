@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_039",
+  "annotations": [
+    {
+      "timestamp": "01:35:30",
+      "category": "theme",
+      "title": "The film ends on lynching photography",
+      "body": "The closing credits play over a sequence of black-and-white still photographs of a Black man's body being dragged with meat hooks, carried across a field, and thrown on a fire by a posse of white men. The compositional language of the photographs is precisely the compositional language of American lynching photography, which had been a documented visual vocabulary of American life from roughly 1880 through 1940 and which 1968 audiences brought into the theater with them. The film does not editorialize. It just shows. This is the moment Night of the Living Dead became a serious work of art and not just a horror picture, and it is one of the most important closing-credit sequences in postwar American cinema.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:35:30",
+      "category": "history",
+      "title": "The film Romero realized he had made on the drive to New York",
+      "body": "Romero has said in multiple interviews that he learned of the Martin Luther King Jr. assassination on his car radio while driving the work print to New York to look for distribution. He understood, in that moment, that the film he had finished was now going to mean something different than the film he had shot. The freeze-frame closing photographs are the moment the film admits what it had become between the script and the release. Whatever Romero's intent at the script stage, the film as it was released in October 1968 was a film about race in America, and the closing credits are where it stops pretending otherwise.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:35:30",
+      "category": "production",
+      "title": "The copyright lapse that made this film immortal",
+      "body": "Walter Reade Organization, the distributor that had retitled the film from Night of the Flesh Eaters, removed the original copyright notice in re-cutting the title cards and never added a new one. Under the 1909 Copyright Act, that put the film immediately into the public domain at release. Image Ten lost almost all of the financial returns of one of the most profitable films ever made on a percentage basis. They also lost the ability to control how the film circulated, which paradoxically is why every public-access TV station, every film school, every YouTube essay, every Halloween special, and every horror documentary has been able to clip and screen the film freely for fifty-eight years. The catastrophe is also the reason this image \u2014 these closing photographs \u2014 is one of the most-seen images in the history of American cinema.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

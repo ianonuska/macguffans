@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_052",
+  "annotations": [
+    {
+      "timestamp": "01:15:14",
+      "category": "science",
+      "title": "Gravity is the only force that can cross dimensions",
+      "body": "Brand's claim — that gravity can communicate across dimensions, including time — isn't a wave-of-the-hand. It's a real speculation from theoretical physics called the \"large extra dimensions\" hypothesis, developed in the late 1990s. The idea is that gravity feels so weak compared to the other fundamental forces because most of it leaks out into dimensions we can't perceive. If true, gravity would be the one force capable of operating in a higher-dimensional space. The film is using that speculation as its working mechanism. Everything about ghosts and tesseracts and love-as-physical-force is leaning on this single unproven premise.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:16:10",
+      "category": "theme",
+      "title": "\"My daughter was 10 years old\"",
+      "body": "Cooper breaks. This is the scene where the film stops pretending the relativity physics is just physics. It's now also an accounting of how much of Murph's childhood Cooper has permanently missed. Watch McConaughey's face on \"I couldn't teach her Einstein's theories before I left.\" That's the line where he realizes he made a choice without understanding its cost. Every later scene involving messages from Earth is going to compound this moment, but this is where the first payment comes due.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

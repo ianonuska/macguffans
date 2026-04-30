@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_034",
+  "annotations": [
+    {
+      "timestamp": "01:10:31",
+      "category": "reference",
+      "title": "Donen names his own movie",
+      "body": "Reggie says: 'Wouldn't it be nice if we were like that? Gene Kelly. Remember when he danced down here by the river in An American in Paris, without a care in the world?' Donen co-directed Singin' in the Rain with Kelly. He directed Funny Face. The line is Donen, in his own film, with Audrey Hepburn, on the actual quai in Paris, naming the Gene Kelly Paris musical out loud. It's the closest the film gets to Donen acknowledging that the romantic-thriller and the musical are the same form to him — both are about choreographing two bodies through a city.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:10:00",
+      "category": "production",
+      "title": "Quai de Montebello, real Notre Dame",
+      "body": "Reggie and Peter walk along the Quai de Montebello with the actual Notre-Dame cathedral in the background. Donen could have shot the scene against a process-screen plate. He didn't. Half of Charade is on location specifically so that scenes like this can use the real Paris as the visual argument for why you should believe the romance — these are two bodies in real space, not on a soundstage. Critics have called Paris 'the third lead in the movie,' and this is the scene that earns it.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

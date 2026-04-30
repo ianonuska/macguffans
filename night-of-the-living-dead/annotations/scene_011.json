@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_011",
+  "annotations": [
+    {
+      "timestamp": "00:21:21",
+      "category": "theme",
+      "title": "The only character who admits fear",
+      "body": "'I know you're afraid. I'm afraid too. But we have to try to board the house up together.' This is the film's most direct piece of moral writing and it belongs to Ben. He is the only character in Night of the Living Dead who will openly admit to being afraid and act anyway. Harry will spend the rest of the film denying fear and refusing to act. The film is staging its political argument as a difference of emotional honesty. The competent person is the person who can name the situation.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:20:30",
+      "category": "craft",
+      "title": "Judith O'Dea is doing more than the script lets her",
+      "body": "Barbra's catatonia is a 1968 horror-script convention \u2014 woman in shock, useless to the protagonist, eventually killed. It is also, watched closely, a real piece of acting. O'Dea is dissociating in something close to a clinical sense, not 'fainting' in the genre sense. Both readings are on the screen. The film should be judged on the second one. The 1990 Tom Savini remake, which Romero wrote, deliberately rewrote Barbra as an active character \u2014 the closest thing on the record to Romero himself acknowledging that the original treatment was a problem.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

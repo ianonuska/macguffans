@@ -1,0 +1,732 @@
+{
+  "film": {
+    "title": "Sherlock Jr.",
+    "year": 1924,
+    "runtime_minutes": 45,
+    "director": "Buster Keaton"
+  },
+  "generated_at": "2026-04-09T14:26:23.561744",
+  "pipeline_version": "2.0-direct",
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "start_time": "00:00:00",
+      "end_time": "00:00:50",
+      "location": "Title cards / opening proverb",
+      "summary": "Opening title cards and the framing proverb intertitle: a boy who tries to be both projectionist and detective at once.",
+      "annotations": [
+        {
+          "timestamp": "00:00:25",
+          "category": "theme",
+          "title": "The film's thesis is on a card",
+          "body": "Keaton tells you the joke before the film starts: don't try to do two things at once. The Projectionist is going to try anyway, the dream sequence is going to let him do it for twenty minutes, and the final shot is going to admit it can't last. This is the only intertitle in the film that explains anything. From here on the movie shows.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:00:25",
+          "category": "craft",
+          "title": "Keaton minimizes intertitles on principle",
+          "body": "A 1924 comedy this length would normally be carrying 60-100 intertitles. Sherlock Jr. has roughly two dozen, and most of them are character names. Keaton trusted the audience to read faces, props, and pantomime \u2014 and he's signaling that intent in the first card by burying his only direct piece of authorial commentary in the form of a proverb, like he's slightly embarrassed to be telling you anything at all.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_002",
+      "start_time": "00:00:50",
+      "end_time": "00:01:50",
+      "location": "Empty theater auditorium",
+      "summary": "The Projectionist sits in the empty auditorium reading 'How to Be a Detective.' The Theatre Manager interrupts and tells him to clean the theater first.",
+      "annotations": [
+        {
+          "timestamp": "00:00:55",
+          "category": "craft",
+          "title": "The wide shot is the joke",
+          "body": "Keaton stages himself small in a cavernous room and refuses to cut closer. He's 5'5\" and he uses the wide as a comic instrument \u2014 the smallness of the figure inside the empty auditorium IS the gag. Compare to Chaplin, who frames tight on the face for sentiment. Keaton frames the body in full because the body is what's funny.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:01:00",
+          "category": "production",
+          "title": "The detective book is a real prop",
+          "body": "Keaton would have called this visual character shorthand. A modern film would give the projectionist a line about wanting to be a detective; Keaton hands him a book titled \"How to Be a Detective\" and lets the audience read it. Every character trait in the film arrives this way \u2014 through an object, a gesture, or a price tag. Nothing through dialogue, because there is no dialogue.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_003",
+      "start_time": "00:01:50",
+      "end_time": "00:04:15",
+      "location": "Theater aisle and lobby",
+      "summary": "Sweeping the aisles, the Projectionist finds a dollar in a trash pile. Three strangers each claim a lost dollar; he eventually surrenders the entire wallet to a menacing fourth claimant and is left with nothing.",
+      "annotations": [
+        {
+          "timestamp": "00:02:35",
+          "category": "craft",
+          "title": "Keaton goes broke in 90 seconds, in pantomime",
+          "body": "Watch the structure of the gag. Three claimants, each one bigger than the last, none of them threatened in any way the camera shows you. The last one \u2014 the menacing man \u2014 gets the entire wallet without ever saying a word; the threat lives entirely in his face and Keaton's response. Keaton is teaching you how to read silent comedy in the first three minutes: the audience does the math, the actors do the looks, the camera does nothing.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:03:55",
+          "category": "theme",
+          "title": "Honesty is what makes him broke",
+          "body": "The film's first joke is that doing the right thing destroys you economically. The Projectionist gives the dollar back the moment someone claims it, and then keeps giving until there's nothing left. This is class made flesh, and Keaton lets it sit there without underlining anything. The Sheik will eventually frame him with the same kind of honesty he just demonstrated \u2014 trusting the procedure of the manual rather than his own eyes.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_004",
+      "start_time": "00:04:15",
+      "end_time": "00:05:00",
+      "location": "The candy shop",
+      "summary": "The Projectionist buys a $1 box of chocolates and carefully alters the price tag to $4 with a pencil so the gift will look more impressive.",
+      "annotations": [
+        {
+          "timestamp": "00:04:35",
+          "category": "craft",
+          "title": "The plant for the entire frame-up",
+          "body": "Watch carefully \u2014 that pencil stroke is going to convict him in eight minutes. Keaton is planting a piece of evidence in his own film with no narration and no close-up to underline it. He's trusting you to remember the price, the alteration, and the shape of the box. The whole frame-up that gets him banished works only because you saw him commit this tiny piece of fraud first.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:04:35",
+          "category": "production",
+          "title": "Pantomime where most filmmakers would write dialogue",
+          "body": "Most 1924 directors would put an intertitle here \u2014 \"I'll just change this to four dollars...\" Keaton refuses. Chris Edwards in his Silent Volume essay notes that the entire candy-shop scene is performed in complete pantomime, and that nothing about it is unclear. This is Keaton's working method: if the gesture is good enough you don't need the word, and if you don't need the word you shouldn't write it.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_005",
+      "start_time": "00:05:00",
+      "end_time": "00:07:30",
+      "location": "The Girl's parlor",
+      "summary": "Character intertitles introduce the Girl, the Father, the Hired Man, and the Sheik. The Projectionist presents his $1/$4 candy box and a small engagement ring. The Girl is moved.",
+      "annotations": [
+        {
+          "timestamp": "00:05:25",
+          "category": "production",
+          "title": "Joe Keaton is Buster's actual father",
+          "body": "The Father is played by Joe Keaton \u2014 Buster's real father, the vaudeville performer who used to literally throw Buster across stages as a child as part of their act. Buster was billed as \"The Little Boy Who Can't Be Damaged.\" In Sherlock Jr. that man, the father who hurled him for laughs, plays the patriarch who throws the Projectionist out of the house for a crime he didn't commit. Keaton casts his own dad as the authority who banishes him. He never talked about it like it meant anything. It probably did.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:05:00",
+          "category": "craft",
+          "title": "The cast intertitles announce themselves like a stage program",
+          "body": "Keaton spends three intertitles in a row introducing characters by name and actor \u2014 unusually formal for a filmmaker who avoids cards on principle. The effect is theatrical, like a vaudeville bill. He's reminding you, before the dream sequence makes it explicit, that you are watching a constructed performance. The film knows it's a film.",
+          "spoiler_safe": true,
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_006",
+      "start_time": "00:07:30",
+      "end_time": "00:08:25",
+      "location": "The Girl's parlor",
+      "summary": "The Sheik enters the parlor and, while everyone is distracted by the courtship, picks the gold pocket watch from the Father's vest. Only the audience sees the theft.",
+      "annotations": [
+        {
+          "timestamp": "00:07:55",
+          "category": "craft",
+          "title": "Dramatic irony at its cleanest",
+          "body": "We see the theft. The Projectionist doesn't. The Girl doesn't. The Father \u2014 whose pocket the watch just left \u2014 doesn't. From this moment until the Girl walks into the pawnshop in Act 1's last beat, the entire rest of the film is built on a single piece of information that lives only in the audience. Keaton stages the lift in a wide so you can't miss it but the characters in the room can't notice it. This is the bedrock of the whole frame-up.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_007",
+      "start_time": "00:08:25",
+      "end_time": "00:09:40",
+      "location": "Pawnshop and candy shop",
+      "summary": "The Sheik pawns the watch for $4, then walks to the same candy shop and buys a $3 box of chocolates with the pawn money.",
+      "annotations": [
+        {
+          "timestamp": "00:08:50",
+          "category": "craft",
+          "title": "The frame-up is built out of arithmetic",
+          "body": "Watch the math: $4 watch pawned, $3 candy bought, $1 in change, ticket marked $4. The whole frame-up is conveyed in sums you do in your head while watching a wordless action sequence. Keaton's writers \u2014 Clyde Bruckman, Jean Havez, and Joe Mitchell \u2014 were building plot machines this dense for him five days a week at his house. The candy box and the pawn ticket bear the same price for one reason, and that reason is going to land on the Projectionist's coat in two minutes.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_008",
+      "start_time": "00:09:40",
+      "end_time": "00:10:30",
+      "location": "The Girl's parlor",
+      "summary": "The Sheik returns with his more expensive box of chocolates and casually plants the $4 pawn ticket in the Projectionist's coat pocket. The Father suddenly realizes his watch is missing.",
+      "annotations": [
+        {
+          "timestamp": "00:09:50",
+          "category": "craft",
+          "title": "The plant is fast on purpose",
+          "body": "Keaton plants the pawn ticket in the Projectionist's pocket without giving the camera a clean look at it. A sound-era director would shoot a tight insert of the hand making the drop. Keaton refuses, because his trust is in the wide shot \u2014 the audience seeing it slightly askew is the point. You're meant to register what just happened a beat after it happens, the way real crimes get noticed.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_009",
+      "start_time": "00:10:30",
+      "end_time": "00:12:35",
+      "location": "The Girl's parlor",
+      "summary": "Quoting his detective manual ('Search everybody'), the Projectionist insists on searching everyone and is in turn searched himself. The pawn ticket is found in his pocket. The Girl removes his ring and the Father banishes him.",
+      "annotations": [
+        {
+          "timestamp": "00:10:45",
+          "category": "theme",
+          "title": "The procedure convicts the innocent",
+          "body": "The Projectionist quotes his detective book \u2014 \"Search everybody\" \u2014 and then the procedure he trusts more than his own eyes is what convicts him. The film is making a quiet joke about systems: if you follow the manual, the manual can be weaponized against you by anyone who reads it first. Sherlock Jr. in the dream sequence will, by deliberate contrast, never consult a book. The dream-self is going to operate on instinct because the waking self has just been destroyed by procedure.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "00:12:20",
+          "category": "craft",
+          "title": "The ring slides off in silence",
+          "body": "This is one of the only intimate moments in the entire first act and Keaton stages it with absolute restraint \u2014 no insert, no music sting, no reaction cut. The Girl just removes the ring from her finger. Keaton's whole filmmaking philosophy is that the camera doesn't need to tell you when to feel. The wide shot has been holding the whole scene; it holds this beat too.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_010",
+      "start_time": "00:12:35",
+      "end_time": "00:14:00",
+      "location": "Town streets",
+      "summary": "The Projectionist shadows the Sheik through the streets, comically walking too close behind him. The banana-peel gag: the Projectionist plants a peel for the Sheik, the Sheik steps over it, and the Projectionist slips on it himself.",
+      "annotations": [
+        {
+          "timestamp": "00:13:00",
+          "category": "craft",
+          "title": "The shadowing gag is a literal reading",
+          "body": "The detective book says \"shadow your man closely.\" The Projectionist walks four inches behind the Sheik, hand almost touching his coat. The whole running joke of Act 1 is the Projectionist taking instructions literally \u2014 the manual says shadow, so he shadows; the manual says search everybody, so he searches; the manual is going to put him in an empty boxcar in two minutes. The dream sequence will free him from manuals and let him improvise. Watch how much better he gets the moment he stops following instructions.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "00:13:30",
+          "category": "reference",
+          "title": "Even the banana peel is meta",
+          "body": "By 1924 the slipping-on-a-banana-peel gag was already a slapstick clich\u00e9 so worn-in it had become a cartoon shorthand for slapstick itself. Keaton uses it once, deploys it on his own protagonist, and has the Projectionist slip on the peel he planted for someone else. Even Keaton's clich\u00e9s are self-aware. The amateur detective is also an amateur slapstick comedian, and both vocations punish him equally.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_011",
+      "start_time": "00:14:00",
+      "end_time": "00:15:25",
+      "location": "Railway yard",
+      "summary": "The chase moves into the rail yard. The Projectionist climbs atop a moving boxcar, grabs a water-tower release rope, and is slammed off the train by a deluge \u2014 the real injury that fractured Keaton's neck.",
+      "annotations": [
+        {
+          "timestamp": "00:14:30",
+          "category": "production",
+          "title": "Keaton breaks his neck on camera",
+          "body": "This is the stunt where Keaton fractured his top vertebra. The water spout dropped roughly two thousand gallons of water onto his head and shoulders, blew him off the train, and slammed the back of his neck into a steel rail. He blacked out, had blinding headaches for weeks, kept filming. The footage you're watching is the actual injury. He didn't find out he had broken his neck for nine years \u2014 until 1935, when an X-ray for an unrelated condition showed a calcified callus on his top vertebra and a doctor asked when the accident had happened. The film is a real document of a real fracture nobody on set knew had occurred.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:14:30",
+          "category": "craft",
+          "title": "Why he can't cut the shot",
+          "body": "Keaton's whole stunt philosophy is that if you cut, the audience won't believe it. So he doesn't cut. The water hits him, the body falls, the impact is real, and the camera holds the wide. This is the rule he carries from vaudeville: \"Stuntmen don't get you laughs.\" The unbroken shot is the contract with the viewer. The cost of honoring it, in this scene, was a vertebra he carried for the rest of his life.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_012",
+      "start_time": "00:15:25",
+      "end_time": "00:17:30",
+      "location": "Pawnshop and projection booth",
+      "summary": "Cross-cut: the Girl visits the pawnshop herself and the pawnbroker identifies the Sheik as the watch-seller. The Projectionist, defeated and soaked, returns to the projection booth and starts the night's feature.",
+      "annotations": [
+        {
+          "timestamp": "00:16:15",
+          "category": "theme",
+          "title": "The Girl solves the case in 30 seconds",
+          "body": "While the Projectionist is being beaten up by trains, the Girl walks into the pawnshop and asks the pawnbroker who sold him the watch. That's it. That's the case. The film's quietest joke and its sharpest one: the woman who didn't read the detective book did the detective's job in one move. Keaton is undermining his own protagonist's whole project before the dream takes over and lets the Projectionist pretend to be competent. The dream is going to be glorious. It's also going to be unnecessary.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:16:55",
+          "category": "craft",
+          "title": "The cross-cut sets up the dream",
+          "body": "Keaton intercuts the Girl's pawnshop visit with the Projectionist slumping back into the projection booth \u2014 and the audience now knows the case is already solved while the Projectionist doesn't. From here, every minute the Projectionist spends being heroic in his head is a minute the audience knows is wasted. Keaton has rigged the dream sequence to be both spectacular and pointless before the dream even begins.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_013",
+      "start_time": "00:17:30",
+      "end_time": "00:19:30",
+      "location": "Projection booth and auditorium",
+      "summary": "'Hearts and Pearls' begins. The Projectionist falls asleep at the projector. A double-exposed dream-self stands up out of his sleeping body, walks down the aisle, and watches the on-screen characters transform into the Real Girl and the Real Sheik.",
+      "annotations": [
+        {
+          "timestamp": "00:18:00",
+          "category": "production",
+          "title": "The dream-self is a double exposure",
+          "body": "Cinematographer Elgin Lessley shot Keaton twice on the same negative \u2014 once asleep at the projector, once standing up out of his own body. By 1924 this was a standard trick anyone could do; M\u00e9li\u00e8s had been doing it for two decades. What no one had done before was use the trick to literalize the act of cinema spectatorship itself. Your dreaming self walks out of your sleeping body and toward the screen. The shot IS Lacanian film theory, thirty years before Lacan started writing about cinema.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:18:30",
+          "category": "theme",
+          "title": "Cinema is what people do instead of being themselves",
+          "body": "Keaton has just shown you, in one shot, that the Projectionist can't be Sherlock \u2014 only the Projectionist's dream of the Projectionist can. The waking self stays slumped at the projector. The fantasy self is the one that gets to walk down the aisle and into the picture. This is the film's central claim about what movies do for the people who go to them: they let you have a body you can't have anywhere else. The cost is that the body stays there when you wake up.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_014",
+      "start_time": "00:19:30",
+      "end_time": "00:20:15",
+      "location": "The film-within-the-film / theater stage",
+      "summary": "The Projectionist climbs onto the stage and walks INTO the screen. The villains in the projected film notice him and physically throw him back out. He climbs up again and is thrown out again.",
+      "annotations": [
+        {
+          "timestamp": "00:19:30",
+          "category": "production",
+          "title": "How the screen-entry was actually built",
+          "body": "There is no optical effect here. Keaton built a stage on a soundstage with a giant black cut-out where the screen would be, plus replica front-row seats and an orchestra pit, and lit the stage so a real performance behind it would read on camera as a projected film. He told Kevin Brownlow: \"We built a stage with a big black cut-out screen. Then we built the front-row seats and orchestra pit. We lit the stage so it looked like a motion picture being projected onto a screen.\" The most famous trick in the film is set design and lighting, not optical magic. Keaton always preferred the practical solution.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:19:45",
+          "category": "theme",
+          "title": "The film throws him out",
+          "body": "The Projectionist walks into his fantasy and the characters in the fantasy IMMEDIATELY grab him and throw him back out. Three times. This is one of the strangest claims a 1924 comedy ever makes about movies \u2014 that the wish-fulfillment you bring to the screen actively resists you, that you're not welcome inside the picture you came to lose yourself in. Keaton is anticipating about forty years of psychoanalytic film theory and turning it into a sight gag.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_015",
+      "start_time": "00:20:15",
+      "end_time": "00:21:30",
+      "location": "The shifting environments montage",
+      "summary": "The cut becomes the antagonist. The Projectionist is propelled instantaneously between the mansion door, a garden wall, a busy street, a mountain crag, a den of lions, a cliff over the ocean, a snowdrift, a desert grave, and back \u2014 surveying instruments holding him in identical positions while the world flickers around him.",
+      "annotations": [
+        {
+          "timestamp": "00:20:15",
+          "category": "production",
+          "title": "Surveying instruments matched the cuts",
+          "body": "The reason this sequence works is that Keaton and Elgin Lessley used actual surveying equipment \u2014 transit and theodolite \u2014 to position both Keaton and the camera at exactly identical distances and angles in each completely different physical location. So when the cut hits, his BODY is in the same place in the frame even though the world has changed around him. The eye has nothing to catch on. CGI could fake this in an afternoon now; in 1924 it took a survey crew shooting in real environments \u2014 a desert, a cliff, a snow drift, a lion enclosure, a public street. Keaton later said: \"every cameraman in the business went to see that picture more than once trying to figure out how the hell we did some of that.\"",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:20:30",
+          "category": "theme",
+          "title": "Editing as antagonist",
+          "body": "Keaton has turned the cut itself into the bully of the scene. The Projectionist survives by NOT moving \u2014 every time he tries to act, the world flips on him. This is what editing IS, made visible: any two shots can be made to feel continuous if the geometry holds, and that means a filmmaker can put you anywhere he wants, instantly, with no recourse. Keaton is showing you the secret machinery of cinema and frightening his own protagonist with it for ninety seconds.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:21:00",
+          "category": "reference",
+          "title": "Where film theory points",
+          "body": "This is the sequence Tom Gunning's \"cinema of attractions\" framework was largely built around \u2014 film offering pure visual shock to the viewer in exchange for hyper-focused attention. David Bordwell, David Thomson, and a long line of formalist critics return to this minute and a half whenever they're trying to explain what the cut can do that no other art form can. Thomson called Sherlock Jr. \"the most philosophically eloquent of silent comedies\" and he was almost certainly thinking of this sequence first.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_016",
+      "start_time": "00:21:30",
+      "end_time": "00:22:15",
+      "location": "Outside the mansion",
+      "summary": "The Projectionist is now transformed into Sherlock Jr.: top hat, morning dress, spats, cane. He walks toward the aristocratic house with a detective's swagger.",
+      "annotations": [
+        {
+          "timestamp": "00:21:50",
+          "category": "theme",
+          "title": "Wish-fulfillment as a wardrobe",
+          "body": "The Projectionist doesn't dream of being competent. He dreams of being WELL-DRESSED. Top hat, morning dress, spats, cane \u2014 the IMAGE of a detective from every movie he's ever projected. His fantasy of mastery is upholstered in class he doesn't have access to in waking life. Watch how much of the dream sequence is about clothes and posture rather than skill. The wish isn't \"let me solve the case.\" It's \"let me look like the kind of man cases get brought to.\"",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_017",
+      "start_time": "00:22:15",
+      "end_time": "00:23:10",
+      "location": "Mansion vault",
+      "summary": "The Father shows the Girl a string of pearls in a vault. The Sheik-as-Villain steals them. The Father calls for the world's greatest detective: Sherlock Jr.",
+      "annotations": [
+        {
+          "timestamp": "00:22:15",
+          "category": "reference",
+          "title": "Hearts and Pearls is a parody",
+          "body": "The film-within-the-film has a subtitle: \"Hearts and Pearls or The Lounge Lizard's Lost Love.\" That title is making fun of every society-crook melodrama in 1924 release \u2014 pearls in a vault, slick villain, summoning of a great detective. Keaton is doing the genre and mocking it at the same time, the way a kid who's seen too many movies can love and ridicule the same scene. The dream's whole architecture is built out of clich\u00e9s the projectionist has been screening for years, which is the most honest thing the film can say about how movies live in the mind of someone who watches them for a living.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_018",
+      "start_time": "00:23:10",
+      "end_time": "00:24:50",
+      "location": "Mansion parlor",
+      "summary": "Sherlock Jr. arrives with his assistant Gillette. First assassination attempt: the Butler offers a poisoned drink. Sherlock smoothly switches glasses; the Villain unwittingly poisons a potted plant, which wilts and dies.",
+      "annotations": [
+        {
+          "timestamp": "00:24:10",
+          "category": "craft",
+          "title": "The glass-switch is one take",
+          "body": "Watch where the camera doesn't go: there's no insert of the hands, no close-up of the switch, no reaction shot of the Villain noticing too late. Keaton stages the entire poison gag in a single wide and trusts you to track both glasses with your eyes the whole time. Sherlock is unflappable, the camera is unflappable, only the Villain panics \u2014 and the panic is what's funny. Cutting to the switch would tell the audience what Sherlock is doing; not cutting tells the audience that Sherlock has already done it.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "00:24:30",
+          "category": "theme",
+          "title": "Sherlock can't be touched",
+          "body": "Three assassination attempts are about to fail in a row, and the failure is the wish. The Projectionist isn't dreaming of cleverness \u2014 he's dreaming of INVULNERABILITY, of being the man whose stupidity can't hurt him. In the real world he just got framed for theft and banished. In the dream the world bends so that nothing can land on him. That's what fantasy in this film is for: not winning, but not being touched.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_019",
+      "start_time": "00:24:50",
+      "end_time": "00:26:00",
+      "location": "Mansion parlor",
+      "summary": "Second assassination attempt: a chair rigged with a battle-axe overhead. The Sheik tells the Butler 'When he's dead I'll put you in there.' Sherlock seats himself elsewhere, untouched.",
+      "annotations": [
+        {
+          "timestamp": "00:25:10",
+          "category": "craft",
+          "title": "Hitchcock's bomb principle, twenty years early",
+          "body": "The Sheik tells the Butler \u2014 and tells the audience \u2014 \"That's a detective. When he's dead I'll put you in there.\" The intertitle is the entire architecture of the gag. You now know which chair is rigged. You spend the whole sequence watching for it, sweating through every move Sherlock makes near it. Hitchcock would later codify this as the bomb-under-the-table principle: tell the audience about the danger so they live inside the suspense. Keaton was already doing it as a comedy mechanism in 1924.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_020",
+      "start_time": "00:26:00",
+      "end_time": "00:28:35",
+      "location": "Billiards room",
+      "summary": "Third assassination attempt: an exploding 13 ball planted on the pool table. Sherlock Jr. runs the table with impossible trick shots, sinking every ball but the 13 \u2014 until he sinks the 13 too, with no effect. The bomb goes off harmlessly in the Butler's hand later.",
+      "annotations": [
+        {
+          "timestamp": "00:26:00",
+          "category": "production",
+          "title": "Four months of training, five days of shooting",
+          "body": "Keaton trained with a professional pool expert for FOUR MONTHS to learn the trick shots Sherlock Jr. performs in this scene. Then he spent five days shooting them. The \"single continuous game\" you see is best-takes assembled in editing \u2014 but every shot is real, played by Keaton, on camera, with no doubles. For decades one of the trick shots was missing from circulating 35mm prints because the rights holder Raymond Rohauer would re-edit Keaton films to prevent unauthorized duplication; the missing shot was put back into the Lobster Films / Kino restoration. The audience now sees the game as Keaton intended.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:27:30",
+          "category": "craft",
+          "title": "How long the joke can be pushed",
+          "body": "Watch the structure: every ball Sherlock sinks tightens the audience by another notch, because every ball brings the 13 closer. The longer he avoids the bomb, the more impossible the next shot has to be, the funnier the survival gets. Jonathan Lack identifies this as one of the film's longest plant-and-payoff arcs \u2014 the bomb planted at the 25-minute mark doesn't actually pay off until the chase sequence twenty minutes later. Keaton knew that suspense, in comedy, is just a setup; the longer you can hold it, the bigger the eventual exhalation.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_021",
+      "start_time": "00:28:35",
+      "end_time": "00:30:15",
+      "location": "Warehouse hideout",
+      "summary": "Sherlock Jr. tracks the gang to a warehouse where they are negotiating with a fence. He discovers the Girl has been kidnapped and is held in a back room. He is spotted and chased.",
+      "annotations": [
+        {
+          "timestamp": "00:28:55",
+          "category": "craft",
+          "title": "The dream-film shapeshifts in real time",
+          "body": "Hearts and Pearls started as a society melodrama and is now a serial-style thriller \u2014 vault, kidnapping, gang, warehouse, fence. The film inside the film is changing genre on the fly, because that's what the projectionist's mental library actually contains. He's been screening every kind of movie that played the small-town circuit in 1924, and his dream is sampling all of them. The Projectionist doesn't have one cinematic fantasy. He has a stack.",
+          "spoiler_safe": true,
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_022",
+      "start_time": "00:30:15",
+      "end_time": "00:30:55",
+      "location": "Warehouse second-story window / street",
+      "summary": "The window-dress-disguise gag: Sherlock dives through a paper hoop in a second-story window and on the way through changes into an old-lady costume, landing on the street as a stooped grandmother the gang runs right past.",
+      "annotations": [
+        {
+          "timestamp": "00:30:15",
+          "category": "production",
+          "title": "There is no cut in the dive",
+          "body": "Keaton actually goes through the paper hoop in a single shot, and the old-lady costume is rigged inside the hoop on a frame that snaps onto him as he passes through. He lands on the street already in the dress, in one continuous take. There is no edit hiding the costume change. This is the kind of stunt you only do once because if you blow it the day's shoot is gone \u2014 and it's the kind of stunt Chris Edwards in his Silent Volume essay calls \"incredibility to the third power.\"",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:30:30",
+          "category": "craft",
+          "title": "The dream lets the body do impossible things",
+          "body": "In waking life Keaton's body has been a punching bag \u2014 slipping on banana peels, getting hit by water towers, stumbling around the train yard. Inside the dream the same body becomes capable of physical magic: passing through walls, changing clothes mid-flight, vanishing into suitcases. The fantasy isn't intellectual mastery. It's somatic mastery. The Projectionist is dreaming a body that obeys him for once.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_023",
+      "start_time": "00:30:55",
+      "end_time": "00:31:30",
+      "location": "Sidewalk outside warehouse",
+      "summary": "The suitcase-vanish trick: Gillette holds open a vendor's suitcase at chest height and Sherlock dives head-first into it, disappearing entirely. The vaudeville gag Joe Keaton invented.",
+      "annotations": [
+        {
+          "timestamp": "00:30:55",
+          "category": "production",
+          "title": "A trick Keaton carried for forty years",
+          "body": "The suitcase vanish is a vaudeville gag from his father Joe Keaton's act \u2014 trap door under the case, an actor lying horizontally below with rigged clothing creating the illusion of a continuous body. Keaton performed it again on the Ed Sullivan Show in 1957 and STILL refused to publicly explain it. He kept the method to himself for the rest of his life because it belonged to a tradition of stage magic that predated film and that he respected enough not to expose. The gag is older than cinema.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:31:00",
+          "category": "theme",
+          "title": "Diving back into a contained space",
+          "body": "Read the suitcase as the screen. The Projectionist began the dream by diving head-first INTO the projected film. Now he's diving head-first into another small contained rectangle and disappearing through it. The film keeps repeating the same gesture \u2014 a body crossing the edge of a frame into a space that shouldn't be able to hold it. Cinema as the suitcase trick the projectionist has been performing on himself every night.",
+          "spoiler_safe": true,
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_024",
+      "start_time": "00:31:30",
+      "end_time": "00:32:35",
+      "location": "Country road",
+      "summary": "Sherlock and Gillette steal a motorcycle. Sherlock perches on the handlebars facing forward; Gillette drives. They hit a bump and Gillette is launched off the back. Sherlock, oblivious, continues riding the now-driverless motorcycle.",
+      "annotations": [
+        {
+          "timestamp": "00:32:00",
+          "category": "craft",
+          "title": "The information asymmetry that runs the next two minutes",
+          "body": "Watch what Keaton stages: Gillette is launched off the back of the bike, the audience sees him fall, and Sherlock \u2014 facing forward on the handlebars \u2014 does not. From this moment until the cabin crash, the entire chase is built on a single piece of information that lives only in your head. Every obstacle the audience sees coming is one Sherlock cannot see coming. Two minutes of dramatic irony from a single setup beat. This is what Keaton means by economy.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_025",
+      "start_time": "00:32:35",
+      "end_time": "00:34:00",
+      "location": "Country roads, construction site, bridge",
+      "summary": "The riderless motorcycle obstacle gauntlet: Sherlock rides, oblivious to the missing driver, through a construction crew, an Irish bachelor party, a picnic blanket, a high bridge with a missing section bridged by passing trucks, and across the path of an oncoming train.",
+      "annotations": [
+        {
+          "timestamp": "00:32:35",
+          "category": "production",
+          "title": "Almost all of this is real",
+          "body": "Keaton performed this himself, on an actual motorcycle, on actual public roads. James Agee in 1946 called the sequence \"hair-raising.\" A couple of the most lethal beats use photographic tricks for safety \u2014 TCM notes the bridge gap was made survivable with a horizontally split screen, and a train-crossing was filmed in reverse so the train and bike were never actually on a collision course \u2014 but the through-traffic, the construction site, the bachelor party, the picnic, the trucks: all real. The motorcycle was unmanned because Keaton was on the handlebars. There was nobody driving.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:33:00",
+          "category": "craft",
+          "title": "Engineered escapes get funnier the longer they go",
+          "body": "Keaton knew that random escapes get boring; engineered escapes get FUNNIER the longer they're sustained. Watch the rhythm \u2014 every eight to ten seconds a new threat appears, lasts long enough for you to see how impossible the survival is, and then resolves in a way that feels causally inevitable rather than lucky. Two trucks pass under the bridge gap at exactly the right moment. The train misses by exactly the right margin. None of it is luck. All of it is choreography pretending to be luck. Jonathan Lack: \"jokes get funnier when pushed further.\"",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:33:30",
+          "category": "reference",
+          "title": "The lineage every modern stunt comedy claims",
+          "body": "When Jackie Chan refuses doubles, when Tom Cruise rides a motorcycle off a cliff for Mission: Impossible, when the John Wick stunt team builds setpieces around what a real human body can do in a real space \u2014 they are all standing in a line that begins here, on this two-minute sequence, with Keaton on a riderless motorcycle in 1924. The whole modern argument that practical stunts read on camera in a way CGI can't is an argument Keaton already won.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_026",
+      "start_time": "00:34:00",
+      "end_time": "00:35:00",
+      "location": "Gang's hideout cabin",
+      "summary": "The motorcycle reaches the cabin where the Girl is held. Sherlock is launched feet-first through a window directly into the Butler's chest, knocking him out. He fights the Villain and frees the Girl.",
+      "annotations": [
+        {
+          "timestamp": "00:34:00",
+          "category": "craft",
+          "title": "The hero with no agency",
+          "body": "Sherlock doesn't drive the motorcycle into the cabin. He doesn't aim. He doesn't decide. He's a passive cargo whose physics-driven motion ends up accomplishing more than any plan would have \u2014 feet-first through the window into the Butler's chest. This is Keaton's specialty and his favorite reading of his own characters: the man who succeeds by being acted upon, whose lack of control becomes the rescue. The Projectionist in waking life followed his detective book and got banished. The Sherlock in the dream surrenders all control and saves the Girl. The film's argument is right there.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_027",
+      "start_time": "00:35:00",
+      "end_time": "00:36:30",
+      "location": "Country road and lakeside",
+      "summary": "Sherlock and the Girl flee in a convertible. The car-becomes-boat gag: Sherlock brakes hard at the lake, the chassis stops cleanly, but the unsecured car body slides off the frame and floats out as a boat. He raises the convertible top as a sail.",
+      "annotations": [
+        {
+          "timestamp": "00:35:40",
+          "category": "craft",
+          "title": "The car-becomes-boat is the same gag in a different vehicle",
+          "body": "Sherlock brakes hard at the lake. The chassis stops cleanly because the four-wheel brakes work. The car body, which was never properly attached to the frame, slides forward off the chassis and floats out onto the water. Sherlock raises the convertible top as a sail and treats the entire accident as if it was the plan. This is the same comedic engine as the motorcycle: the hero is reactive, the world misbehaves, and the misbehavior IS the rescue. Keaton found one structure he loved and built half the dream sequence on it.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        },
+        {
+          "timestamp": "00:36:00",
+          "category": "reference",
+          "title": "The Living Daylights borrowed this directly",
+          "body": "John Glen's 1987 Bond film The Living Daylights reuses this gag almost beat for beat \u2014 Bond's car is destroyed, but a section of the wreckage works as a getaway sled. Sixty-three years of Hollywood action choreography, and the most famous practical-effects spy franchise in film history is still pulling from this minute of a 1924 silent comedy. When you see it land in The Living Daylights you're seeing a direct quotation.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_028",
+      "start_time": "00:36:30",
+      "end_time": "00:40:00",
+      "location": "On the lake / projection booth fade",
+      "summary": "Sherlock returns the pearls to the Girl on the floating car. They embrace. The boat fills with water and abruptly sinks beneath them. The dream begins to dissolve back to reality.",
+      "annotations": [
+        {
+          "timestamp": "00:37:00",
+          "category": "theme",
+          "title": "The dream rejects its own happy ending",
+          "body": "The pearls are delivered, the embrace happens, and then the car-boat fills with water and sinks the lovers ten seconds later. Even inside his own wish-fulfillment, the Projectionist can't have the perfect ending hold. The dream is undermining the fantasy at the exact moment of triumph, which is a strange and remarkable thing for a 1924 comedy to do \u2014 most genre comedies of the era would freeze on the kiss. Keaton drowns his hero. The Projectionist doesn't get the dream he came for, even in the dream.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_029",
+      "start_time": "00:40:00",
+      "end_time": "00:40:50",
+      "location": "Projection booth",
+      "summary": "The dream-self fades back into the sleeping Projectionist's body. The Projectionist wakes up at the projector, dazed.",
+      "annotations": [
+        {
+          "timestamp": "00:40:30",
+          "category": "theme",
+          "title": "The dream gives him nothing he can carry back",
+          "body": "Most fantasy-as-wish-fulfillment stories give the dreamer some token from the dream \u2014 a memory, a skill, an object, an insight. The Projectionist gets nothing. He wakes up in the same projection booth, in the same clothes, with the same posture, and the world has not changed. Twenty-two minutes of perfect cinematic competence and he can't take a single piece of it back across the threshold of his own eyelids. The film is being honest about what movies actually do for the people who watch them \u2014 which is, on a clinical level, almost nothing.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_030",
+      "start_time": "00:40:50",
+      "end_time": "00:41:45",
+      "location": "Projection booth doorway",
+      "summary": "The Girl appears in the projection-booth doorway. She has come to find the Projectionist and tell him she knows the truth \u2014 that she went to the pawnshop and the Sheik is the real thief.",
+      "annotations": [
+        {
+          "timestamp": "00:40:50",
+          "category": "theme",
+          "title": "The case was solved by the woman who didn't read the book",
+          "body": "Remember scene 12. While the Projectionist was asleep dreaming about being the world's greatest detective, the actual case was being solved by the Girl walking into a pawnshop and asking a question. She arrives at the projection booth as the Real Detective of the film \u2014 and the film never makes a fuss about that fact, just lets her stand in the doorway and tell him with her hands. The dream was beautiful and useless. She is here because of common sense, which the dream does not need to teach.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_031",
+      "start_time": "00:41:45",
+      "end_time": "00:43:30",
+      "location": "Projection booth window, screen visible below",
+      "summary": "The Projectionist mimics the on-screen romance through the projection-booth window: takes the Girl's hand, slides on a ring, kisses her \u2014 copying each gesture in real time from the movie playing below.",
+      "annotations": [
+        {
+          "timestamp": "00:42:00",
+          "category": "theme",
+          "title": "Cinema as instruction manual",
+          "body": "The Projectionist doesn't know how to court a woman. So he watches the movie playing two stories below him through his projection-booth window and imitates it in real time. Hand-take, ring, kiss \u2014 each gesture lifted from the screen and applied to the actual woman next to him. This is the film's loneliest joke: the people who watch movies are watching them, in part, to learn how to be people. Keaton is admitting it very quietly, and admitting it about himself, and admitting it about you. The dream gave him nothing. The film he was projecting is teaching him how to live.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:42:30",
+          "category": "reference",
+          "title": "Woody Allen lifted this whole scene",
+          "body": "The Purple Rose of Cairo (1985) is built on this exact premise: the screen seeping into the audience, the film as an active teacher of behavior. Woody Allen's only real change was to invert the direction of travel. In Sherlock Jr. the man imitates the screen; in Purple Rose the screen-character walks out into the audience. Allen named Keaton among his \"six genuine comic geniuses in movie history\" and the International Buster Keaton Society has documented the lift in detail. Sixty-one years later, the same scene with the camera turned around.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_032",
+      "start_time": "00:43:30",
+      "end_time": "00:45:00",
+      "location": "Projection booth window, screen visible below",
+      "summary": "The on-screen scene dissolves to the leading couple holding two infant children. The Projectionist looks at the Girl beside him, baffled, with no idea how to imitate this part. The film cuts to THE END.",
+      "annotations": [
+        {
+          "timestamp": "00:43:55",
+          "category": "theme",
+          "title": "The film cannot teach him fatherhood",
+          "body": "The greatest one-shot ending in silent comedy. The film has been arguing for forty-four minutes that cinema gives you a fantasy of competence you can borrow from. In the last thirty seconds it confesses that the borrowing stops working at exactly the point real life starts being hard. The Projectionist can copy a kiss off the screen. He cannot copy two children appearing on a sofa. The image of the leading couple holding babies arrives as something the manual does not cover, and Keaton's face goes slack with the recognition. The film cuts to black on the gulf between what cinema can teach you and what life is going to demand of you.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:44:00",
+          "category": "craft",
+          "title": "What the Great Stone Face was for",
+          "body": "Keaton's deadpan has not changed in 45 minutes \u2014 and yet in this final shot it reads not as stoicism but as defeat. He saved the face's range for one beat. That's what the deadpan was for the entire time: to make the absence of expression carry a weight a real expression couldn't have carried. He learned this trick on a vaudeville stage as a child, when his mother told him that audiences laughed harder if he didn't smile. Forty years later he was still using the same technique to land the final shot of a film about the limits of cinema.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "scene_id": "scene_075",
+  "candidates": {
+    "reference": [
+      {
+        "timestamp": "01:52:52",
+        "category": "reference",
+        "title": "Tom as the Dust Bowl holdout",
+        "body": "Tom refusing to leave his dying farm mirrors the real Dust Bowl families who stayed on the Plains even as the land turned against them. The research pack confirms Nolan drew directly from Ken Burns's 2012 documentary The Dust Bowl, even licensing its interview footage for the film's framing device. Historian Mathew Bonnifield described those who stayed as embodying 'the triumph of the human spirit,' but the film is less romantic about it \u2014 Tom's stubbornness is killing his son. Nolan is using the Dust Bowl not just as production design but as a psychological archetype: the farmer who can't accept that the land has betrayed him.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:53:54",
+        "category": "reference",
+        "title": "Grapes of Wrath in reverse",
+        "body": "Murph begging Tom to abandon the farm inverts the central drama of Steinbeck's The Grapes of Wrath, where the Joad family is forced off their land by banks and dust. Here the family has no bank threatening them \u2014 just biology and denial. The film's entire Earth storyline is a Steinbeck scenario restaged as science fiction, but Nolan flips the moral weight: in Steinbeck, leaving is tragedy; in Interstellar, refusing to leave is the tragedy.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "01:54:07",
+        "category": "reference",
+        "title": "\"Dad didn't raise me, Grandpa did\"",
+        "body": "Tom's line is a quiet echo of a motif running through American frontier literature \u2014 the absent father who chases the horizon while someone else raises his children. It's the dark side of the explorer myth that Interstellar otherwise celebrates. Cooper is both the Dust Bowl father who abandoned his family and the astronaut-hero. The film wants you to hold both truths at once.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "science": [],
+    "history": [],
+    "production": [],
+    "craft": [],
+    "theme": []
+  }
+}

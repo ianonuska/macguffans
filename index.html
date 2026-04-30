@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>macguffans</title>
+  <meta name="description" content="every film has macguffans. a browser extension that layers film commentary on top of every streaming service.">
+  <meta property="og:title" content="macguffans">
+  <meta property="og:description" content="every film has macguffans. a browser extension that layers film commentary on top of every streaming service.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macguffans.com">
+  <meta property="og:image" content="/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="macguffans">
+  <meta name="twitter:description" content="every film has macguffans. a browser extension that layers film commentary on top of every streaming service.">
+  <meta name="twitter:image" content="/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%2314110f'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='serif' font-size='44' font-weight='700' fill='%23f4ede4'%3Em%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      background: #14110f; color: #f4ede4;
+      font-family: 'Inter', sans-serif;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      min-height: 100dvh; padding: 2rem 1.5rem;
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+      position: relative; overflow: hidden;
+    }
+    .grain {
+      position: fixed; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: 10; opacity: 0.06; mix-blend-mode: overlay;
+    }
+    main {
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+      max-width: 640px; width: 100%; z-index: 1;
+    }
+    h1 {
+      font-family: 'Fraunces', serif; font-size: clamp(4rem, 12vw, 9rem);
+      font-weight: 700; letter-spacing: -0.02em; line-height: 1; color: #f4ede4;
+    }
+    .tagline {
+      font-family: 'Fraunces', serif; font-size: clamp(1.1rem, 2vw, 1.5rem);
+      font-weight: 300; color: #8a8178; margin-top: 0.5rem; line-height: 1.3;
+    }
+    .description {
+      font-size: 1rem; line-height: 1.6; color: #f4ede4;
+      max-width: 52ch; margin-top: 2rem; opacity: 0.85;
+    }
+    .form-section { margin-top: 2.5rem; width: 100%; max-width: 440px; }
+    .form-headline {
+      font-family: 'Fraunces', serif; font-size: clamp(1rem, 1.8vw, 1.2rem);
+      font-weight: 400; color: #f4ede4; margin-bottom: 1rem;
+    }
+    form { display: flex; gap: 0.5rem; width: 100%; }
+    label.sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    input[type="email"] {
+      flex: 1; padding: 0.75rem 1rem; font-family: 'Inter', sans-serif;
+      font-size: 0.95rem; background: #1f1a16; border: 1px solid #2a2420;
+      color: #f4ede4; border-radius: 2px; outline: none; transition: border-color 0.2s;
+    }
+    input[type="email"]::placeholder { color: #8a8178; }
+    input[type="email"]:focus { border-color: #c9a96b; }
+    button[type="submit"] {
+      font-family: 'Inter', sans-serif; font-size: 0.95rem; font-weight: 500;
+      padding: 0.75rem 1.5rem; background: #c9a96b; color: #14110f;
+      border: none; border-radius: 2px; cursor: pointer; white-space: nowrap;
+      transition: background 0.2s;
+    }
+    button[type="submit"]:hover { background: #d4b87a; }
+    .form-note { font-size: 0.8rem; color: #8a8178; margin-top: 0.75rem; line-height: 1.5; }
+    .thanks { display: none; }
+    .thanks.visible { display: block; }
+    .thanks p {
+      font-family: 'Fraunces', serif; font-size: clamp(1rem, 1.8vw, 1.2rem);
+      font-weight: 400; color: #f4ede4; line-height: 1.5;
+    }
+    footer {
+      position: fixed; bottom: 1.5rem; font-size: 0.75rem;
+      color: #8a8178; z-index: 1; text-align: center;
+    }
+    footer a { color: #8a8178; text-decoration: none; transition: color 0.2s; }
+    footer a:hover { color: #f4ede4; }
+    @media (max-width: 520px) {
+      form { flex-direction: column; }
+      button[type="submit"] { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <svg class="grain" aria-hidden="true">
+    <filter id="grain-filter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#grain-filter)" />
+  </svg>
+  <main>
+    <h1>macguffans</h1>
+    <p class="tagline">every film has macguffans.</p>
+    <p class="description">
+      A browser extension that layers film commentary on top of Netflix, Prime, and everywhere else you watch. Pause any film in our catalog and read what it's really about&nbsp;&mdash; references, craft, history, the things the film is doing under the surface. Written by an LLM, edited by humans who actually love movies.
+    </p>
+    <div class="form-section">
+      <div id="form-container">
+        <p class="form-headline">Be the first 100 to get the Interstellar commentary.</p>
+        <form name="early-access" method="POST" action="/?thanks=true" netlify>
+          <input type="hidden" name="form-name" value="early-access">
+          <label for="email" class="sr-only">Email address</label>
+          <input type="email" id="email" name="email" placeholder="your email" required autocomplete="email">
+          <button type="submit" aria-label="count me in">count me in</button>
+        </form>
+        <p class="form-note">launching with Interstellar. one email when it's ready. nothing else.</p>
+      </div>
+      <div id="thanks" class="thanks">
+        <p>you're on the list. we'll be in touch when Interstellar is ready.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    macguffans &mdash; 2026 &nbsp;&middot;&nbsp; <a href="mailto:hello@macguffans.com">hello@macguffans.com</a>
+  </footer>
+  <script>
+    if (window.location.search.includes('thanks=true')) {
+      document.getElementById('form-container').style.display = 'none';
+      document.getElementById('thanks').classList.add('visible');
+    }
+  </script>
+</body>
+</html>

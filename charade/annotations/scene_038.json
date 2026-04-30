@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_038",
+  "annotations": [
+    {
+      "timestamp": "01:19:56",
+      "category": "production",
+      "title": "The 'Charade' title song, sung",
+      "body": "Henry Mancini wrote the music. Johnny Mercer wrote the lyric. The song was nominated for the 1963 Academy Award for Best Original Song (it lost to 'Call Me Irresponsible'). Mancini said he composed it in under an hour, picturing Audrey Hepburn finding her stripped Paris apartment. This is the only place in the film where you hear the song with vocals — a shipboard performer on the Bateau-Mouche delivering a 'sad little Parisian waltz' as Adam and Reggie kiss. Donen has held the title song back for 80 minutes and deploys it now, at the most uncertain moment of the romance.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:19:46",
+      "category": "craft",
+      "title": "Romantic leitmotif at the dishonesty peak",
+      "body": "Watch when Donen chooses to play the love theme. It's not at the first kiss. It's not at the bedside scene. It's here, on a tourist boat, while Reggie is kissing a man she just learned is a professional thief and whose third alias she has no reason to trust. The song is doing the work of saying 'this is romantic' against a scene that, structurally, has no business being romantic. Donen is using the score to override the script's content. It's the move of a director whose first instinct is musical-theatre.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

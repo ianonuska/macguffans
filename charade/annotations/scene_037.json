@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_037",
+  "annotations": [
+    {
+      "timestamp": "01:17:27",
+      "category": "theme",
+      "title": "Third name reveal — Adam Canfield, thief",
+      "body": "'Sorry. The name's Adam Canfield.' Reggie's reaction is the line of the scene: 'Wonderful. Do you realize you've had three names in the past two days? I don't even know who I'm talking to anymore.' Stone is making the screenplay's structural joke fully visible to the audience. The film is now openly admitting that the man Reggie loves has been three different people in 48 hours, and that the only stable thing about him is that whichever name he gives next is also probably a lie.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:17:54",
+      "category": "craft",
+      "title": "'Yes, but we're divorced.'",
+      "body": "Listen for this exchange — it's the script's running gag. Every time Reggie asks if there's a Mrs. [whatever-the-current-name-is], Grant says 'Yes, but we're divorced.' Stone uses the line at every name reveal: Mrs. Joshua, Mrs. Dyle, Mrs. Canfield, Mrs. Cruikshank. The joke is that the line is a noncommittal honest deflection — Grant is technically telling the truth about a different ex-wife each time, depending on which name is current. It's the most efficient piece of character work in the script.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

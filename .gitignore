@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+bench_*.py
+debug_*.py
+safari-debug.html
+
+# Large video/media files — hosted on archive.org, not in the repo
+*.mp4
+*.mkv
+*.avi
+
+# Dev screenshots / temp images at repo root
+_*.png

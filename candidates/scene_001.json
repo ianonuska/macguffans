@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_001",
+  "candidates": {
+    "reference": [
+      {
+        "timestamp": "00:01:14",
+        "category": "reference",
+        "title": "These are real Dust Bowl survivors",
+        "body": "The elderly voices you're hearing aren't actors. Nolan licensed actual interview footage from Ken Burns's 2012 documentary The Dust Bowl, which chronicles the 1930s ecological catastrophe on the American plains. Burns and producer Dayton Duncan granted Nolan permission to weave their subjects into a science fiction film \u2014 so the movie opens by anchoring its imagined future in real historical testimony. It's a disorienting choice: you're watching a film set decades from now, but the faces and voices belong to people describing something that already happened.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:01:22",
+        "category": "reference",
+        "title": "The Dust Bowl as science fiction template",
+        "body": "The 1930s Dust Bowl \u2014 when deep plowing stripped the Great Plains of native grasses and drought turned topsoil to airborne powder \u2014 is the direct model for Interstellar's dying Earth. Nolan isn't being metaphorical; the production team planted 500 acres of corn in Alberta specifically to stage dust storms modeled on the \"black blizzards\" of the 1930s. The film is arguing that ecological collapse isn't speculative. It's something we've already rehearsed.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:01:18",
+        "category": "reference",
+        "title": "Dorothea Lange's America, rebuilt",
+        "body": "The visual language here \u2014 plates turned upside-down, cloth masks over faces, stoic farmers describing relentless dirt \u2014 comes straight from the documentary photography of the 1930s, particularly the work of Dorothea Lange and Arthur Rothstein for the Farm Security Administration. Quentin Tarantino noticed this too, saying the dust and elemental imagery was \"something you expect from Tarkovsky or Malick, not a science fiction adventure movie.\" Nolan has said Tarkovsky's Mirror (1975) influenced \"elemental things in the story to do with wind and dust and water.\"",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:01:31",
+        "category": "reference",
+        "title": "Cooper's crash echoes The Right Stuff",
+        "body": "The flash of Cooper's test-pilot crash \u2014 a fly-by-wire failure, a man who was once something more than a farmer \u2014 immediately invokes The Right Stuff (1983), Philip Kaufman's film about test pilots and early astronauts. Nolan screened it for his crew before production began and deliberately borrowed its technique of capturing reflections on astronaut visors. Cooper is an explicit descendant of those Chuck Yeager\u2013era flyboys, stranded in a world that no longer has any use for them.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "production": [],
+    "theme": [],
+    "science": [],
+    "craft": [],
+    "history": []
+  }
+}

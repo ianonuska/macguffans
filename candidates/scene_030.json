@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_030",
+  "candidates": {
+    "production": [
+      {
+        "timestamp": "00:42:51",
+        "category": "production",
+        "title": "TARS is a puppet, not CGI",
+        "body": "That slab walking around and cracking jokes is actor Bill Irwin inside a practical puppet rig, manipulating TARS on set in real time while also voicing him. His body was digitally removed in post. Nolan deliberately rejected anthropomorphic robot designs \u2014 TARS is a quadrilateral block whose proportions subdivide mathematically. The result is that every actor in these cockpit scenes is reacting to a physical presence, not a tennis ball on a stick, which is why the comic timing actually lands.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:43:00",
+        "category": "production",
+        "title": "Van Hoytema rebuilt an IMAX camera by hand",
+        "body": "These tight cockpit interiors were shot on IMAX 70mm \u2014 a format whose cameras are enormous and deafeningly loud. Cinematographer Hoyte van Hoytema retooled an IMAX camera to be handheld so he could squeeze into the cramped spacecraft sets Nolan had built practically. More IMAX cameras were used on Interstellar than on any previous Nolan film. The intent was to mimic the look of real NASA IMAX documentaries shot inside spacecraft, and that claustrophobic, documentary texture is exactly what you're feeling here.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:43:14",
+        "category": "production",
+        "title": "\"Bring it down to 75, please\"",
+        "body": "TARS's adjustable humor, honesty, and discretion parameters weren't just a joke \u2014 they were Nolan's solution to a design problem. He wanted robots that felt functional rather than cute, so he gave them personality as a literal engineering spec. The humor slider gives Nolan permission to modulate tone scene by scene: TARS can be comic relief here and deadly serious later, and it never feels inconsistent because the film has told you it's a setting.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:43:34",
+        "category": "production",
+        "title": "No green screen behind those windows",
+        "body": "For Interstellar, DNEG created visual effects shots first, then projected them on screens behind the actors during filming \u2014 reversing the usual blockbuster workflow of shooting against green screen and compositing later. When Cooper and Brand look out the cockpit windows at space, they're reacting to actual projected imagery, not imagining it. Paul Franklin's VFX team did this for 150 shots. It's a small thing, but it's why the light on the actors' faces feels right.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "history": [],
+    "craft": [],
+    "theme": []
+  }
+}

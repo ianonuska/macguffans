@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_003",
+  "annotations": [
+    {
+      "timestamp": "00:02:35",
+      "category": "craft",
+      "title": "Keaton goes broke in 90 seconds, in pantomime",
+      "body": "Watch the structure of the gag. Three claimants, each one bigger than the last, none of them threatened in any way the camera shows you. The last one — the menacing man — gets the entire wallet without ever saying a word; the threat lives entirely in his face and Keaton's response. Keaton is teaching you how to read silent comedy in the first three minutes: the audience does the math, the actors do the looks, the camera does nothing.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:03:55",
+      "category": "theme",
+      "title": "Honesty is what makes him broke",
+      "body": "The film's first joke is that doing the right thing destroys you economically. The Boy gives the dollar back the moment someone claims it, and then keeps giving until there's nothing left. This is class made flesh, and Keaton lets it sit there without underlining anything. The Sheik will eventually frame him with the same kind of honesty he just demonstrated — trusting the procedure of the manual rather than his own eyes.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

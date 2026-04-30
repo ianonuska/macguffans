@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_008",
+  "annotations": [
+    {
+      "timestamp": "00:11:23",
+      "category": "theme",
+      "title": "\"We're a caretaker generation\"",
+      "body": "The school administrator isn't wrong, exactly. The world has decided that survival now is more important than expansion later, and everyone is pulling in the same direction. That's the premise Interstellar spends 169 minutes arguing against. Every scene on Earth is the film gathering evidence that a species which decides to only take care of what it already has is a species that's deciding to die. \"Caretaker generation\" is the thesis of the villain.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:10:34",
+      "category": "craft",
+      "title": "\"There's no more armies\"",
+      "body": "Cooper's throwaway line — where's the tax money, there are no more armies — is how Nolan does worldbuilding. He doesn't show you the peace treaty. He doesn't show you the disbanded Pentagon. He just drops \"no more armies\" into a parent-teacher conference argument and lets your brain fill in what that means about a civilization: it has stopped fighting outsiders and is now only fighting weather. An extraordinarily efficient line of future-history exposition, buried in a domestic scene.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

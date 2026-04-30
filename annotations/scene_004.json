@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_004",
+  "annotations": [
+    {
+      "timestamp": "00:04:19",
+      "category": "theme",
+      "title": "Cooper teaches Murph the method that will save the world",
+      "body": "\"Record the facts, analyze, get to the how and the why, then present your conclusions.\" Cooper is teaching Murph the scientific method at the kitchen table, in a world that has decided science is a hobby for dead generations. Watch how the film tracks that discipline — it's the same procedure Murph uses when she decides the ghost is worth taking seriously, when she questions Professor Brand's assumptions, and when she trusts her own instinct over received authority. Cooper is the scientific temperament Earth has rejected. He's passing it to his daughter at breakfast.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:03:33",
+      "category": "craft",
+      "title": "The kids are sorted in two lines of dialogue",
+      "body": "Tom is getting \"Herbicide Resistance 101\" in the barn at 4:00. Murph is being taught the scientific method in the kitchen. Nolan uses these thirty seconds to decide which child belongs to the dying world and which belongs to the one the film is reaching for. Tom is a farmer being handed a future that's already ending. Murph is a scientist being handed the kind of curiosity the farm can't accommodate. The movie's entire family arc is pre-cast at breakfast.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_023",
+  "annotations": [
+    {
+      "timestamp": "00:44:30",
+      "category": "production",
+      "title": "Les Halles, Paris's belly",
+      "body": "Donen shoots the meat-market exposition scene at the actual Les Halles — the central food market of Paris, hung with carcasses, six years from being demolished by the city in 1971. This is documentary footage of a place that no longer exists. Donen could have set this scene in any office in Paris; he picked the market because the meat was the joke. Walter Matthau delivering CIA backstory while Reggie stands among hanging cattle is the visual gag that the entire scene hinges on, and the location was a one-shot.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:44:55",
+      "category": "craft",
+      "title": "Comic-relief exposition",
+      "body": "The hardest scene to write in any thriller is the one where someone has to explain the plot. Stone solves it by giving Hepburn punchlines while Matthau delivers the briefing — 'It's just lucky I'm not hanging next to one of those things right now,' 'It's like drinking coffee through a veil.' Donen lets Hepburn be funny across the entire exposition dump, which is the only thing that keeps the scene watchable. Compare to a Hitchcock exposition scene, which is normally played absolutely straight.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

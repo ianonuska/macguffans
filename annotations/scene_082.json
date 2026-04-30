@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_082",
+  "annotations": [
+    {
+      "timestamp": "02:06:35",
+      "category": "science",
+      "title": "Why an \"imperfect contact\" actually kills you",
+      "body": "Mann forces a docking with an imperfect seal and opens the inner hatch anyway. The film's physics isn't exaggerating the consequences. In space, atmospheric pressure on one side of a thin seal will find a weakness and evacuate everything on the pressurized side at supersonic velocity the instant the seal fails. The Endurance doesn't explode because the ship is fragile — it explodes because Mann took the one action every airlock procedure on Earth is specifically designed to prevent. This is the film spending one of its rare physics-horror moments on an entirely human-caused disaster.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_088",
+  "candidates": {
+    "reference": [
+      {
+        "timestamp": "02:14:26",
+        "category": "reference",
+        "title": "Newton's third law as existential metaphor",
+        "body": "Cooper quotes Newton's third law \u2014 \"The only way humans have ever figured out of getting somewhere is to leave something behind\" \u2014 but he's rewriting it from physics into philosophy. The line echoes the structure of the entire film: every act of reaching forward requires a sacrifice. It's the same logic as the Lazarus missions (you die so others can live), the same logic as Cooper leaving his children. Nolan keeps finding ways to make the laws of physics do double duty as emotional arguments.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "02:14:44",
+        "category": "reference",
+        "title": "The quantum data and Contact's legacy",
+        "body": "TARS volunteering to plunge into a black hole to transmit quantum data back to Earth descends directly from the premise Kip Thorne and Lynda Obst built the film around: \"the most exotic events in the universe suddenly becoming accessible to humans.\" Thorne and Obst had previously collaborated on Contact (1997), where Thorne provided Carl Sagan with the wormhole concept. Interstellar is essentially the second film born from their partnership, and this scene \u2014 using a black hole as an instrument of observation rather than destruction \u2014 is its thesis statement.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:15:00",
+        "category": "reference",
+        "title": "The slingshot and 2001's Jupiter sequence",
+        "body": "A crewed ship using a gravitational slingshot around a massive body near Jupiter before a crew member is pulled into something incomprehensible \u2014 Nolan is openly rhyming with 2001: A Space Odyssey's final act. Kubrick's Bowman goes through the Star Gate alone after the mission falls apart; Cooper is about to do the same through Gargantua. But where Kubrick withholds all explanation, Nolan is about to try to give you one. That difference is the entire argument between the two films.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "02:14:50",
+        "category": "reference",
+        "title": "\"Leaving something behind\" echoes rocket science history",
+        "body": "Cooper's line about leaving something behind to get somewhere is a poetic restatement of the Tsiolkovsky rocket equation \u2014 the foundational math of spaceflight, which says a rocket can only accelerate by expelling mass. Every stage of a real rocket is jettisoned once spent. Nolan screened The Right Stuff for the crew before production, and that film dramatizes exactly this: the staged shedding of a rocket as it climbs. Here the \"stages\" being shed are people.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "science": [],
+    "history": [],
+    "production": [],
+    "craft": [],
+    "theme": []
+  }
+}

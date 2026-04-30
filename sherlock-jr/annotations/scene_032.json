@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_032",
+  "annotations": [
+    {
+      "timestamp": "00:43:55",
+      "category": "theme",
+      "title": "The film cannot teach him fatherhood",
+      "body": "The greatest one-shot ending in silent comedy. The film has been arguing for forty-four minutes that cinema gives you a fantasy of competence you can borrow from. In the last thirty seconds it confesses that the borrowing stops working at exactly the point real life starts being hard. The Boy can copy a kiss off the screen. He cannot copy two children appearing on a sofa. The image of the leading couple holding babies arrives as something the manual does not cover, and Keaton's face goes slack with the recognition. The film cuts to black on the gulf between what cinema can teach you and what life is going to demand of you.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:44:00",
+      "category": "craft",
+      "title": "What the Great Stone Face was for",
+      "body": "Keaton's deadpan has not changed in 45 minutes — and yet in this final shot it reads not as stoicism but as defeat. He saved the face's range for one beat. That's what the deadpan was for the entire time: to make the absence of expression carry a weight a real expression couldn't have carried. He learned this trick on a vaudeville stage as a child, when his mother told him that audiences laughed harder if he didn't smile. Forty years later he was still using the same technique to land the final shot of a film about the limits of cinema.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

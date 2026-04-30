@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_022",
+  "annotations": [
+    {
+      "timestamp": "00:31:59",
+      "category": "science",
+      "title": "The wormhole near Saturn is placed with intent",
+      "body": "Brand says \"a wormhole is not a naturally occurring phenomenon. Someone placed it there.\" That's Kip Thorne's actual position. Thorne's work on traversable wormholes in the 1980s — the work that led him to consult on Contact for Carl Sagan — concluded that stable, traversable wormholes would require \"exotic matter\" with negative energy density to hold open, which doesn't exist in any quantity we've observed. If a wormhole showed up, the only scientifically defensible conclusion would be that someone engineered it. The film is quoting the physicist in the room.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:32:10",
+      "category": "craft",
+      "title": "48 years is not an accident",
+      "body": "Brand mentions the wormhole appeared 48 years ago. Cooper had a pilot crash \"over the Straights\" that he's still talking about. Professor Brand pointedly says \"I believe you encountered one yourself.\" The film is threading a line here: the unexplained crash that turned Cooper into a farmer was caused by the same thing that caused the wormhole, which is caused by the same thing that caused Murph's ghost. Nolan is not being subtle, but he's spacing the clues far enough apart that the first-time viewer is supposed to feel the pattern before seeing it.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

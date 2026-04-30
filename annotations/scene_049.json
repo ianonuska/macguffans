@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_049",
+  "annotations": [
+    {
+      "timestamp": "01:10:01",
+      "category": "science",
+      "title": "Why the waves are that big",
+      "body": "Kip Thorne worked this out. Miller's planet is tidally locked so close to Gargantua that the black hole's gravity raises a bulge of water over a kilometer tall — not a surface wave in any normal sense, but a literal tidal bulge, the kind Earth gets as a few feet. The planet rocks slightly in its orbit, sweeping those bulges across the surface. What the characters read as stationary mountains are the crests arriving at their position, right on schedule. The film's wildest-looking image is its most heavily physics-checked.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:09:56",
+      "category": "craft",
+      "title": "The cheat that sells the reveal",
+      "body": "The moment works because the film has denied you any scale reference for two minutes. No trees, no rocks, no distant shore — just water to the horizon and two grey shapes. Your brain reads them as terrain because grey shapes on a horizon are almost always terrain. When someone calls them mountains, your eye commits to the wrong reading, and Nolan holds the frame just long enough that you get it wrong before the camera does.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:09:43",
+      "category": "theme",
+      "title": "Why the successful beacon lied",
+      "body": "The Lazarus protocol assumes that if a probe is still pinging, it's still alive. On Miller's planet, that's a category error. Time runs so slowly here that years of steady confirmation back on Earth could be seconds of local reality. The whole mission was built on the assumption that time travels at the same speed for everyone — which is the one thing black holes specifically violate. NASA built their life raft on a physics they knew would break.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

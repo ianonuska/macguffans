@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_030",
+  "annotations": [
+    {
+      "timestamp": "00:42:45",
+      "category": "craft",
+      "title": "TARS's humor setting is a character, not a gag",
+      "body": "Cooper asks TARS to turn the humor setting down from 100 to 75, and the scene plays it for comedy. But the dial is also doing real work — it's telling you that TARS's warmth isn't simulated, it's adjusted, which is a much weirder claim than any other sci-fi robot is willing to make. The film is inviting you to notice that \"personality as a configurable parameter\" should be creepier than it is here. Later, when TARS says the reassuring thing at the exactly right moment, you're supposed to remember that the reassurance was dialed in by a human on a sliding scale.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

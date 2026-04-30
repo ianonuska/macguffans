@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_013",
+  "annotations": [
+    {
+      "timestamp": "00:18:00",
+      "category": "production",
+      "title": "The dream-self is a double exposure",
+      "body": "Cinematographer Elgin Lessley shot Keaton twice on the same negative — once asleep at the projector, once standing up out of his own body. By 1924 this was a standard trick anyone could do; Méliès had been doing it for two decades. What no one had done before was use the trick to literalize the act of cinema spectatorship itself. Your dreaming self walks out of your sleeping body and toward the screen. The shot IS Lacanian film theory, thirty years before Lacan started writing about cinema.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:18:30",
+      "category": "theme",
+      "title": "Cinema is what people do instead of being themselves",
+      "body": "Keaton has just shown you, in one shot, that the Boy can't be Sherlock — only the Boy's dream of the Boy can. The waking self stays slumped at the projector. The fantasy self is the one that gets to walk down the aisle and into the picture. This is the film's central claim about what movies do for the people who go to them: they let you have a body you can't have anywhere else. The cost is that the body stays there when you wake up.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

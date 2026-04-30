@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_052",
+  "candidates": {
+    "production": [
+      {
+        "timestamp": "01:15:06",
+        "category": "production",
+        "title": "No green screen behind the cockpit glass",
+        "body": "For scenes inside the spacecraft, DNEG created the visual effects first and projected them onto screens behind the actors using digital projectors, so the cast could react to real light and imagery rather than performing against green screen. This is one reason the cockpit reflections and lighting shifts on McConaughey's face feel so grounded \u2014 what you see in the windows was physically there on set, not composited later.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:14:24",
+        "category": "production",
+        "title": "Iceland doubled for both alien planets",
+        "body": "The water world you just saw Miller's planet was shot in Iceland, which Nolan also used for Mann's ice planet. The crew transported mock spaceships weighing about 10,000 pounds to Icelandic locations including the Sv\u00ednafellsj\u00f6kull glacier and the town of Klaustur. During the water scenes, Anne Hathaway nearly suffered hypothermia when her dry suit wasn't properly secured \u2014 a detail that lends real urgency to the waterlogged desperation you're watching the aftermath of.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:16:16",
+        "category": "production",
+        "title": "Nolan withheld the script from Zimmer",
+        "body": "When Nolan approached Hans Zimmer to score the film, he didn't give him a screenplay or any plot details. He handed Zimmer a single page describing a father leaving his child for work. The entire emotional foundation of the score \u2014 the swelling organ, the ache \u2014 grew from that one-page premise. In this scene, where Cooper says he couldn't teach his 10-year-old Einstein's theories before he left, you're hearing music built on exactly that parental guilt.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "01:15:30",
+        "category": "production",
+        "title": "Van Hoytema hand-held an IMAX camera here",
+        "body": "Cinematographer Hoyte van Hoytema retooled an IMAX camera to be hand-holdable for interior spacecraft scenes \u2014 a first for the format, which typically requires heavy rigs. The slight unsteadiness you feel in these tight cockpit shots is the weight of 70mm IMAX film stock being muscled around by hand in a cramped set. Nolan and van Hoytema studied NASA's own IMAX documentaries by filmmaker Toni Myers to replicate the claustrophobic intimacy of real spacecraft footage.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "history": [],
+    "craft": [],
+    "theme": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_002",
+  "annotations": [
+    {
+      "timestamp": "00:00:55",
+      "category": "craft",
+      "title": "The wide shot is the joke",
+      "body": "Keaton stages himself small in a cavernous room and refuses to cut closer. He's 5'5\" and he uses the wide as a comic instrument — the smallness of the figure inside the empty auditorium IS the gag. Compare to Chaplin, who frames tight on the face for sentiment. Keaton frames the body in full because the body is what's funny.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:01:00",
+      "category": "production",
+      "title": "The detective book is a real prop",
+      "body": "Keaton would have called this visual character shorthand. A modern film would give the projectionist a line about wanting to be a detective; Keaton hands him a book titled \"How to Be a Detective\" and lets the audience read it. Every character trait in the film arrives this way — through an object, a gesture, or a price tag. Nothing through dialogue, because there is no dialogue.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

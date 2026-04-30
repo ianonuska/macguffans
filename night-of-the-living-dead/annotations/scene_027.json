@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_027",
+  "annotations": [
+    {
+      "timestamp": "01:11:13",
+      "category": "craft",
+      "title": "The Psycho shower of horror conventions",
+      "body": "Tom and Judy do not get a heroic death. They get a refueling accident. Romero shoots the explosion in a wide, with no music sting and no slow motion, and then he holds on the field as the ghouls converge and eat them in long shots that refuse to cut away. After this point no character in the film is safe. This is the Night of the Living Dead equivalent of the Psycho shower scene \u2014 the moment the rules change, the moment the audience understands that the film is willing to kill anyone, in any way, with no narrative justice attached.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:12:00",
+      "category": "production",
+      "title": "Roast ham from the butcher and cow liver",
+      "body": "What the ghouls are eating in the field is roast ham donated by an investor's local butcher shop. The closer-in 'intestines' shots are cow liver. Bosco chocolate syrup for the blood. Marilyn Eastman supervised every piece of the gore work and is also one of the zombies in this sequence \u2014 the unnamed bug-eating woman in the front yard is Eastman in her own makeup. The most disturbing image in the film is the producer-actress eating her own butcher-shop prop.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:12:30",
+      "category": "history",
+      "title": "Gore that the genre had not shown",
+      "body": "1968 American horror cinema did not show this. Hammer and Universal implied. Hitchcock implied. The Vincent Price AIP cycle implied. Variety's 1968 review of Night of the Living Dead called it 'an unrelieved orgy of sadism' and effectively pornographic. The line the trade press thought the film had crossed was the line between implied and shown horror. The willingness to show \u2014 paid for in Bosco syrup and donated ham \u2014 is the founding move of the splatter cycle that will run through Texas Chain Saw, Halloween, Friday the 13th, and on. Modern horror gore is, in a traceable sense, this scene.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

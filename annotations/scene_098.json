@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_098",
+  "annotations": [
+    {
+      "timestamp": "02:33:06",
+      "category": "reference",
+      "title": "\"Eureka!\"",
+      "body": "Murph shouts it from the steps of the NASA building and calls it traditional. Eureka is Greek for \"I have found it\" — the word Archimedes reportedly shouted in the third century BC when he realized, stepping into a bathtub, that displaced water was the key to measuring irregular volumes. It's the oldest scientific celebration on record, and Nolan puts it in a woman's mouth at the exact moment she solves the problem Archimedes's descendants have been working on for a hundred years: how to reconcile relativity with quantum mechanics. The word connects Murph to a two-thousand-year-old line of people who figured things out in unreasonable rooms.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

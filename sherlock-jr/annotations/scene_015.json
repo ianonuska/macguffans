@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_015",
+  "annotations": [
+    {
+      "timestamp": "00:20:15",
+      "category": "production",
+      "title": "Surveying instruments matched the cuts",
+      "body": "The reason this sequence works is that Keaton and Elgin Lessley used actual surveying equipment — transit and theodolite — to position both Keaton and the camera at exactly identical distances and angles in each completely different physical location. So when the cut hits, his BODY is in the same place in the frame even though the world has changed around him. The eye has nothing to catch on. CGI could fake this in an afternoon now; in 1924 it took a survey crew shooting in real environments — a desert, a cliff, a snow drift, a lion enclosure, a public street. Keaton later said: \"every cameraman in the business went to see that picture more than once trying to figure out how the hell we did some of that.\"",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:20:30",
+      "category": "theme",
+      "title": "Editing as antagonist",
+      "body": "Keaton has turned the cut itself into the bully of the scene. The Boy survives by NOT moving — every time he tries to act, the world flips on him. This is what editing IS, made visible: any two shots can be made to feel continuous if the geometry holds, and that means a filmmaker can put you anywhere he wants, instantly, with no recourse. Keaton is showing you the secret machinery of cinema and frightening his own protagonist with it for ninety seconds.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:21:00",
+      "category": "reference",
+      "title": "Where film theory points",
+      "body": "This is the sequence Tom Gunning's \"cinema of attractions\" framework was largely built around — film offering pure visual shock to the viewer in exchange for hyper-focused attention. David Bordwell, David Thomson, and a long line of formalist critics return to this minute and a half whenever they're trying to explain what the cut can do that no other art form can. Thomson called Sherlock Jr. \"the most philosophically eloquent of silent comedies\" and he was almost certainly thinking of this sequence first.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

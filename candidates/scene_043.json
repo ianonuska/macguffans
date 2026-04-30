@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_043",
+  "candidates": {
+    "theme": [
+      {
+        "timestamp": "00:58:06",
+        "category": "theme",
+        "title": "The wormhole as gift and test",
+        "body": "The film is building a theology here, even if it won't fully commit to one until the tesseract. The wormhole \"came along right as we needed it,\" as Brand Sr. said earlier \u2014 it's grace, intervention, a door held open. But Nolan keeps the crew's reaction practical and scientific, not reverent. The film is arguing that the proper response to a miracle is not worship but competence. You walk through the door; you don't kneel in front of it.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:58:47",
+        "category": "theme",
+        "title": "Understanding requires dimensional sacrifice",
+        "body": "Romilly's little paper demonstration \u2014 folding space to show how a wormhole works \u2014 is doing double duty. On the surface it's exposition. But it's also the film's epistemological thesis in miniature: to understand something, you have to reduce it. A wormhole becomes a circle. A circle becomes a sphere. A father's love becomes Morse code. Interstellar keeps insisting that the deepest truths can only be grasped through translation into simpler forms, and that something is always lost \u2014 and gained \u2014 in the process.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:58:51",
+        "category": "theme",
+        "title": "Romilly asks who to thank",
+        "body": "\"Who put it there? Who do we have to thank?\" Romilly's question is the one the film will spend its entire second half answering, but notice how Cooper deflects it: \"I'm not thanking anybody until we get out of here in one piece.\" This is the fundamental tension of the movie \u2014 between faith and pragmatism, between trusting the unknown intelligence that opened this door and relying on your own hands to get through it. The film ultimately argues you need both, but right now Cooper is pure engineer. He'll learn.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:59:55",
+        "category": "theme",
+        "title": "Goodbye to everything known",
+        "body": "\"Everybody ready to say goodbye to our solar system?\" \"To our galaxy.\" Brand's quiet correction is the film's way of making you feel the scale of what's being lost. Most space movies dramatize leaving Earth. Interstellar dramatizes leaving *everything* \u2014 every star you've ever seen, every constellation, every piece of sky that ever meant home to anyone. The film is arguing that exploration at this scale isn't adventure; it's a kind of grief.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "history": [],
+    "production": [],
+    "craft": []
+  }
+}

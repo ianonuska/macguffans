@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_068",
+  "annotations": [
+    {
+      "timestamp": "01:42:30",
+      "category": "science",
+      "title": "Why the equation needed data from inside the horizon",
+      "body": "Romilly explains: if a black hole is an oyster, the singularity is the pearl inside, and the event horizon is a shell that light cannot escape. The gravity equation Brand needed was an attempt to unify general relativity with quantum mechanics — to describe how gravity works at the scale where space-time itself curves sharply, which is what happens at a singularity. You can't solve that equation with astronomical observations from the outside, because the event horizon is a one-way membrane. The only place the answer exists is a place you cannot send a signal back from. This is the problem Brand built his career around. It is, on the film's own physics, genuinely unsolvable without a trick.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

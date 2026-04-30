@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_032",
+  "annotations": [
+    {
+      "timestamp": "01:06:55",
+      "category": "reference",
+      "title": "Three years after Psycho",
+      "body": "A man drowned in his bathtub, in pajamas, found by the woman who thought she'd just heard him breathing. Charade comes out three years after Psycho (1960) and two years after Hitchcock has trained every Western audience to associate violence with bathrooms. Donen is borrowing the visual association without doing the explicit violence — he stages the body as found and still, never the act itself. He's leaning on Hitchcock's already-installed shower-room dread to do the work of his own scene.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "01:07:09",
+      "category": "theme",
+      "title": "The pajama gag becomes the body count",
+      "body": "Charles died in pajamas. Now Scobie has died in pajamas. The visual rhyme that started as a strange detail at the morgue is becoming a counting mechanism: every time the film shows you a man in pajamas, you should expect a body. Stone is engineering a running visual gag that the audience tracks pre-consciously and the police will state out loud at scene 33. By the third pajama-death the running joke will become a punchline Inspector Grandpierre delivers in French.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

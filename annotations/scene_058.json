@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_058",
+  "annotations": [
+    {
+      "timestamp": "01:25:28",
+      "category": "reference",
+      "title": "Dylan Thomas, second recitation",
+      "body": "Brand reads the Thomas poem again, this time over a speech about interstellar travel needing to reach past individual lifespans. The second recitation does something the first one didn't: it aestheticizes the mission. Where the first reading was a father blessing his daughter's departure, this one turns the poem into propaganda — the words a government uses to sell a one-way trip. Caine is reading the same lines but the context has curdled them. Thomas's villanelle was a personal scream at one specific death. It was not written to justify a policy.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

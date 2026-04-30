@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_001",
+  "annotations": [
+    {
+      "timestamp": "00:01:14",
+      "category": "production",
+      "title": "The documentary footage is real",
+      "body": "Those interview subjects aren't actors. Nolan licensed actual footage from Ken Burns's 2012 PBS documentary The Dust Bowl — real survivors of the 1930s recounting their real childhoods. He watched Burns's series while writing the script and asked Burns and producer Dayton Duncan for permission to weave the interviews into the film. The most haunting thing about the opening is that the people describing the hellscape aren't describing Interstellar's future — they're describing what actually happened to Oklahoma in 1935.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

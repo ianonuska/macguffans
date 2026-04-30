@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_032",
+  "annotations": [
+    {
+      "timestamp": "01:25:54",
+      "category": "theme",
+      "title": "Barbra recognizing Johnny",
+      "body": "The most heartbreaking half-second in the film. Barbra is grabbed by hands at the window. As she is pulled out she sees Johnny's reanimated face among the hands. She has been catatonic for ninety minutes and the film has refused to give her a moment of agency or redemption. Her last act on screen is recognizing her brother, and her brother is now the thing that will eat her. The film holds this for the briefest possible time and refuses to do anything with it. The restraint is what makes it the saddest moment in the picture.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:22:22",
+      "category": "theme",
+      "title": "Ben shooting Harry has been earned",
+      "body": "Ben shoots Harry in a fight over the rifle, and the film has been carefully constructing the moral conditions under which the audience will accept this since the basement-argument scene. Ben is not killing Harry because he hates him. Ben is killing Harry because Harry has tried to murder him by exclusion, has just attempted to take his weapon, and is about to make the same mistake again. Romero stages the shooting without close-ups and without justification. The audience does the moral math the film has been preparing them to do.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

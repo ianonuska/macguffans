@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_089",
+  "annotations": [
+    {
+      "timestamp": "02:16:21",
+      "category": "science",
+      "title": "51 years gone in a single maneuver",
+      "body": "The slingshot around Gargantua costs the crew 51 years of Earth time. That's what Cooper means when he says \"this little maneuver's gonna cost us 51 years.\" The number isn't arbitrary — at the speeds required to convert orbital energy into escape velocity near a supermassive black hole's horizon, relativistic time dilation becomes the dominant cost of the approach. The math is Thorne's, and the line is the film saying out loud, one last time, that in this movie the fuel you burn isn't measured in tons, it's measured in birthdays.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,907 @@
+{
+  "film": {
+    "title": "Night of the Living Dead",
+    "year": 1968,
+    "runtime_minutes": 96,
+    "director": "George A. Romero"
+  },
+  "generated_at": "2026-04-10T13:48:15.854926+00:00",
+  "pipeline_version": "2.0-direct",
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "start_time": "00:00:00",
+      "end_time": "00:01:30",
+      "location": "Title cards over rural Pennsylvania",
+      "summary": "Image Ten and Continental Distributing title cards play over an empty rural road and the kind of pre-credit landscape music that 1960s industrial filmmakers used as default ominous filler. No dialogue. The film is choosing its register before it begins.",
+      "annotations": [
+        {
+          "timestamp": "00:00:30",
+          "category": "production",
+          "title": "The whole score is a stock library",
+          "body": "Every cue in Night of the Living Dead is a needle-drop from the Capitol Hi-Q production music library that Karl Hardman pulled off his shelf and Romero edited to picture. The reels Hardman used had also been used to score Gumby in 1956, Teenagers from Outer Space in 1959, and a 1959 civil-defense film about how to behave during a nuclear attack. The reason the score 'feels right' for the film is that the same library cues had been used to underscore the cultural production of mid-century Cold-War dread for the previous decade. The film inherits the entire vocabulary by accident of budget.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:00:45",
+          "category": "craft",
+          "title": "Romero refuses the gothic cold open",
+          "body": "A 1968 horror film of any pedigree \u2014 Hammer, Universal, AIP \u2014 would open this slot with mist, candelabras, a gothic title-card flourish, and a swelling brass theme. Romero opens with an empty rural road and the kind of moody library cue an industrial filmmaker would have laid in over a corporate orientation video. He is announcing his register before the first line of dialogue. This is going to be a film that looks like a Pittsburgh documentary, not a horror picture.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_002",
+      "start_time": "00:01:30",
+      "end_time": "00:03:35",
+      "location": "Inside Johnny's car, on the road to the cemetery",
+      "summary": "Johnny and Barbra drive through Pennsylvania countryside. Sibling bickering about the time change, the long drive, their mother's insistence on the wreath, the candy that's already eaten. The radio cuts out under technical difficulties. The film is committing to a domestic-realism opening so the rupture lands harder.",
+      "annotations": [
+        {
+          "timestamp": "00:02:19",
+          "category": "craft",
+          "title": "Two minutes of bickering before any horror grammar",
+          "body": "Johnny and Barbra spend the first sequence of dialogue arguing about the time change, the long drive, and their mother's insistence on the wreath. None of this is horror-film material. The film is committing to family-friction realism so the rupture, when it comes, will hit harder. Hammer would have filled this slot with foreboding. Romero fills it with an irritated brother complaining about losing an hour of sleep.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:02:38",
+          "category": "history",
+          "title": "Three hours from Pittsburgh into Butler County",
+          "body": "Johnny's complaint that they have a three-hour drive back is the geography of the actual production. Image Ten was based in downtown Pittsburgh; the cemetery and farmhouse exteriors were shot near Evans City, in Butler County, about thirty miles north of the city. Romero is filming the drive his own crew was making every day to reach the location. The script is built on top of a real Pittsburgh-to-rural-Pennsylvania commute.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:03:17",
+          "category": "craft",
+          "title": "The first failed broadcast in the car",
+          "body": "The car radio cuts out: 'We're coming back on the air after an interruption due to technical problem.' This is the first of many broadcasts in the film that will fail to give the characters or the audience usable information. Romero is going to use radios and television sets as the structural backbone of the film's exposition, and the first broadcast we hear has already broken. The pattern is set in three seconds: there will be authority voices, and they will not help.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_003",
+      "start_time": "00:03:35",
+      "end_time": "00:05:30",
+      "location": "Evans City Cemetery \u2014 the path to the grave",
+      "summary": "Johnny parks at the cemetery. Barbra walks ahead carrying the wreath. The siblings move through gravestones in fading light. Johnny complains about the wasted Sunday. The cemetery is empty. Bill Hinzman's figure can be seen wandering in the distant background \u2014 the audience does not know what they are looking at yet.",
+      "annotations": [
+        {
+          "timestamp": "00:04:01",
+          "category": "craft",
+          "title": "Bill Hinzman is already in the wide",
+          "body": "If you watch the deep background of these wides Bill Hinzman, the cemetery ghoul, is already wandering among the gravestones, far from the camera. Romero is staging the threat in plain sight a full minute before anyone in the film notices it. He trusts the audience to read the wide, and he refuses to cut to a closer shot to underline what they should be seeing. This is the film's documentary instinct working as suspense.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_004",
+      "start_time": "00:05:30",
+      "end_time": "00:06:50",
+      "location": "At the father's grave",
+      "summary": "Barbra kneels at the grave to pray. Johnny mocks her: 'praying's for church.' He recalls jumping out at her from behind a tree as children, and Grandpa shouting 'Boy, you'll be damned to hell!' The atmosphere is sibling teasing in a setting designed to spoil it.",
+      "annotations": [
+        {
+          "timestamp": "00:05:50",
+          "category": "theme",
+          "title": "The only theology the film has is a memory of a joke",
+          "body": "Johnny remembers Grandpa shouting 'Boy, you'll be damned to hell!' after he jumped out from behind a tree as a child. This is the only piece of religious cosmology in the film, and it arrives as a punchline about a child's prank. Night of the Living Dead is going to refuse every theological frame for what is about to happen. There is no devil, no demonic, no providence. The dead come back, the living are eaten, and there is no one to pray to.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_005",
+      "start_time": "00:06:50",
+      "end_time": "00:08:30",
+      "location": "The cemetery \u2014 first attack",
+      "summary": "Johnny does the Boris Karloff impression: 'They're coming to get you, Barbra.' The figure he is mocking is now walking directly toward them. The figure attacks Barbra. Johnny intervenes and is killed when his head strikes a tombstone. The meta-joke becomes the literal premise inside sixty seconds. Bill Hinzman as the cemetery ghoul \u2014 the first zombie audiences had ever seen.",
+      "annotations": [
+        {
+          "timestamp": "00:06:10",
+          "category": "reference",
+          "title": "Karloff impression as a meta-prediction",
+          "body": "Johnny's 'They're coming to get you, Barbra' is a Boris Karloff impression. Romero and Russo grew up on Universal monsters as syndicated late-night television in Pittsburgh \u2014 the same Shock Theater package that gave Bill Cardille his day job over at WIIC. The Karloff impression is a quotation of the entire gothic horror tradition Night of the Living Dead is about to demolish. The joke becomes the literal premise inside sixty seconds. There is no other line in horror cinema that does this kind of work in eight words.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:06:24",
+          "category": "craft",
+          "title": "The first kill has no horror-film grammar",
+          "body": "Watch what is missing. There is no music sting on the killing strike. There is no jump cut to a reaction. There is no close-up of Johnny's face hitting the tombstone. The attack is shot in available light, in a long handheld take, the way a documentary cameraperson would shoot something that was actually happening in front of them. Romero is committing to the documentary register from the first death in the film, and he is going to hold that register for ninety minutes.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:06:24",
+          "category": "production",
+          "title": "Bill Hinzman, the friend who became a horror icon",
+          "body": "Bill Hinzman, the lanky figure walking across the cemetery in the torn sport coat, was an Image Ten friend, not a working actor. He took the role for his face and his walk. The face became one of the most reproduced images in horror cinema \u2014 the cover of half the home-video releases \u2014 and Hinzman spent the rest of his life playing variations of the same character at conventions and in low-budget Pittsburgh-area horror films, including his own 1988 zombie picture FleshEater. He died in 2012, having outlived almost no part of the role.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:06:43",
+          "category": "reference",
+          "title": "The slow walk that invented the slow zombie",
+          "body": "Modern audiences read this figure as 'a slow zombie,' a tradition codified by every Romero zombie film since and reanimated in 2004 by the Dawn of the Dead remake's debate with Danny Boyle's 28 Days Later. In 1968 there was no slow-zombie tradition. There were no zombies in this sense at all. What the audience was watching was a kind of figure no horror film had shown them before \u2014 not a Caribbean voodoo slave, not a Universal monster, not a Hammer ghoul. The slow walk was going to become an entire grammar.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_006",
+      "start_time": "00:08:30",
+      "end_time": "00:10:30",
+      "location": "The cemetery and the road",
+      "summary": "Barbra runs to Johnny's car. The figure pursues. She locks herself inside, releases the brake, and the car rolls down the cemetery hill out of gear. The figure stays with the rolling car. She crashes off the road. She abandons the car and runs.",
+      "annotations": [
+        {
+          "timestamp": "00:08:30",
+          "category": "craft",
+          "title": "The car-rolls-down-the-hill gag is real",
+          "body": "Barbra releases the brake of Johnny's parked car and the car rolls down the cemetery hill out of gear with her inside. This is shot in a single long take in available light. There is no rear-projection, no green-screen, no second-unit insert. Romero is shooting his lead actress in a real car rolling down a real Butler County hill while a man in mortician's-wax makeup pursues. The labor of low-budget filmmaking is on the screen.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_007",
+      "start_time": "00:10:30",
+      "end_time": "00:13:00",
+      "location": "Country road and approach to the farmhouse",
+      "summary": "Barbra runs through fields and along an empty road, in the longest sustained handheld sequence of the film's first act. She finds the isolated farmhouse, climbs the porch, hammers on a door that won't open, finds a way in.",
+      "annotations": [
+        {
+          "timestamp": "00:11:30",
+          "category": "craft",
+          "title": "Romero refuses to compress her terror",
+          "body": "The flight from the cemetery to the farmhouse is one of the longest sustained handheld sequences in the first act. Romero stays with Barbra in real time. He does not compress the duration of her terror with a montage or with reaction-shot construction. The film is letting the audience feel exactly how long it takes to run away from a slow-walking man in an open landscape. The patience is the technique.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_008",
+      "start_time": "00:13:00",
+      "end_time": "00:14:30",
+      "location": "The farmhouse interior, ground floor and stairs",
+      "summary": "Inside, the lights work but the house is empty. Barbra explores nervously. She climbs the staircase, looks down a hallway, and finds the half-eaten body upstairs \u2014 a face stripped to the skull. The first piece of evidence to the audience that the attackers are not just killing. She flees back downstairs and out the front door.",
+      "annotations": [
+        {
+          "timestamp": "00:13:00",
+          "category": "production",
+          "title": "Mortician's wax for the half-eaten face",
+          "body": "The half-eaten face on the second floor is mortician's wax, the same material funeral homes use to repair damage on bodies for open-casket viewing. Marilyn Eastman supervised every piece of makeup and gore in the film and applied this one herself. It is also Kyra Schon, Karl Hardman's nine-year-old daughter, lying still under the wax. The same nine-year-old will return as the basement reveal. Romero is using the producer's child to deliver the film's first piece of gore.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:13:30",
+          "category": "craft",
+          "title": "The rule is introduced silently",
+          "body": "The film does not announce that the attackers eat their victims. It shows you a face stripped to the skull and lets you do the math. Romero will not give the audience exposition about cannibalism for another forty minutes, when Charles Craig at the network desk says it on the television. By then the audience has known for forty minutes. The image was the announcement.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_009",
+      "start_time": "00:14:30",
+      "end_time": "00:16:30",
+      "location": "Farmhouse porch and front lawn",
+      "summary": "Truck headlights swing across the lawn. Ben pulls up, walks into the house, encounters Barbra. He tells her the truck is out of gas and asks if there's a key to the locked pump out back. He kills the first ghoul to reach the porch with a tire iron and a fireplace poker. Ben is the most competent character in the film by minute three of his screen time.",
+      "annotations": [
+        {
+          "timestamp": "00:13:54",
+          "category": "production",
+          "title": "Duane Jones's first thirty seconds",
+          "body": "This is Duane Jones's entrance and he does not get a hero introduction. He walks in, scans the room, asks the practical questions ('Is there a key?' 'Truck is outta gas'), and starts moving objects. Within three minutes he has killed two ghouls and started a fire. The casting decision \u2014 Black actor in the lead role of a 1968 horror film \u2014 is in the room from the first second of his presence, and Romero refuses to underline it. The film just cuts to him working.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:14:26",
+          "category": "production",
+          "title": "Jones rewrote his own dialogue",
+          "body": "Russo's original draft of Ben had stereotypical phonetic dialogue \u2014 'Ahm outa gas,' 'Soons they fin' out about us,' the dialect cues that 1960s American screenwriting routinely attached to Black supporting characters. Jones, a University of Pittsburgh graduate who had also studied at the Sorbonne and held an M.A. from NYU, refused to read it that way. Karl Hardman's account: 'Duane simply refused to do the role as it was written. Duane himself upgraded his own dialogue.' What the audience hears is Jones writing his own character on set so it could not be heard the way American horror cinema had been used to hearing Black characters.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_010",
+      "start_time": "00:16:30",
+      "end_time": "00:19:00",
+      "location": "Farmhouse kitchen and parlor",
+      "summary": "Ben searches the house for tools and food. He drags the burned/dismembered remains of a body off the porch and out of view. Barbra sits in catatonic shock on the parlor sofa. Ben begins to think about how to fortify the place while the audience watches him work in long, mostly wordless wide shots.",
+      "annotations": [
+        {
+          "timestamp": "00:18:00",
+          "category": "craft",
+          "title": "Long wides on physical labor",
+          "body": "Romero stays in wide on Ben dragging the burned body off the porch. The shot is held for what feels like real time. This is the industrial-film instinct: set up the master, let the labor happen on camera, do not cut around it. Most 1968 horror films would cover this with three close-ups and an editorial montage. Romero covers it with one wide and lets the audience watch a man do a job. The film is interested in the texture of physical work in a way the genre was not.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_011",
+      "start_time": "00:19:00",
+      "end_time": "00:21:00",
+      "location": "Farmhouse parlor and front rooms",
+      "summary": "Ben tries to pull Barbra out of her shock and to get her to help him board up the windows. She breaks down. He slaps her once to bring her back. He repeats: 'I know you're afraid. I'm afraid too. But we have to try to board the house up together.' This is the closest the film comes to a hero's-speech moment. Ben does not raise his voice.",
+      "annotations": [
+        {
+          "timestamp": "00:21:21",
+          "category": "theme",
+          "title": "The only character who admits fear",
+          "body": "'I know you're afraid. I'm afraid too. But we have to try to board the house up together.' This is the film's most direct piece of moral writing and it belongs to Ben. He is the only character in Night of the Living Dead who will openly admit to being afraid and act anyway. Harry will spend the rest of the film denying fear and refusing to act. The film is staging its political argument as a difference of emotional honesty. The competent person is the person who can name the situation.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:20:30",
+          "category": "craft",
+          "title": "Judith O'Dea is doing more than the script lets her",
+          "body": "Barbra's catatonia is a 1968 horror-script convention \u2014 woman in shock, useless to the protagonist, eventually killed. It is also, watched closely, a real piece of acting. O'Dea is dissociating in something close to a clinical sense, not 'fainting' in the genre sense. Both readings are on the screen. The film should be judged on the second one. The 1990 Tom Savini remake, which Romero wrote, deliberately rewrote Barbra as an active character \u2014 the closest thing on the record to Romero himself acknowledging that the original treatment was a problem.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_012",
+      "start_time": "00:21:00",
+      "end_time": "00:24:30",
+      "location": "Farmhouse \u2014 boarding-up sequence",
+      "summary": "Ben finds wood, finds nails, and begins boarding up the downstairs windows alone while Barbra remains catatonic. The film holds wide observational shots of the labor. Romero stays on the work in real time. The first long sequence of the film's documentary register \u2014 physical labor of survival.",
+      "annotations": [
+        {
+          "timestamp": "00:22:00",
+          "category": "craft",
+          "title": "The film teaches you to read its wides",
+          "body": "Romero holds the boarding-up sequence in wides that show Ben's whole body and the whole geometry of the room. He is teaching the audience how to read his frame: the windows, the doors, the basement entrance, the rifle, the lamps. Every spatial element in this scene is going to be load-bearing in the climax forty-five minutes from now. The film is doing its blocking work in front of the camera and trusting the audience to remember.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_013",
+      "start_time": "00:24:30",
+      "end_time": "00:25:10",
+      "location": "Farmhouse parlor",
+      "summary": "Ben finds a hunting rifle and a box of bullets in a closet. He works the action, checks the load, and sets it where he can reach it. Reassures Barbra they are now better equipped: 'They're not that strong.'",
+      "annotations": [
+        {
+          "timestamp": "00:24:30",
+          "category": "production",
+          "title": "The rifles in the film are mostly real",
+          "body": "Hunting rifles in Night of the Living Dead were almost all owned by the men carrying them. This was an Image Ten cost decision and a Pittsburgh-area cultural fact: people owned hunting rifles. The dawn posse at the end of the film is also armed with their actual guns. The film is moving real period firearms around real Butler County locations because that was the cheapest way to do it, and the realism of the gear is doing some of the documentary work.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_014",
+      "start_time": "00:25:10",
+      "end_time": "00:28:30",
+      "location": "Farmhouse parlor \u2014 Ben's monologue",
+      "summary": "Ben tells Barbra how he came to the farmhouse \u2014 the long monologue about Beekman's diner and the gasoline truck. A truck encircled by fifty or sixty of those things. The driver screaming. Ben plowing his own truck through them. 'They scattered through the air, like bugs.' This is the first scaling-up of the threat for the audience: it is not local, it is not small.",
+      "annotations": [
+        {
+          "timestamp": "00:25:11",
+          "category": "craft",
+          "title": "Romero gives Ben a monologue instead of a montage",
+          "body": "We never see the gas truck and the fifty ghouls outside Beekman's diner. We hear Ben tell us about it. This is partly a budget decision \u2014 Image Ten could not afford to stage a tanker-truck stunt with a horde \u2014 and partly a craft decision. The audience does the imagining, and the imagining is more frightening than any cutaway could have been. The film is treating Ben as a witness in a documentary, not a hero in a horror picture, and the testimonial mode is the documentary's mode.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:27:57",
+          "category": "craft",
+          "title": "'They scattered through the air, like bugs'",
+          "body": "Ben's quietest line is the most disturbing one. He drove the truck through them and they did not run. They scattered like bugs. The film has not told the audience yet that the things outside have no self-preservation instinct, no fear, no negotiation, no stopping. Ben tells us in seven words. Every later zombie film inherits this fact and most of them are not as economical about it.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_015",
+      "start_time": "00:28:30",
+      "end_time": "00:31:00",
+      "location": "Farmhouse parlor \u2014 Barbra's catatonic monologue",
+      "summary": "Barbra answers Ben with her own broken retelling of the cemetery attack: the wreath, Johnny's teasing, the man walking up the road, 'He grabbed me! He ripped at me!' She insists on going back out for Johnny. Ben says no. The first sustained look at what shock is doing to her.",
+      "annotations": [
+        {
+          "timestamp": "00:28:30",
+          "category": "theme",
+          "title": "The shock monologue is the film's only flashback",
+          "body": "Barbra's retelling of the cemetery attack is the only piece of the film that revisits an earlier scene. It is delivered in present-tense fragments, in Judith O'Dea's only sustained monologue, in a register the rest of the film does not allow her. The point is not to give the audience information they don't already have \u2014 they were in the cemetery twenty minutes ago. The point is to show what shock looks like in real time. The film is asking the audience to take her trauma seriously even as the script keeps her catatonic.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_016",
+      "start_time": "00:31:00",
+      "end_time": "00:33:00",
+      "location": "Farmhouse stairs and landing",
+      "summary": "Harry Cooper's voice from the basement: 'Your brother is dead.' Harry, Tom, then Helen and Karen and Judy emerge from the cellar staircase. They have been hiding the entire time. Harry immediately attempts to take charge. Ben is openly contemptuous: where were you while I was up here doing this alone? The film's central political conflict is set up in under two minutes.",
+      "annotations": [
+        {
+          "timestamp": "00:31:12",
+          "category": "theme",
+          "title": "Harry Cooper's first line is a refusal of comfort",
+          "body": "Harry comes up out of the basement and the first thing he says to Barbra is 'Your brother is dead.' His second move is to assert authority over Ben. The film is staging its central political conflict as a doorway moment: the panicked white patriarch who has been hiding in the basement while Ben fortified the house alone now insists on running the operation. The structural punchline of the first act is that Harry has been there the whole time and did nothing. Robin Wood's reading of the entire film starts here.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:31:30",
+          "category": "production",
+          "title": "Karl Hardman is playing the producer he is",
+          "body": "Harry Cooper is played by Karl Hardman, who is also the film's co-producer, sound mixer, score editor, and the man whose Pittsburgh studio Hardman Associates housed the basement set and the broadcast inserts. Hardman is one of the four co-authors of the film, playing the character the film is going to spend ninety minutes refusing to side with. The producer is on screen in the role of the panicked patriarch, and the production knows it.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_017",
+      "start_time": "00:33:00",
+      "end_time": "00:36:00",
+      "location": "Farmhouse parlor \u2014 radio bulletin",
+      "summary": "Tom helps Ben get the radio working. The first radio bulletin: 'an epidemic of mass murder being committed by a virtual army of unidentified assassins.' Ordinary-looking people. People in a trance. 'No really authentic way for us to say who or what to look for.' The first scaling-up by the broadcast medium. The Cooper family listens in the doorway.",
+      "annotations": [
+        {
+          "timestamp": "00:32:10",
+          "category": "craft",
+          "title": "The broadcast medium as the film's narrator",
+          "body": "Night of the Living Dead has no narrator. Romero refuses voice-over and refuses on-screen text. Instead, he uses radios and televisions inside the diegesis to deliver every piece of exposition the audience needs. This is the first sustained example, and the technique is borrowed from radio drama and from the 1950s civil-defense filmmaking Romero had been doing himself. The choice to put the narration inside a real-feeling broadcast turns the exposition into atmosphere. The audience absorbs the rules without being told them.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:32:32",
+          "category": "history",
+          "title": "The cadence is a 1968 emergency-network mimicry",
+          "body": "'This radio station will remain on the air, day and night.' 'This station and hundreds of other radio and TV stations throughout this part of the country are pooling their resources through an emergency network hookup.' This is the actual format of a 1968 American emergency broadcast. The film is mimicking the sound of the EBS system that any audience member who had lived through the Cuban Missile Crisis or the Kennedy assassinations would have recognized in the first sentence. Romero is doing the genre work by quoting the rhythm of authority, not by inventing a new one.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_018",
+      "start_time": "00:36:00",
+      "end_time": "00:39:30",
+      "location": "Farmhouse parlor \u2014 continued radio coverage",
+      "summary": "Radio updates: the killings are spreading from the southeastern United States; emergency network of stations pooling resources; Chief Dunmore of Camden, North Carolina telling people to lock their doors; eyewitnesses describing 'misshapen monsters' and 'things that look like people but act like animals'; reports of victims 'torn apart.' The crisis is national. The information is not actionable.",
+      "annotations": [
+        {
+          "timestamp": "00:36:42",
+          "category": "history",
+          "title": "'Misshapen monsters,' 'people in a trance'",
+          "body": "The radio's accumulating eyewitness descriptions are written exactly the way 1968 wire-service copy was written. Multiple incompatible accounts, each attributed to a 'witness,' none of them confirmed by an authority. The accumulation is the point: the news is not going to give the survivors actionable information because the news itself does not have any. The film is making an argument about the limits of journalism in a real crisis, four months after the Tet Offensive had broken the official Pentagon narrative on every American front page.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:37:21",
+          "category": "theme",
+          "title": "The map and the markers",
+          "body": "The radio describes officials placing markers on a map to track the spread. The image \u2014 a wall map filling up with markers as the crisis grows \u2014 is the same image network television had been using to report Vietnam casualties and stateside race uprisings for the previous two years. The film is not just borrowing the language of 1968 news. It is borrowing the iconography. The audience knew exactly what kind of map the radio was talking about.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_019",
+      "start_time": "00:39:30",
+      "end_time": "00:43:00",
+      "location": "Farmhouse parlor and basement door \u2014 the central argument",
+      "summary": "Harry argues that everyone should retreat to the basement and lock the door. Ben argues the basement is a death trap with no second exit. The argument is the first openly political moment of the film: the panicked white patriarch insisting on hierarchical authority, the Black improviser refusing on the merits. Tom sides with Ben. Harry retreats down the basement stairs.",
+      "annotations": [
+        {
+          "timestamp": "00:39:30",
+          "category": "theme",
+          "title": "The film's central political referendum",
+          "body": "Ben's position is improvisational, situational, willing to act under uncertainty. Harry's position is hierarchical, defensive, willing to die in a small room rather than try anything that might fail. The film gives Ben the upper hand on the merits at every turn. This is not a writer's-room idea of a horror-movie disagreement. This is the central political argument of Night of the Living Dead, and Romero stages it as a fight between two men over who gets to decide what 'safety' means. Robin Wood's American Nightmare reading is in this scene.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:40:30",
+          "category": "craft",
+          "title": "The geometry is the politics",
+          "body": "Romero shoots the argument in wides that contain both men and the basement door at once. Ben is up at the parlor level. Harry is down on the cellar steps. The vertical separation in the frame is the entire ideological separation between them: the man who is willing to be in the open, and the man who wants to lock himself underground. The film is doing its political argument with the staging.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_020",
+      "start_time": "00:43:00",
+      "end_time": "00:46:00",
+      "location": "Farmhouse parlor and cellar landing",
+      "summary": "Tom and Judy are introduced more fully \u2014 both local, both teenagers, on their way to swim at the lake when they heard the first reports. Karen Cooper, the daughter, is sick from a bite she got earlier. She moans. Helen brings her up briefly. The film plants Karen's wound and walks past it without lingering.",
+      "annotations": [
+        {
+          "timestamp": "00:43:00",
+          "category": "craft",
+          "title": "The film plants Karen and walks past her",
+          "body": "Karen's wound is mentioned, glanced at, and then dropped. The film does not telegraph it. There is no slow zoom on the bite mark, no orchestral cue, no character pausing in the doorway to look meaningfully at her. Romero plants the information at exactly the volume the audience can absorb without remembering it. This is the entire setup for the basement reveal, and it works because of how restrained the planting is. (Spoiler-safe: the film tells you what is going to happen, and you forget.)",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_021",
+      "start_time": "00:46:00",
+      "end_time": "00:50:00",
+      "location": "Farmhouse \u2014 collective fortification",
+      "summary": "Tom, Ben, and Judy (with intermittent help from Harry, who keeps disappearing back down the stairs) continue boarding the windows and rigging defenses. The first cooperation in the film. The team has formed minus Harry. Wide observational coverage.",
+      "annotations": [
+        {
+          "timestamp": "00:46:00",
+          "category": "theme",
+          "title": "The team forms without the patriarch",
+          "body": "Tom, Ben, and Judy work the boarding job together. Harry comes up briefly, contributes nothing, and goes back down. The film is showing the audience what cooperation looks like in the same scene as it shows Harry refusing to participate. The political argument is being made at the level of who picks up the hammer. There is no dialogue underlining any of this. The staging is the argument.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_022",
+      "start_time": "00:50:00",
+      "end_time": "00:55:00",
+      "location": "Farmhouse parlor \u2014 finding and setting up the television",
+      "summary": "Tom remembers there is a television set in the house. They find it, drag it into the parlor, plug it in. Ben to Harry, after Harry comes upstairs grumbling: 'If you stay up here, you take orders from me.' Helen, in the basement, has a quiet, exhausted exchange with her husband that contains the first crack in the marriage.",
+      "annotations": [
+        {
+          "timestamp": "00:55:18",
+          "category": "theme",
+          "title": "The one line where Ben asserts hierarchy",
+          "body": "'If you stay up here, you take orders from me.' This is the only moment in the film where Ben claims the authority Harry has been claiming all along. He doesn't want it. He has been forced to accept that there is no other way to get Harry to participate in his own survival. The line is crucial because the film is careful never to make Ben into a domineering character \u2014 even his single command is framed as a reluctant concession to the impossibility of working with Harry on equal terms.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_023",
+      "start_time": "00:55:00",
+      "end_time": "00:58:30",
+      "location": "Farmhouse parlor \u2014 the Charles Craig newscast",
+      "summary": "The TV warms up. Charles Craig at the network desk reads the bulletin: the killers are eating their victims. Medical examinations have confirmed it. 'Persons who have recently died have been returning to life and committing acts of murder.' Civil defense has organized rescue stations. The list of stations will be repeated. The film's most extended documentary insert \u2014 a piece of fictional news shot to look exactly like real news.",
+      "annotations": [
+        {
+          "timestamp": "00:55:33",
+          "category": "craft",
+          "title": "The founding move of found-footage horror",
+          "body": "Romero shot Charles Craig at a news desk in a way that is indistinguishable from how a 1968 network affiliate would have lit and framed its own anchor. Craig was a real Cincinnati radio newsman with on-air experience reading copy. The cadence, the affect, the bureaucratic language are exact mimicry. Audiences in October 1968 came out of the film genuinely uncertain about whether the broadcast inserts had been real news bulletins. No horror film had hidden the seam this completely. The technique would not be used again with this conviction until the 1990s.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:56:29",
+          "category": "reference",
+          "title": "Two minutes that established the modern zombie",
+          "body": "'It has been established that persons who have recently died have been returning to life and committing acts of murder.' Until Charles Craig says this on the television, the threat in the film could have been a virus, an invasion, a hallucination. After Charles Craig says it, the rules of the modern zombie are public: the dead reanimate, they hunger for the living, the bite is contagious, the only kill is the brain. Every zombie film made in English since 1968 \u2014 Dawn of the Dead, 28 Days Later, Train to Busan, World War Z, the entire Walking Dead and Last of Us franchises \u2014 is operating on the rule set this two-minute broadcast establishes.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "00:57:04",
+          "category": "history",
+          "title": "'Civil defense machinery has been organized'",
+          "body": "The list of rescue stations, the National Guard reference, the 'civil defense machinery' phrase \u2014 all of this is the actual vocabulary of mid-century American civil-defense planning, the same vocabulary the federal government had been using since the early 1950s in fallout-shelter pamphlets and 'duck and cover' filmstrips. Romero, who had been making industrial films in Pittsburgh, knew this vocabulary cold. The film is not parodying civil defense. It is showing civil defense failing at the thing civil defense was created to do.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_024",
+      "start_time": "00:58:30",
+      "end_time": "01:02:30",
+      "location": "Farmhouse parlor \u2014 Dr. Grimes interview",
+      "summary": "Cut to a Washington studio interview with Dr. Grimes from NASA: a destroyed Venus probe; a quadruple amputee cadaver in a university cold room that opened its eyes and tried to move. Bodies must be cremated. 'They're just dead flesh. And dangerous.' Karen has her first audible line in the basement: 'I hurt.' Helen comforts her. Ben listens to the broadcast with the rifle across his knees.",
+      "annotations": [
+        {
+          "timestamp": "01:01:01",
+          "category": "theme",
+          "title": "The film refuses its own science-fiction explanation",
+          "body": "Dr. Grimes from NASA does not believe the Venus-probe explanation. The broadcast does not endorse it. Romero is not committed to it. The film offers a 1950s-style sci-fi handwave and immediately undercuts it. The point is not the cause. The point is the rules. Night of the Living Dead is announcing that it is going to refuse the science-fiction reassurance every 1950s American monster movie had provided \u2014 the radioactive ant, the alien probe, the experiment gone wrong, the scientist with the answer. There is no scientist with the answer. There is just the rule set.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:02:03",
+          "category": "craft",
+          "title": "Karen has nine words in the entire film",
+          "body": "'I hurt.' These are Karen's first audible words in the picture. Romero gives Kyra Schon almost no dialogue, lets her sit silent in the basement for forty minutes, and then hands her this. The economy is brutal and the choice protects the basement reveal \u2014 the audience has had no reason to attach to Karen as a character, so they have no reason to anticipate what she is going to become. The two words are their own kind of plant.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_025",
+      "start_time": "01:02:30",
+      "end_time": "01:06:00",
+      "location": "Farmhouse parlor and cellar door \u2014 the rescue plan",
+      "summary": "Ben and Tom hash out the truck-escape plan. The nearest rescue station is Willard, seventeen miles. They need gas. The pump key is on a ring in the basement. Judy comes up with bedspreads for Molotov cocktails. The plan: Ben and Tom run for the truck, Harry covers from upstairs with cocktails. The first three-act structural promise the film will make. It is going to be broken.",
+      "annotations": [
+        {
+          "timestamp": "01:03:07",
+          "category": "craft",
+          "title": "The film constructs a structural promise to break",
+          "body": "Ben and Tom hash out the truck-escape plan in detail: unboard the door, dash to the pump, refuel, return for the others. The audience is being given a goal (Willard, seventeen miles), a method, a timeline, and a backup (Harry covers from upstairs with Molotovs). Every horror film convention says this plan is going to work for at least the young couple. The plan is the structural promise of the second act. Romero is going to break the promise in seven minutes, and the film is going to spend the rest of its runtime in the wreckage of the broken promise.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_026",
+      "start_time": "01:06:00",
+      "end_time": "01:09:30",
+      "location": "Farmhouse front door and yard \u2014 the dash to the truck",
+      "summary": "Ben and Tom unboard the front door and run to the truck under cover of Harry's Molotovs. Judy follows them out at the last second, refusing to be separated from Tom. The three of them reach the truck.",
+      "annotations": [
+        {
+          "timestamp": "01:09:25",
+          "category": "craft",
+          "title": "Judy refusing to be left behind is the most human thing in the film",
+          "body": "'I'm going with him!' Judy follows Tom out at the last second because she will not be separated from him. Ben tells her to get back inside. She refuses. The choice is small and it is what dooms her. The film does not editorialize. There is no music sting on her decision, no slow-motion close-up. She just makes the choice the way a 19-year-old would actually make it, and Romero lets it stand. The honesty of the staging is what makes the next ninety seconds devastating.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_027",
+      "start_time": "01:09:30",
+      "end_time": "01:13:00",
+      "location": "Gas pump and fields beyond the farmhouse \u2014 the truck explosion",
+      "summary": "The pump key won't work. Tom forces it. Gasoline spills onto a torch. The truck catches fire. Tom drives the burning truck away from the pump to keep the explosion contained. Judy is trapped in the cab. The truck explodes. Tom and Judy die. The ghouls converge on the field and eat the bodies in long shots Romero refuses to cut away from. The rescue plan is dead. The structural promise is broken.",
+      "annotations": [
+        {
+          "timestamp": "01:11:13",
+          "category": "craft",
+          "title": "The Psycho shower of horror conventions",
+          "body": "Tom and Judy do not get a heroic death. They get a refueling accident. Romero shoots the explosion in a wide, with no music sting and no slow motion, and then he holds on the field as the ghouls converge and eat them in long shots that refuse to cut away. After this point no character in the film is safe. This is the Night of the Living Dead equivalent of the Psycho shower scene \u2014 the moment the rules change, the moment the audience understands that the film is willing to kill anyone, in any way, with no narrative justice attached.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:12:00",
+          "category": "production",
+          "title": "Roast ham from the butcher and cow liver",
+          "body": "What the ghouls are eating in the field is roast ham donated by an investor's local butcher shop. The closer-in 'intestines' shots are cow liver. Bosco chocolate syrup for the blood. Marilyn Eastman supervised every piece of the gore work and is also one of the zombies in this sequence \u2014 the unnamed bug-eating woman in the front yard is Eastman in her own makeup. The most disturbing image in the film is the producer-actress eating her own butcher-shop prop.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:12:30",
+          "category": "history",
+          "title": "Gore that the genre had not shown",
+          "body": "1968 American horror cinema did not show this. Hammer and Universal implied. Hitchcock implied. The Vincent Price AIP cycle implied. Variety's 1968 review of Night of the Living Dead called it 'an unrelieved orgy of sadism' and effectively pornographic. The line the trade press thought the film had crossed was the line between implied and shown horror. The willingness to show \u2014 paid for in Bosco syrup and donated ham \u2014 is the founding move of the splatter cycle that will run through Texas Chain Saw, Halloween, Friday the 13th, and on. Modern horror gore is, in a traceable sense, this scene.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_028",
+      "start_time": "01:13:00",
+      "end_time": "01:15:30",
+      "location": "Farmhouse front door \u2014 Ben locked out",
+      "summary": "Ben fights his way back across the yard alone. He reaches the door. Harry has barricaded it against him from inside. Ben hammers on it. Harry refuses to open. Ben breaks in by force, beats Harry with the rifle butt. Ben to Harry: 'I ought to drag you out there and feed you to those things.' The film stages this without comment. The audience is allowed to be on Ben's side.",
+      "annotations": [
+        {
+          "timestamp": "01:14:12",
+          "category": "theme",
+          "title": "The film's most morally compromised moment, on Ben's side",
+          "body": "Harry has just attempted to murder Ben by exclusion. Ben breaks the door down and beats him. Romero stages the beating without underlining it and without giving Ben a justifying monologue. The audience is allowed to side with Ben because of what Harry has just done, not because the film is telling them to. The beating is one of the rare moments in 1968 American cinema where a Black character physically dominates a white one with the camera unambiguously on his side. That this was barely controversial in critical reception says something about the documentary sobriety with which Romero shoots it.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_029",
+      "start_time": "01:15:30",
+      "end_time": "01:18:00",
+      "location": "Farmhouse parlor \u2014 the wait",
+      "summary": "Stunned silence after the truck. Ten minutes until the next broadcast. Helen tries to negotiate a new escape \u2014 Harry's car is somewhere out in the field, miles away, Johnny has the keys and Johnny is dead. Karen is too weak to walk. Ben and Helen talk past each other in exhaustion. The plan is now: there is no plan.",
+      "annotations": [
+        {
+          "timestamp": "01:15:45",
+          "category": "theme",
+          "title": "The film makes time a piece of dramatic material",
+          "body": "'Isn't it three o'clock yet? There's supposed to be another broadcast at three o'clock.' Nothing in the farmhouse is going to happen until the radio says something, and the radio is going to say something useless. The film is at full strength in its pessimism about institutional information. The survivors are organized around a broadcast schedule that does not contain any actionable content. They are waiting, in a circle, for a clock to tell them they can fail to learn something.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_030",
+      "start_time": "01:18:00",
+      "end_time": "01:20:30",
+      "location": "Farmhouse parlor \u2014 the field news broadcast",
+      "summary": "The TV cuts to Bill Cardille in the field interviewing Sheriff McClellan. The sheriff explains the posse's method: hit them in the head, beat 'em or burn 'em. They are working their way toward Willard. They will team up with the National Guard. 'We'll be into it most of the night, probably into the early morning.' Ben tells Helen, off-camera, that he has to get the rifle. The most overt journalism-mimicry sequence in the film.",
+      "annotations": [
+        {
+          "timestamp": "01:18:06",
+          "category": "history",
+          "title": "'Search and destroy' inside the broadcast",
+          "body": "The Pentagon's actual term for Westmoreland-era counterinsurgency strategy in Vietnam is in the diegetic broadcasts of Night of the Living Dead. By October 1968, every American who watched the network news every night knew the phrase. To put it inside a horror film about armed Americans hunting bodies in a Pennsylvania field is not a subtle move. The Vietnam reading of the film \u2014 Sumiko Higashi's canonical academic close-reading, Elliot Stein's Village Voice piece \u2014 has its central textual evidence in this two-minute insert.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:20:15",
+          "category": "production",
+          "title": "Bill Cardille and George Kosana playing themselves",
+          "body": "Bill 'Chilly Billy' Cardille is the actual host of Chiller Theatre on Pittsburgh WIIC Channel 11, on screen in the role of himself. To a Pittsburgh audience in the Fulton Theater on October 1, 1968, his face was already a fixture of late-night television. George Kosana, who plays Sheriff McClellan, was the production manager of the film, not a working actor \u2014 his improvised line 'Yeah, they're dead. They're all messed up' is the way a real Pittsburgh production manager would talk to a real Pittsburgh television personality. The seam between the diegesis and 1968 Pittsburgh is hidden because the people on screen are themselves.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:20:37",
+          "category": "craft",
+          "title": "The most overt journalism mimicry in the film",
+          "body": "The Cardille interview is composed exactly the way a real local-news man-on-the-street piece would be composed. The microphone, the field framing, the sheriff's affect, the conversational bureaucracy of the answer about timelines. Romero is not parodying TV news. He is doing it. Every later horror film that pretended to be a documentary \u2014 The Blair Witch Project, Cannibal Holocaust, Cloverfield, the entire found-footage cycle \u2014 is a child of this Cardille interview, even though most of them came thirty years later.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_031",
+      "start_time": "01:20:30",
+      "end_time": "01:23:00",
+      "location": "Farmhouse parlor \u2014 the final assault",
+      "summary": "The power goes out. The window boards begin to fail. Hands come through gaps. Ben fires the rifle. The fight gets hectic, hand-held, claustrophobic. The defenders are overrun. The film's first sustained burst of horror-movie chaos after ninety minutes of patient buildup.",
+      "annotations": [
+        {
+          "timestamp": "01:21:00",
+          "category": "craft",
+          "title": "Romero earns the chaos by waiting for it",
+          "body": "The first sustained burst of horror-movie chaos in Night of the Living Dead arrives at the eighty-minute mark, after eighty patient minutes of fortification, debate, and broadcast exposition. Most 1968 horror films would have given the audience three or four assault sequences by this point. Romero gives them one. The patience is what makes the chaos work. The audience has been inside the boarded-up house for so long that the breach feels structural, not stylistic.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_032",
+      "start_time": "01:23:00",
+      "end_time": "01:24:30",
+      "location": "Farmhouse parlor and front porch",
+      "summary": "Harry tries to take the rifle from Ben. Ben shoots him. Harry, gut-shot, staggers down the cellar stairs. The ghouls pour through the windows. Barbra is grabbed by hands at the window \u2014 and as she is pulled out she sees Johnny's reanimated face among them, recognizes her brother a half-second too late, and is taken by the dead. One of the most-quoted moments in horror cinema.",
+      "annotations": [
+        {
+          "timestamp": "01:25:54",
+          "category": "theme",
+          "title": "Barbra recognizing Johnny",
+          "body": "The most heartbreaking half-second in the film. Barbra is grabbed by hands at the window. As she is pulled out she sees Johnny's reanimated face among the hands. She has been catatonic for ninety minutes and the film has refused to give her a moment of agency or redemption. Her last act on screen is recognizing her brother, and her brother is now the thing that will eat her. The film holds this for the briefest possible time and refuses to do anything with it. The restraint is what makes it the saddest moment in the picture.",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:22:22",
+          "category": "theme",
+          "title": "Ben shooting Harry has been earned",
+          "body": "Ben shoots Harry in a fight over the rifle, and the film has been carefully constructing the moral conditions under which the audience will accept this since the basement-argument scene. Ben is not killing Harry because he hates him. Ben is killing Harry because Harry has tried to murder him by exclusion, has just attempted to take his weapon, and is about to make the same mistake again. Romero stages the shooting without close-ups and without justification. The audience does the moral math the film has been preparing them to do.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_033",
+      "start_time": "01:24:30",
+      "end_time": "01:26:30",
+      "location": "Farmhouse cellar",
+      "summary": "Helen goes down to find Karen. The basement reveal. Karen has died of her bite, reanimated, and is feeding on Harry's body. She turns. She picks up a small garden trowel. She kills her mother with it. The single most-cited image in horror criticism. Robin Wood's 'family devouring itself' literalized.",
+      "annotations": [
+        {
+          "timestamp": "01:24:39",
+          "category": "theme",
+          "title": "The image Robin Wood was talking about",
+          "body": "Robin Wood's reading of the entire film in one image. The American family literally devouring itself. The patriarch's 'safe place' \u2014 the basement \u2014 contains the worst thing in the house. Wood, in The American Nightmare (1979): what is symbolic in earlier family films becomes literal in Night of the Living Dead, where a little girl kills and devours her parents. Bravo's 100 Scariest Movie Moments places the trowel on the list at #9. There is no other 1968 American horror image that does what this one does, and the entire academic frame of horror studies has been organized around it for forty-five years.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:24:50",
+          "category": "production",
+          "title": "The producer's daughter, the producer's wax",
+          "body": "Kyra Schon, Karl Hardman's nine-year-old daughter, in mortician's-wax makeup designed and applied by Marilyn Eastman. Romero is asking the producer's actual child to commit matricide on screen with a garden trowel. The trowel is borrowed from a real Pittsburgh garden shed. The blood on her face is Bosco. The producer is in the room, knowing exactly what is being shot, because the producer is also playing the father the trowel is going to find next. There is no horror image in 1968 American cinema that is doing what this scene is doing, and it is being made by a small group of friends with day jobs.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_034",
+      "start_time": "01:26:30",
+      "end_time": "01:29:30",
+      "location": "Farmhouse first floor and basement",
+      "summary": "Ben is the last living human in the house. He fights his way through the breached parlor, kills the ghouls who reach him, and finally retreats down the basement stairs and locks the door behind him. He finishes off Harry and Helen, both now reanimated, with the rifle. He sits on the basement steps to wait out the night.",
+      "annotations": [
+        {
+          "timestamp": "01:27:30",
+          "category": "craft",
+          "title": "The film gets quiet for the longest time it has been quiet",
+          "body": "After the assault and the basement reveal, Romero gives the audience a long, almost wordless sequence of Ben alone in the wrecked first floor and then in the basement. The handheld camera goes still. The library music drops out. The film, which has been at full chaos, becomes the quietest it has been. This is a deliberate cooling for the dawn ending. Romero is letting the audience exhaust their own adrenaline before the final image, so that the image has the room it needs.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_035",
+      "start_time": "01:29:30",
+      "end_time": "01:31:30",
+      "location": "Pennsylvania countryside \u2014 the dawn posse",
+      "summary": "Cut to a wide-angle, almost helicopter-style shot of the dawn posse working its way across the fields with rifles and dogs. Sheriff McClellan to the press: 'I guess we're under control.' The film's visual register changes from claustrophobic interior to wide search-and-destroy exterior. The vocabulary of the network news Vietnam coverage.",
+      "annotations": [
+        {
+          "timestamp": "01:30:39",
+          "category": "history",
+          "title": "The visual register changes to the war on television",
+          "body": "The cut to the dawn posse is the cut to a different visual register entirely. The basement scenes have been claustrophobic, hand-held, intimate. The posse is shot wide, almost helicopter-style, men with rifles working through fields with hunting dogs. These are the compositions of the network television coverage of Vietnam \u2014 search-and-destroy operations, the unceremonious sweep of an open landscape by armed men. Sumiko Higashi's argument lives in this cut. Elliot Stein in the Village Voice: 'Middle America at war, and the zombie carnage seemed a grotesque echo of the conflict then raging in Vietnam.'",
+          "spoiler_safe": true,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:31:02",
+          "category": "production",
+          "title": "Real deputies, real rifles, real dogs",
+          "body": "Many of the men in the dawn posse were actual sheriff's deputies and locals from Butler County hired for the day. The rifles are real period hunting rifles owned by the men carrying them. The dogs are real hunting dogs. Romero is shooting documentary footage of a real Pennsylvania posse pretending to be a fictional Pennsylvania posse, in real cold January weather, in the actual fields he had been driving through for six months. The realism of the gear and the people is doing the documentary work that an actor-and-prop posse could not do.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_036",
+      "start_time": "01:31:30",
+      "end_time": "01:33:30",
+      "location": "Outside the farmhouse \u2014 the posse arriving",
+      "summary": "The posse approaches the farmhouse. Vince and the others see the burned-out wreckage of the truck and the half-eaten remains in the field. 'Somebody had a cookout here, Vince.' They send a wagon through. They build a bonfire in the field for the bodies. They begin to clear the perimeter.",
+      "annotations": [
+        {
+          "timestamp": "01:32:16",
+          "category": "craft",
+          "title": "The film does not warn you what is coming",
+          "body": "'Somebody had a cookout here, Vince.' The posse is making bored, professional small-talk in the field. The film offers no cinematic warning that the next ninety seconds are going to overturn the entire structure. Romero is shooting the posse the way a documentary crew would shoot a routine sweep operation. There is no music cue, no slow zoom, no foreshadowing close-up. The lack of warning is the entire effect.",
+          "spoiler_safe": true,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_037",
+      "start_time": "01:33:30",
+      "end_time": "01:34:30",
+      "location": "Farmhouse parlor window",
+      "summary": "Inside, Ben hears the posse outside. He climbs the basement stairs cautiously. He moves through the wrecked first floor. He approaches a window to see who is coming. 'There's something there. I heard a noise.' A deputy with a rifle takes the shot. 'All right, Vince. Hit him in the head. Right between the eyes.' Ben is shot through the head and falls. 'Good shot. Okay, he's dead. Let's go get him.'",
+      "annotations": [
+        {
+          "timestamp": "01:33:34",
+          "category": "theme",
+          "title": "The single most important annotation in the film",
+          "body": "Ben survives the night. He is the most competent person in the room for ninety minutes. He is killed at dawn by the people who were supposed to save him because they cannot tell the difference between him and the threat. The film does not editorialize. There is no music. There is no slow motion. There is a deputy with a rifle, a sheriff giving the order, and a head shot. This is the moment Night of the Living Dead becomes a film about America rather than a film about ghouls. Every later reading of the film \u2014 the lynching reading, the Vietnam reading, the Robin Wood family-cannibal reading \u2014 flows out of this single unceremonious killing.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:33:40",
+          "category": "production",
+          "title": "Improvised by the production manager",
+          "body": "'Good shot. Okay, he's dead. Let's go get him.' This line is improvised by George Kosana, the actual production manager of the film, in the role of Sheriff McClellan. Romero cast a non-actor as the sheriff because he wanted the line readings to sound the way real Pittsburgh authority sounded \u2014 unceremonious, uninterested, professional, the bored cadence of a man finishing a workday. There is no actor in 1968 American cinema who could have read the line that flatly. Kosana could read it that flatly because he was not acting.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:33:43",
+          "category": "history",
+          "title": "Duane Jones insisted on this ending",
+          "body": "Karl Hardman's account of how the ending got fixed: Duane Jones told Romero that the Black community would 'rather see me dead than saved, after all that had gone on, in a corny and symbolically confusing way.' Jones was telling Romero that an upbeat survival ending \u2014 Ben rescued by the posse, walking off into the dawn \u2014 would have been a worse betrayal than a death. The ending the film has is the ending Jones pushed for. He understood, in 1968, that the only honest ending available to a Black character in a film made in the year of King's assassination was the one that refused reassurance.",
+          "spoiler_safe": false,
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_038",
+      "start_time": "01:34:30",
+      "end_time": "01:36:00",
+      "location": "Farmhouse and field \u2014 disposal",
+      "summary": "The posse drags Ben's body out of the farmhouse with meat hooks. They carry him across the yard. They throw him onto the bonfire with the zombie corpses. 'That's another one for the fire.' The men work efficiently, without ceremony, without recognizing what they have done. The dogs are kept back.",
+      "annotations": [
+        {
+          "timestamp": "01:34:17",
+          "category": "theme",
+          "title": "The visual vocabulary of Birmingham 1963",
+          "body": "The men with rifles, the hunting dogs, the unceremonious sweep of an open Pennsylvania field at dawn, the dragging of a Black man's body across the ground. David Pilgrim of the Jim Crow Museum: 'the posse \u2014 heavily-armed white people with aggressive police dogs \u2014 recalls patrollers, lynch mobs, and police forces used against Civil Rights protesters.' The 1968 audience for this film had been seeing the same visual vocabulary on the network news for years \u2014 Bull Connor's police dogs in Birmingham in 1963, the Selma photographs in 1965, the Pittsburgh Hill District in April 1968 after the King assassination. Romero does not have to point at any of this. The audience brings it into the theater.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:34:30",
+          "category": "production",
+          "title": "Stills shot on a separate camera",
+          "body": "Romero had a still photographer on set during the dawn-posse sequence shooting black-and-white stills of the disposal, framed and captured the way a newspaper photographer would frame and capture them. These were not behind-the-scenes shots. They were composed for use in the film itself. The stills you see in the closing-credits sequence were photographed on different equipment, in a different format, by a different process from the moving footage. The shift in register at the climax is engineered.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_039",
+      "start_time": "01:36:00",
+      "end_time": "01:36:30",
+      "location": "End credits \u2014 freeze-frame photographs",
+      "summary": "The film ends on a sequence of black-and-white still photographs of the posse moving Ben's body, dragging him with the meat hooks, throwing him on the fire. The credits roll over the stills. The compositions are indistinguishable from American lynching photography. The film does not editorialize. It just shows.",
+      "annotations": [
+        {
+          "timestamp": "01:35:30",
+          "category": "theme",
+          "title": "The film ends on lynching photography",
+          "body": "The closing credits play over a sequence of black-and-white still photographs of a Black man's body being dragged with meat hooks, carried across a field, and thrown on a fire by a posse of white men. The compositional language of the photographs is precisely the compositional language of American lynching photography, which had been a documented visual vocabulary of American life from roughly 1880 through 1940 and which 1968 audiences brought into the theater with them. The film does not editorialize. It just shows. This is the moment Night of the Living Dead became a serious work of art and not just a horror picture, and it is one of the most important closing-credit sequences in postwar American cinema.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:35:30",
+          "category": "history",
+          "title": "The film Romero realized he had made on the drive to New York",
+          "body": "Romero has said in multiple interviews that he learned of the Martin Luther King Jr. assassination on his car radio while driving the work print to New York to look for distribution. He understood, in that moment, that the film he had finished was now going to mean something different than the film he had shot. The freeze-frame closing photographs are the moment the film admits what it had become between the script and the release. Whatever Romero's intent at the script stage, the film as it was released in October 1968 was a film about race in America, and the closing credits are where it stops pretending otherwise.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        },
+        {
+          "timestamp": "01:35:30",
+          "category": "production",
+          "title": "The copyright lapse that made this film immortal",
+          "body": "Walter Reade Organization, the distributor that had retitled the film from Night of the Flesh Eaters, removed the original copyright notice in re-cutting the title cards and never added a new one. Under the 1909 Copyright Act, that put the film immediately into the public domain at release. Image Ten lost almost all of the financial returns of one of the most profitable films ever made on a percentage basis. They also lost the ability to control how the film circulated, which paradoxically is why every public-access TV station, every film school, every YouTube essay, every Halloween special, and every horror documentary has been able to clip and screen the film freely for fifty-eight years. The catastrophe is also the reason this image \u2014 these closing photographs \u2014 is one of the most-seen images in the history of American cinema.",
+          "spoiler_safe": false,
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}

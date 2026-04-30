@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_097",
+  "annotations": [
+    {
+      "timestamp": "02:30:55",
+      "category": "craft",
+      "title": "The watch finally does its job",
+      "body": "Cooper gave Murph a matching watch an hour and forty minutes ago of screen time, and two hours of dialogue about time dilation, and the watch was a throwaway gesture of paternal sentiment. Now Nolan reveals the watch was load-bearing. The second hand is the delivery vector for the quantum data TARS pulled out of the singularity, encoded in Morse by Cooper pushing gravitational pulses into a physical object he already knew his daughter would be holding. The entire closed-loop architecture of the film — the ghost, the watch, the dust patterns, the coordinates — is all built around this one moment of Cooper realizing he already shipped the delivery system twenty-three years ago.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

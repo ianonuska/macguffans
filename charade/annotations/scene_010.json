@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_010",
+  "annotations": [
+    {
+      "timestamp": "00:18:00",
+      "category": "theme",
+      "title": "Tex's coded warning is the first false courtesy",
+      "body": "James Coburn's first line is structured as a southern condolence ('Charlie had no call of doin' it thataway') and is functionally a death threat. The film is teaching the audience to mistrust the surface of any line of dialogue, and it's using a cowboy-actor accent as the camouflage. From here on, every polite remark in Charade is suspect by default — it's a movie about people who lie casually and well.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

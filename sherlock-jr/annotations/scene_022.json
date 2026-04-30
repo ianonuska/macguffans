@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_022",
+  "annotations": [
+    {
+      "timestamp": "00:30:15",
+      "category": "production",
+      "title": "There is no cut in the dive",
+      "body": "Keaton actually goes through the paper hoop in a single shot, and the old-lady costume is rigged inside the hoop on a frame that snaps onto him as he passes through. He lands on the street already in the dress, in one continuous take. There is no edit hiding the costume change. This is the kind of stunt you only do once because if you blow it the day's shoot is gone — and it's the kind of stunt Chris Edwards in his Silent Volume essay calls \"incredibility to the third power.\"",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:30:30",
+      "category": "craft",
+      "title": "The dream lets the body do impossible things",
+      "body": "In waking life Keaton's body has been a punching bag — slipping on banana peels, getting hit by water towers, stumbling around the train yard. Inside the dream the same body becomes capable of physical magic: passing through walls, changing clothes mid-flight, vanishing into suitcases. The fantasy isn't intellectual mastery. It's somatic mastery. The Boy is dreaming a body that obeys him for once.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

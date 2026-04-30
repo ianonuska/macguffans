@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_035",
+  "annotations": [
+    {
+      "timestamp": "01:13:00",
+      "category": "craft",
+      "title": "The drip-dry payoff, an hour later",
+      "body": "Remember 'It's a drip-dry' from the empty apartment at the 14-minute mark? Here is the payoff. Cary Grant takes a shower fully clothed in his suit to demonstrate that the suit is waterproof, while reading the label out loud. It's the most overt physical-comedy beat in the film and the most overt 'I am still that Cary Grant' moment of his late career — a 59-year-old movie star letting his suit do slapstick because the script asked nicely. Stone planted the gag an hour earlier and trusted you to remember it. That's screenplay engineering on a 60-minute fuse.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:12:21",
+      "category": "reference",
+      "title": "The shower scene Hitchcock would not film",
+      "body": "Three years after Psycho made the shower a cinematic site of horror, Donen stages a shower scene as a flirtation. Reggie won't go in alone because she's afraid; Grant takes the shower for her, fully dressed, in a moment of physical comedy that is also genuinely romantic. The bathroom in this film has now hosted two scenes — Scobie's drowning and Grant's drip-dry suit demonstration — and Donen is openly using the comedic register against the horror register Hitchcock built. The contrast is the joke.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

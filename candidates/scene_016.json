@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_016",
+  "candidates": {
+    "reference": [],
+    "history": [
+      {
+        "timestamp": "00:21:37",
+        "category": "history",
+        "title": "Binary not Morse echoes real codebreaking",
+        "body": "Cooper corrects Murph: the pattern isn't Morse, it's binary. This mirrors a real pattern in the history of communication with the unknown \u2014 from SETI protocols to the Arecibo message (1974), scientists have consistently argued that binary is the most universal language because it requires only two states. The film is quietly establishing that whoever is sending this message is thinking like an engineer, not a ghost.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:21:46",
+        "category": "history",
+        "title": "Coordinates that echo NASA's real decline",
+        "body": "Cooper follows gravitational coordinates to a secret NASA facility. This plot beat lands differently if you know the real history Jonathan Nolan was responding to: he wrote the script partly out of pessimism about the Space Shuttle program's 2011 retirement and NASA's inability to fund a crewed Mars mission. In the film's world, NASA has been defunded and driven underground \u2014 an exaggeration of a trajectory that felt very real in the early 2010s.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:22:04",
+        "category": "history",
+        "title": "Dust patterns recall Dust Bowl testimony",
+        "body": "The dust settling into lines on Murph's floor is visually descended from real Dust Bowl accounts. Survivors in Ken Burns's 2012 documentary \u2014 whose interviews Nolan licensed and spliced directly into this film \u2014 described dust infiltrating sealed homes, coating every surface, settling into patterns on floors and furniture. The Nolans took a historical memory of environmental catastrophe and literalized it into a plot mechanism.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:22:13",
+        "category": "history",
+        "title": "A father who can't take his daughter",
+        "body": "Cooper's refusal to bring Murph rhymes with a recurring pattern in the history of exploration: the people who discover the path forward are rarely the ones who get to walk it first. Think of the Dust Bowl families who sent fathers ahead to California while children stayed behind, or the early astronauts' families who watched launches from the ground. The film keeps returning to this cost \u2014 that exploration demands separation.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "science": [],
+    "theme": [],
+    "craft": [],
+    "production": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_014",
+  "candidates": {
+    "production": [
+      {
+        "timestamp": "00:18:23",
+        "category": "production",
+        "title": "Those dust clouds are real, not CGI",
+        "body": "The dust storm sequences were shot on location in Fort Macleod, Alberta, using massive industrial fans blowing cellulose-based synthetic dust through the air. Nolan insisted on practical effects for the storms rather than computer generation \u2014 the actors are reacting to real walls of particulate bearing down on them. The look was modeled directly on 1930s Dust Bowl photography, and the elderly interviewees you hear throughout the film are real Dust Bowl survivors, licensed from Ken Burns's 2012 documentary.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:18:23",
+        "category": "production",
+        "title": "Nolan grew 500 acres of corn for this",
+        "body": "Production designer Nathan Crowley planted 500 acres of corn in Alberta specifically so it could be destroyed in scenes like this one. The farm and its landscape aren't a set \u2014 they're a working agricultural operation built from scratch for the film. Nolan later noted, with some satisfaction, that they actually turned a profit selling the corn after filming wrapped.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:19:23",
+        "category": "production",
+        "title": "The plates are set upside-down on purpose",
+        "body": "The detail of plates and glasses placed face-down on the table \u2014 which you can see in the Cooper kitchen \u2014 came directly from interviews with Dust Bowl survivors in Ken Burns's documentary. Nolan contacted Burns and producer Dayton Duncan to license actual survivor testimony for the film. Those elderly voices you've been hearing aren't actors; they're real people describing the 1930s. The production design team built the entire domestic world of the film around details like these.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:18:11",
+        "category": "production",
+        "title": "Shot on IMAX to make dust feel enormous",
+        "body": "More IMAX cameras were used on Interstellar than on any previous Nolan film, and the dust storm sequences are among the scenes that benefit most. The IMAX 70mm frame is roughly ten times the resolution of standard 35mm \u2014 so when that wall of dust fills the screen, it has a physical density and scale that digital formats can't replicate. Nolan and cinematographer Hoyte van Hoytema studied NASA IMAX documentaries by filmmaker Toni Myers to learn how to use the format to make environments feel overwhelming rather than merely large.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "history": [],
+    "theme": [],
+    "craft": []
+  }
+}

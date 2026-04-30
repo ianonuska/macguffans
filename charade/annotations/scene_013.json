@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_013",
+  "annotations": [
+    {
+      "timestamp": "00:25:46",
+      "category": "craft",
+      "title": "The puppet show as miniature thesis",
+      "body": "Donen literalizes the title of his own film. A children's Punch and Judy show in the Carré Marigny gardens. Punch fakes his own death to teach Judy a lesson; Judy is wrongly accused of murder. The puppet show is the entire plot of Charade in two minutes — fake deaths, mistaken identities, an innocent woman accused — staged at child scale while Reggie watches with adult dread. The screen rate of children's laughter against adult terror is doing all the work.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:27:10",
+      "category": "production",
+      "title": "Théâtre Vrai Guignolet, real puppet stage",
+      "body": "The puppet theatre is the real Théâtre Vrai Guignolet at the Carré Marigny — still operating today off the Champs-Élysées. Donen could have built a puppet stage on a Boulogne soundstage. He didn't. The choice to film at the working theatre is part of the larger Donen strategy: shoot Paris as Paris, not as a Hollywood reconstruction of Paris. The kids in the wide shot are real Parisian children, not extras.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

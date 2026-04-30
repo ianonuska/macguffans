@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_007",
+  "annotations": [
+    {
+      "timestamp": "00:13:16",
+      "category": "theme",
+      "title": "The four-name structure starts here",
+      "body": "The bag yields four passports, each with a different name. We have not yet met any character with multiple identities — the only one we know with one name is Charles, and now we learn Charles had four. The film is announcing its central structural joke five minutes after the title sequence: in this movie, no name belongs to any one person. The audience is being trained to mistrust every introduction for the next 100 minutes.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:11:30",
+      "category": "craft",
+      "title": "MacGuffin theatre, item by item",
+      "body": "Stone has Grandpierre lay out each item from Charles's bag verbally and physically: wallet, agenda, ticket, key, comb, pen, toothbrush, tin of tooth powder. The audience is being told to remember every object — and an hour and twenty minutes later the film will pay off exactly one of them in a way that seemed unimportant the first time. This is Hitchcockian MacGuffin staging at its purest: announce the inventory, defer the meaning. Watch what's on the table.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

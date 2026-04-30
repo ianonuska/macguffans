@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_024",
+  "annotations": [
+    {
+      "timestamp": "01:01:01",
+      "category": "theme",
+      "title": "The film refuses its own science-fiction explanation",
+      "body": "Dr. Grimes from NASA does not believe the Venus-probe explanation. The broadcast does not endorse it. Romero is not committed to it. The film offers a 1950s-style sci-fi handwave and immediately undercuts it. The point is not the cause. The point is the rules. Night of the Living Dead is announcing that it is going to refuse the science-fiction reassurance every 1950s American monster movie had provided \u2014 the radioactive ant, the alien probe, the experiment gone wrong, the scientist with the answer. There is no scientist with the answer. There is just the rule set.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:02:03",
+      "category": "craft",
+      "title": "Karen has nine words in the entire film",
+      "body": "'I hurt.' These are Karen's first audible words in the picture. Romero gives Kyra Schon almost no dialogue, lets her sit silent in the basement for forty minutes, and then hands her this. The economy is brutal and the choice protects the basement reveal \u2014 the audience has had no reason to attach to Karen as a character, so they have no reason to anticipate what she is going to become. The two words are their own kind of plant.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

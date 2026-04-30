@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>macguffans — Sherlock Jr. annotation viewer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #2b1e14; color: #f4ede4;
+    font-family: 'Inter', sans-serif; font-size: 14px; line-height: 1.6;
+    padding: 2rem; max-width: 960px; margin: 0 auto;
+  }
+  h1 {
+    font-family: 'Fraunces', serif; font-size: 2.5rem; font-weight: 700;
+    letter-spacing: -0.02em; margin-bottom: 0.25rem;
+  }
+  .subtitle { color: #8a8178; margin-bottom: 1.5rem; font-size: 0.9rem; }
+  .controls {
+    display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem;
+    align-items: center;
+  }
+  .controls label { font-size: 0.8rem; color: #8a8178; margin-right: 0.25rem; }
+  .filter-btn {
+    background: #1f1a16; border: 1px solid #2a2420; color: #8a8178;
+    padding: 0.3rem 0.7rem; font-size: 0.75rem; cursor: pointer;
+    font-family: 'Inter', sans-serif; transition: all 0.15s;
+  }
+  .filter-btn.active { background: #c9a96b; color: #14110f; border-color: #c9a96b; }
+  .filter-btn:hover { border-color: #c9a96b; }
+  .toggle-btn {
+    background: #1f1a16; border: 1px solid #2a2420; color: #8a8178;
+    padding: 0.3rem 0.7rem; font-size: 0.75rem; cursor: pointer;
+    font-family: 'Inter', sans-serif; margin-left: auto;
+  }
+  .toggle-btn.active { background: #3a2a1a; color: #c9a96b; border-color: #c9a96b; }
+  .stats { color: #8a8178; font-size: 0.75rem; width: 100%; margin-top: 0.5rem; }
+  .scene { border-top: 1px solid #2a2420; padding: 1.5rem 0; }
+  .scene-header {
+    display: flex; gap: 1rem; align-items: baseline; flex-wrap: wrap;
+    margin-bottom: 0.5rem;
+  }
+  .scene-time {
+    font-family: 'Inter', sans-serif; font-size: 0.8rem;
+    color: #c9a96b; font-weight: 600; white-space: nowrap;
+  }
+  .scene-location { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 600; }
+  .scene-summary { color: #8a8178; font-size: 0.85rem; margin-bottom: 1rem; font-style: italic; }
+  .annotation {
+    background: #1f1a16; border-left: 3px solid #2a2420;
+    padding: 0.75rem 1rem; margin-bottom: 0.5rem;
+  }
+  .annotation.cat-reference { border-left-color: #7a9cc6; }
+  .annotation.cat-science { border-left-color: #6bc97a; }
+  .annotation.cat-history { border-left-color: #c9a96b; }
+  .annotation.cat-production { border-left-color: #c96b8a; }
+  .annotation.cat-craft { border-left-color: #b07ac9; }
+  .annotation.cat-theme { border-left-color: #c9c16b; }
+  .ann-header { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; margin-bottom: 0.3rem; }
+  .ann-title { font-family: 'Fraunces', serif; font-weight: 600; font-size: 0.95rem; }
+  .ann-label {
+    font-size: 0.65rem; padding: 0.1rem 0.4rem;
+    background: #2a2420; color: #8a8178; text-transform: uppercase;
+    letter-spacing: 0.05em; font-weight: 500;
+  }
+  .ann-label.confidence-low { background: #3a2020; color: #c97a6b; }
+  .ann-label.spoiler { background: #3a2020; color: #c96b6b; }
+  .ann-body { font-size: 0.85rem; line-height: 1.6; color: #ddd5cc; }
+  .ann-time { font-size: 0.7rem; color: #8a8178; }
+  .empty-scene { color: #8a8178; font-size: 0.8rem; font-style: italic; }
+  .loading { text-align: center; padding: 4rem; color: #8a8178; font-size: 1.1rem; }
+  footer { border-top: 1px solid #2a2420; padding-top: 1rem; margin-top: 2rem; color: #8a8178; font-size: 0.75rem; }
+</style>
+</head>
+<body>
+<h1>macguffans</h1>
+<p class="subtitle">annotation viewer — Sherlock Jr. (1924)</p>
+<div class="controls" id="controls" style="display:none;">
+  <label>categories:</label>
+  <button class="filter-btn active" data-cat="reference">reference</button>
+  <button class="filter-btn active" data-cat="science">science</button>
+  <button class="filter-btn active" data-cat="history">history</button>
+  <button class="filter-btn active" data-cat="production">production</button>
+  <button class="filter-btn active" data-cat="craft">craft</button>
+  <button class="filter-btn active" data-cat="theme">theme</button>
+  <button class="toggle-btn" id="low-toggle">low confidence only</button>
+  <div class="stats" id="stats"></div>
+</div>
+<div id="content"><div class="loading">Loading sherlock_jr.json...</div></div>
+<footer>macguffans — editorial review build</footer>
+<script>
+(async function() {
+  const contentEl = document.getElementById('content');
+  const controlsEl = document.getElementById('controls');
+  const statsEl = document.getElementById('stats');
+  let data;
+  try {
+    const resp = await fetch('sherlock_jr.json');
+    data = await resp.json();
+  } catch(e) {
+    contentEl.innerHTML = '<div class="loading">Failed to load sherlock_jr.json. Make sure the file is in the same directory.</div>';
+    return;
+  }
+  controlsEl.style.display = 'flex';
+  const activeCats = new Set(['reference','science','history','production','craft','theme']);
+  let lowOnly = false;
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const cat = btn.dataset.cat;
+      if (activeCats.has(cat)) { activeCats.delete(cat); btn.classList.remove('active'); }
+      else { activeCats.add(cat); btn.classList.add('active'); }
+      render();
+    });
+  });
+  document.getElementById('low-toggle').addEventListener('click', function() {
+    lowOnly = !lowOnly;
+    this.classList.toggle('active');
+    render();
+  });
+  function render() {
+    let html = '';
+    let totalAnn = 0, shownAnn = 0;
+    const catCounts = {};
+    const confCounts = {};
+    for (const scene of data.scenes) {
+      let anns = scene.annotations || [];
+      totalAnn += anns.length;
+      let filtered = anns.filter(a => activeCats.has(a.category));
+      if (lowOnly) filtered = filtered.filter(a => a.confidence === 'low');
+      shownAnn += filtered.length;
+      for (const a of anns) {
+        catCounts[a.category] = (catCounts[a.category] || 0) + 1;
+        confCounts[a.confidence] = (confCounts[a.confidence] || 0) + 1;
+      }
+      html += '<div class="scene"><div class="scene-header">' +
+        '<span class="scene-time">' + esc(scene.start_time) + ' — ' + esc(scene.end_time) + '</span>' +
+        '<span class="scene-location">' + esc(scene.location) + '</span></div>' +
+        '<div class="scene-summary">' + esc(scene.summary) + '</div>';
+      if (filtered.length === 0) {
+        html += '<div class="empty-scene">no annotations' + (anns.length > 0 ? ' (filtered out)' : '') + '</div>';
+      } else {
+        for (const a of filtered) {
+          const confClass = a.confidence === 'low' ? ' confidence-low' : '';
+          html += '<div class="annotation cat-' + a.category + '"><div class="ann-header">' +
+            '<span class="ann-title">' + esc(a.title) + '</span>' +
+            '<span class="ann-label">' + a.category + '</span>' +
+            '<span class="ann-label' + confClass + '">' + a.confidence + '</span>' +
+            (a.spoiler_safe === false ? '<span class="ann-label spoiler">spoiler</span>' : '') +
+            '<span class="ann-time">' + esc(a.timestamp) + '</span></div>' +
+            '<div class="ann-body">' + esc(a.body) + '</div></div>';
+        }
+      }
+      html += '</div>';
+    }
+    contentEl.innerHTML = html;
+    const catStr = Object.entries(catCounts).map(function(e){return e[0]+': '+e[1]}).join(' | ');
+    const confStr = Object.entries(confCounts).map(function(e){return e[0]+': '+e[1]}).join(' | ');
+    statsEl.innerHTML = data.scenes.length + ' scenes | ' + totalAnn + ' total annotations | showing ' + shownAnn + '<br>' + catStr + '<br>' + confStr;
+  }
+  function esc(s) {
+    if (!s) return '';
+    return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  render();
+})();
+</script>
+</body>
+</html>

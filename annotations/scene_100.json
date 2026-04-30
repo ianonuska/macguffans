@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_100",
+  "annotations": [
+    {
+      "timestamp": "02:35:27",
+      "category": "craft",
+      "title": "The wake-up is an epilogue disguised as a reveal",
+      "body": "Nolan chooses to land the film not in the tesseract, not in the black hole, not in the miracle of Murph solving the equation — but in a quiet hospital room where a nurse tells Cooper he's 124 years old and was found with minutes of oxygen left. It's the most deflating possible cut, and it's deliberate. The film wants you to land in an ordinary room on an ordinary day because the extraordinary thing — the save — is already done. Everything from here on is the film checking in on the cost.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_104",
+  "annotations": [
+    {
+      "timestamp": "02:42:58",
+      "category": "craft",
+      "title": "Brand alone, in the other movie",
+      "body": "The film ends by cutting away from Cooper entirely and showing Brand on Edmunds' planet, helmet off, setting up camp by the light of a new sun. No dialogue. No score cue punctuating arrival. Just a woman on a world that might be home, beginning. This is Nolan telling you there is another movie that could have been made from these same characters — the Plan B movie, where the love argument won and the mission went the other way. By ending on Brand instead of Cooper, the film refuses to pick. Both readings of the \"follow your heart\" scene are vindicated. She was right to want to come here; he was right to send her.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "02:41:49",
+      "category": "theme",
+      "title": "The ending is the film refusing the ending you expected",
+      "body": "Cooper reunites with his daughter for about ninety seconds of screen time and then leaves to go find Brand. No extended farewell, no last speech, no catharsis. Nolan refuses to give you the long goodbye. The film's whole second half has been about the impossibility of going back — you cannot reconstruct a family that relativity has already spent — so the ending has to honor that impossibility. Cooper goes looking for the person who's still in the future he was promised. Home, in this movie, is never behind you.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,1420 @@
+CHARADE (1963) — Dialogue script for annotation pipeline
+Director: Stanley Donen | Runtime: 113 minutes
+Format: HH:MM:SS  <dialogue>
+Source: SRT subtitles (1080p.CHD release), one line per cue.
+Action description NOT included — annotation prompt grounds via the research pack.
+
+================================================================
+
+00:04:03  Holà!
+00:04:05  Don't tell me. Ya didn't know it was loaded.
+00:04:09  - Sylvie! - Oh.
+00:04:12  Can't he do something constructive, like start an avalanche or something?
+00:04:16  Va jouer, mon chéri.
+00:04:20  When you start to eat like this, something is the matter.
+00:04:25  Sylvie, I'm getting a divorce.
+00:04:27  - What? From Charles? - He's the only husband I have.
+00:04:32  - I've tried to make it work, really I have, but - - But what?
+00:04:37  I can't explain. It's just that I'm too miserable to go on any longer like this.
+00:04:43  It is infuriating that your unhappiness does not turn to fat.
+00:04:49  But I don't understand. Why do you want a divorce?
+00:04:53  Because I don't love him. And he obviously doesn't love me.
+00:04:56  That's no reason to get a divorce.
+00:04:58  With a rich husband and this year's clothes...
+00:05:01  you won't find it difficult to make some new friends.
+00:05:03  I admit I came to Paris to escape American provincial...
+00:05:06  but that doesn't mean I'm ready for French traditional.
+00:05:09  I loathe the whole idea of divorce, Sylvie.
+00:05:12  But if only Charles had been honest with me.
+00:05:14  That's all I ask of anybody: the simple truth.
+00:05:16  But with Charles, everything is secrecy and lies.
+00:05:23  He's hiding something from me, Sylvie -
+00:05:25  something terrible - and it frightens me.
+00:05:29  Does he belong to you?
+00:05:31  It's hers. Where'd you find him? Robbing a bank?
+00:05:33  He was throwing snowballs at Baron Rothschild.
+00:05:36  - Oh, thank you. - Do we know each other?
+00:05:39  - Why? Do you think we're going to? - I don't know. How would I know?
+00:05:42  Because I already know an awful lot of people.
+00:05:45  Until one of them dies I couldn't possibly meet anyone else.
+00:05:48  Hmm. Well, if anyone goes on the critical list, let me know.
+00:05:52  - Quitter. - Uh, what?
+00:05:54  You give up awfully easily, don't you?
+00:05:57  Viens, Jean-Louis. Let us make a walk. I've never seen a Rothschild before.
+00:06:07  Clever fellow. Almost missed me.
+00:06:10  Thank you.
+00:06:12  - You're blocking my view. - Oh.
+00:06:17  - Which view would you prefer? - The one you're blocking.
+00:06:20  It's my last chance. I'm flying back to Paris this afternoon.
+00:06:23  - What's your name? - Peter Joshua.
+00:06:25  - Mine's Regina Lampert. - Is there a Mr. Lampert?
+00:06:28  - Yes. - Good for you.
+00:06:29  No, it isn't. I'm getting a divorce.
+00:06:31  - Please, not on my account. - No. I don't really love him.
+00:06:34  - At least you're honest. - Hmm. Is there a Mrs. Joshua?
+00:06:38  Yes, but we're divorced.
+00:06:40  That wasn't a proposal. I'm just curious.
+00:06:43  Is your husband with you?
+00:06:45  Oh, no, Charles is never with me. What do people call you? Pete?
+00:06:48  Mr. Joshua.
+00:06:50  - I've enjoyed talking with you. - Now you're angry.
+00:06:54  No, I just have a lot of packing to do. I'm going back to Paris, too.
+00:06:57  Wasn't it Shakespeare who said when strangers do meet in far-off lands...
+00:07:00  they should ere long see each other again?
+00:07:02  - Shakespeare never said that. - How do you know?
+00:07:05  It's terrible. You just made it up.
+00:07:07  Well, it sounds right. You going to call me?
+00:07:09  - Are you in the book? - Well, Charles is.
+00:07:12  - Is there only one Charles Lampert? - Mmm.
+00:07:15  Lord, I hope so.
+00:07:30  Good-bye, Sylvie, and thanks.
+00:07:32  When you get your divorce, are you going back to America?
+00:07:35  - Don't you want me to stay? - Of course, but if you went back and wrote me a letter-
+00:07:39  You could have the stamps. I'll get you some here, okay?
+00:07:42  - Okay. - Good-bye.
+00:07:54  Merci.
+00:08:10  Honorine?
+00:08:16  Honorine.
+00:09:02  - Madame Charles Lampert? - Yes.
+00:09:04  I'm Inspector Edouard Grandpierre of the policejudiciaire.
+00:09:08  Would you be so kind as to come with me, please?
+00:09:34  Well, madame?
+00:09:39  You are positive?
+00:09:42  You loved him?
+00:09:46  I'm very cold.
+00:10:00  We discovered your husband's body...
+00:10:02  lying next to the tracks of the Paris-Bordeaux railroad line.
+00:10:07  He was dressed only in his pajamas.
+00:10:09  Do you know of any reason why he might have wanted to leave France?
+00:10:14  Leave? No.
+00:10:16  Your husband possessed a ticket of passage on the Maranguape.
+00:10:21  It sailed for Venezuela this morning at 7:00.
+00:10:25  I'm very confused.
+00:10:27  - He was American, your husband? - Swiss.
+00:10:30  Ah, Swiss. His profession?
+00:10:33  - He didn't have one. - He was a wealthy man?
+00:10:36  I suppose so. I don't know.
+00:10:38  - About how wealthy, would you say? - I don't know.
+00:10:41  Where did he keep his money?
+00:10:44  I don't know.
+00:10:46  Besides yourself, who is his nearest relative?
+00:10:49  - I don't know. - That's absurd, madame. Totalement absurde.
+00:10:54  I know. I'm sorry.
+00:10:56  - It is all right? - I wish you wouldn't.
+00:11:04  - Les effets de Lampert. - D'accord.
+00:11:08  On Wednesday last, your husband sold the entire contents of the apartment at public auction.
+00:11:13  Everything.
+00:11:15  The gallery paid him 1,250,000 new francs -
+00:11:18  in dollars, a quarter of a million.
+00:11:21  The authorities in Bordeaux searched his compartment on the train.
+00:11:25  They searched it thoroughly.
+00:11:27  They did not find $250,000.
+00:11:33  These few things are all that was found in the train compartment.
+00:11:37  There was no other baggage. Your husband must have been in a great hurry.
+00:11:41  One wallet containing 4,000 francs.
+00:11:46  One agenda. His last notation was made yesterday, Thursday-
+00:11:50  5:00 p. m., Jardins des Champs-Élysées.
+00:11:52  - Why there? - I don't know.
+00:11:55  - Perhaps he met somebody. - Obviously.
+00:11:59  One ticket of passage to South America.
+00:12:02  One letter, stamped but unsealed, addressed to you.
+00:12:08  May I see it, please?
+00:12:13  "My dear Regina, I hope you are enjoying your holiday.
+00:12:16  "Megève can be so lovely at this time of year.
+00:12:18  "The days pass very slowly, and I hope to see you soon.
+00:12:21  "As always, Charles.
+00:12:23  P.S. Your dentist called yesterday. Your appointment has been changed. "
+00:12:27  Not much, is it?
+00:12:29  We took the liberty of calling your dentist.
+00:12:32  We thought perhaps we would learn something.
+00:12:34  - Did you? - Yes.
+00:12:36  Your appointment has been changed.
+00:12:46  One key to your apartment.
+00:12:49  One comb.
+00:12:52  One fountain pen.
+00:12:54  One toothbrush.
+00:12:56  One tin of tooth powder. That is all.
+00:13:02  If you will sign this list, you may take the things with you.
+00:13:07  Is that all? May I leave now?
+00:13:09  One more question.
+00:13:12  Is this your husband's passport?
+00:13:16  Yes.
+00:13:19  And this?
+00:13:22  I don't understand.
+00:13:25  And this?
+00:13:32  And this?
+00:14:05  Oh, I telephoned but nobody answered.
+00:14:08  - Hello. - Hello.
+00:14:11  I wanted to tell you how sorry I am and see if there's anything I can do.
+00:14:16  How did you find out?
+00:14:18  It's in the afternoon papers.
+00:14:20  - I'm very sorry. - Thank you.
+00:14:24  Uh... Uh, I pressed the bell, but it isn't ringing, I guess.
+00:14:27  I know. There's no electricity.
+00:14:32  Well, where did everything go?
+00:14:34  Charles sold it at auction. This is all I have left.
+00:14:39  I love this room, but Charles never really saw it - only the things in it.
+00:14:45  I think I prefer it this way.
+00:14:48  What are you going to do?
+00:14:50  Try and get my old job back at EURESCO, I suppose.
+00:14:53  - Doing what? - I'm a simultaneous translator, like Sylvie.
+00:14:57  Only she's English into French, and I'm French into English.
+00:15:00  That's what I was doing before I married Charles.
+00:15:03  The police probably think I killed him.
+00:15:06  Instant divorce, you mean?
+00:15:08  Something like that.
+00:15:11  It's terrible it ended this way, though -
+00:15:14  tossed off a train like a sack of third-class mail.
+00:15:18  - Well, come on. You can't stay here. - I don't know where to go.
+00:15:21  We'll find you a hotel.
+00:15:25  Nothing too expensive.
+00:15:27  I'm not a lady of leisure anymore, you know.
+00:15:29  Something clean and modest and near enough to EURESCO...
+00:15:32  so you can take a cab when it rains.
+00:15:34  - Okay? - Okay.
+00:15:54  Not a very large turnout, is it?
+00:15:57  Didn't Charles have any friends?
+00:16:00  Don't ask me. I'm only the widow.
+00:16:02  If Charles had died in bed, we wouldn't even have him.
+00:16:10  At least he knows how to behave at funerals.
+00:16:20  Have you no idea who could have done it?
+00:16:23  Until two days ago the only thing I really knew about Charles was his name.
+00:16:27  Now it seems I didn't even know that.
+00:16:49  - He must have known Charles pretty well. - How can you tell?
+00:16:53  He's allergic to him.
+00:17:00  Bless you.
+00:17:02  - Do you know him? - Never seen him before.
+00:17:43  Arrivederci, Charlie.
+00:17:52  Miz Lampert, ma'am -
+00:17:55  Uh, Miz Lampert, ma'am...
+00:17:59  Charlie had no call of doin' it thataway.
+00:18:01  No sirree.
+00:18:41  What next?
+00:18:48  Mille pardons, madame.
+00:18:50  - Merci. - Pardon. Pardon.
+00:18:55  Pardon. Pardon.
+00:18:59  - Who's it from? - The American Embassy.
+00:19:14  I bluffed the old man out of the last pot with a pair of deuces.
+00:19:17  What's so depressing about that?
+00:19:19  Well, if I can do it, what are the Russians doing to him?
+00:19:33  Hello?
+00:19:35  Hello?
+00:19:38  Is there anything wrong, Miss Tompkins?
+00:19:41  Uh, Miss Tompkins isn't here.
+00:19:45  Oh, I'm sorry. My secretary must have gone to lunch.
+00:19:50  - Uh, you are - - Mrs. Lampert. Mrs. Charles Lampert.
+00:19:53  Oh, yes. Please, uh, come in, Mrs. Lampert.
+00:20:00  Excuse me for a moment, Mrs. Lampert.
+00:20:03  It's a stubborn little devil.
+00:20:07  Dry cleaning-wise, things are all fouled up.
+00:20:10  I had a good man- a really excellent man on the Rue Ponthieu...
+00:20:15  but H.Q. asked us to use the plant here in the building to ease the gold outflow.
+00:20:21  Mr. Bartholomew, are you quite sure you know who I am?
+00:20:23  You're Charles Lampert's widow, yes?
+00:20:27  I'm very sorry.
+00:20:30  Last time I sent out a tie, only the spot came back.
+00:20:34  Voilà, as they say.
+00:20:37  Won't you sit down, Mrs. Lampert?
+00:20:41  I've got something here.
+00:20:45  I've got liverwurst, liverwurst, chicken and liverwurst.
+00:20:49  No, thank you.
+00:20:51  Mrs. Lampert, do you know what C.I.A. is?
+00:20:54  I don't suppose it's an airline, is it?
+00:20:58  Central Intelligence Agency. C.I.A.
+00:21:02  You mean spies and all of that?
+00:21:04  - Only we call them agents. - "We"? You mean you -
+00:21:07  Someone has to do it, Mrs. Lampert.
+00:21:09  I didn't think people like you were supposed to admit -
+00:21:12  Oh, I'm not an agent. I'm an administrator, a desk jockey...
+00:21:18  trying to run a bureau of overworked men with underallocated...
+00:21:23  funds.
+00:21:25  Congress seems to think that all a spy needs-
+00:21:27  - Agent. - Yes.
+00:21:31  That all he needs is a codebook, a cyanide pill and he's in business.
+00:21:37  What's all this got to do with me, Mr. Bartholomew?
+00:21:40  Your husband was wanted by the United States government.
+00:21:46  May I have a sandwich, please?
+00:21:48  - Chicken or liverwurst? - Chicken.
+00:21:52  To be more specific, Mrs. Lampert, your husband was wanted by this agency.
+00:21:57  - So that was it. - Yes.
+00:21:59  We, of course, knew him by his real name -
+00:22:01  Voss. Charles Voss.
+00:22:07  All right, Mrs. Voss.
+00:22:09  I'd like you to look at this photograph for a moment, please.
+00:22:13  Tell us if you recogni - Oh.
+00:22:17  By the way, have you seen this one?
+00:22:19  Scott, Cathy and Ham, Jr.
+00:22:23  - Very sweet. - Aren't they?
+00:22:25  - All right, Mrs. Voss - - Please stop calling me that.
+00:22:28  - Lampert's the name on the marriage license. - I'm terribly sorry.
+00:22:32  Mrs. Lampert, would you look at that photograph and tell me if you recognize anyone?
+00:22:37  Just a moment. Have a good look.
+00:22:42  - It's Charles. - Very good.
+00:22:45  - He looks so young. When was this taken? - 1944. Next, please.
+00:22:50  The man who was at the funeral yesterday.
+00:22:54  A tall man in a corduroy suit.
+00:22:56  - Does the name Tex Penthollow mean anything to you? - No.
+00:23:01  - You like some wine? - No, thank you.
+00:23:03  Next, please.
+00:23:05  He was there, too. A little less hair, but it's the same one.
+00:23:09  Do you know him, Mrs. Lampert? Leopold W. Gideon?
+00:23:12  - No. - The last one, please.
+00:23:15  That's a face you don't forget.
+00:23:18  - He was there, too. - Herman Scobie.
+00:23:21  - You've never seen him before either? - No, thank heaven.
+00:23:26  Mrs. Lampert, I'm very much afraid that you are in a great deal of danger.
+00:23:31  Why should I be in any danger?
+00:23:33  You're Charles Voss's wife.
+00:23:36  Now that he's dead, you're their only lead.
+00:23:38  Mr. Bartholomew, if you're trying to frighten me...
+00:23:42  you're doing a first-rate job.
+00:23:44  Please do what we ask, Mrs. Lampert. It's your only chance.
+00:23:47  Gladly. But I don't know what you want. You haven't told me.
+00:23:51  Oh? I haven't?
+00:23:55  Well, it's the money, Mrs. Lampert, the money.
+00:23:58  The $250,000 Charles Voss received from the auction.
+00:24:02  Those three men want it, too. They want it very badly.
+00:24:05  But that's Charles's money, not theirs.
+00:24:08  Oh, Mrs. Lampert, I'd love to see you try and convince them of that.
+00:24:11  - Oh, boy. - But then whose is it? His or theirs?
+00:24:16  Ours.
+00:24:18  Oh.
+00:24:20  Charles Voss stole $250,000 from the United States government.
+00:24:24  - I'm afraid we want it back. - But I don't have it.
+00:24:29  That's impossible, Mrs. Lampert.
+00:24:32  You're the only one who could have it.
+00:24:34  Mr. Bartholomew, if I had a quarter of a million dollars...
+00:24:37  believe me, I'd know it.
+00:24:39  Nevertheless, Mrs. Lampert, you've got it.
+00:24:42  You mean it's just lying around somewhere, all that cash?
+00:24:45  Or a certified check, safe-deposit key, baggage claim.
+00:24:50  - Look for it. I'm quite sure you'll find it. - But -
+00:24:53  Look for it. Look just as hard and as fast as you can.
+00:24:57  You may not have a great deal of time.
+00:25:00  Those three men know you've got the money just as surely as we do.
+00:25:04  You won't be safe until the money's in our hands.
+00:25:06  Is that clear?
+00:25:08  Here's where you're to call me, day or night.
+00:25:12  It's a direct line to both my office -
+00:25:15  and my apartment.
+00:25:17  And please don't tell anyone about coming to see us today.
+00:25:19  It could prove fatal for them as well as yourself.
+00:25:22  As I said, Mrs. Lampert, I'm afraid you're in a great deal of danger.
+00:25:25  I regret very much having to say this, but...
+00:25:28  please remember what happened to your husband.
+00:25:46  - Hello. - Hello, Peter.
+00:25:49  Didn't you telephone me to meet you on that corner over there?
+00:25:53  I'm sorry. I heard the children laughing.
+00:25:57  - Do you understand French? - Not a word.
+00:26:01  I'm still having trouble with English.
+00:26:03  The man and the woman are married.
+00:26:06  Oh, I can see that. They're batting each other over the head.
+00:26:09  Ay, ay, ay!
+00:26:11  Oh Ià Ià Ià! Qu'est-ce qui se passe?
+00:26:15  - Who's that with the hat? - That's the policeman.
+00:26:18  He wants to arrest Judy for killing Punch.
+00:26:23  - What's she saying now? - That she's innocent.
+00:26:27  She didn't do it.
+00:26:30  - Oh, she did it, all right. - I believe her.
+00:26:35  - Well, who was that? - That's Punch, of course.
+00:26:38  "Punch, of course"? I thought he was dead.
+00:26:41  He's only pretending, to teach her a lesson.
+00:26:46  Only he is dead, Peter. I saw him. He's not pretending.
+00:26:50  Somebody threw him off a train.
+00:26:53  Charles was mixed up in something terrible. What am I going to do?
+00:26:57  I wish you'd let me help you.
+00:26:59  It doesn't sound like the sort of thing a young woman can handle by herself.
+00:27:06  How about making me vice president in charge of cheering you up?
+00:27:11  Starting tonight?
+00:27:19  Bonsoir, messieurs, dames. Good evening, ladies and gentlemen.
+00:27:22  Buona sera, signore e signori.
+00:27:24  Ce soir, comme tous les autres soirs d'ailleurs, vous savez très bien...
+00:27:28  qui ici au Black Sheep Club, I'attraction, c'est vous!
+00:27:32  Alors, approchez-vous, messieurs, dames.
+00:27:36  Venez ici, step right up, ladies and gentlemen.
+00:27:38  - What's going on? - Fun and games.
+00:27:41  - Evidently we're the floor show. Come on. - You and me?
+00:27:44  Everyone.
+00:27:47  Avanti, avanti, signore e signori.
+00:27:49  Ecoutez-moi bien. Les règles du jeu sont très simple.
+00:27:51  Ah, ecoutez-moi. Alors, il y a deux équipes.
+00:27:54  There are two teams, et pour chaque équipe, il y a une orange.
+00:27:57  For every team, there is one orange. Una arancia.
+00:28:01  Eine Apfelsine. Vous mettez I'orange sur le menton comme ça-
+00:28:05  put the orange in like so.
+00:28:06  Vous passez cette orange a la personne derrière vous-
+00:28:08  You pass the orange to the person behind you...
+00:28:10  mais sans servir les mains.
+00:28:12  Without the use of your hands. Are you ready?
+00:28:15  Uno, due, tre-
+00:29:20  Whoop.
+00:29:56  - Mrs. Lampert. - Who are you?
+00:29:58  - Didn't Charles tell you, Mrs. Lampert? - Tell me what?
+00:30:01  It doesn't belong to you. You do know that, don't you?
+00:30:04  - I don't know anyth - - Mrs. Lampert.
+00:30:07  Any morning now you could wake up dead, Mrs. Lampert.
+00:30:11  - Leave me alone. - Dead, Mrs. Lampert.
+00:30:13  Like last week's news. Like Charles, Mrs. Lampert.
+00:30:15  Stop it!
+00:30:19  - What's the trouble? - He stepped on my foot.
+00:30:22  - Forgive me. - Wait here. I won't be long.
+00:30:24  It was quite unintentional, I'm sure.
+00:30:46  Mr. Bartholomew, this is Regina Lampert.
+00:30:48  Mr. Bartholomew, I just saw one of those m - Mr. Bartholomew, can you hear me?
+00:30:55  Mr. Bartholomew, this is Regina Lampert. I just -
+00:31:03  - Howdy. - What do you want?
+00:31:06  - You must be kiddin'. - No, I'm not.
+00:31:09  Come on now, Miz Lampert.
+00:31:12  You know what it is, and you're gonna get it for me, too.
+00:31:15  'Cause you know I ain't foolin' around here.
+00:31:23  No sirree, Bob.
+00:31:27  - Stop that, please! - Don't make too much noise, Miz Lampert.
+00:31:30  It could get a whole lot worse, you know.
+00:31:36  - It belongs to me, Miz Lampert, and you're gonna get it for me...
+00:31:40  or your life ain't gonna be worth the paper it's printed on.
+00:31:44  - You "savez" what I'm sayin' to you? - Stop! Stop! Please stop!
+00:31:48  - You go home and think it over real careful like, you hear? - You're absolutely insane!
+00:32:02  What's the matter?
+00:32:04  What are you doing in here?
+00:32:07  I'm having a nervous breakdown.
+00:32:22  Now hold it. I've waited long enough. What happened back there?
+00:32:26  - I'm not sure if I'm supposed to tell you or not. - What does that mean?
+00:32:30  He said if I told anybody it could prove fatal for them as well as for me.
+00:32:35  - Who said? - That's what I'm not supposed to say.
+00:32:38  Eh -
+00:32:41  - Now stop that nonsense. - Stop bullying me. Everybody's bullying me.
+00:32:45  - I'm not bullying you. - Yes, you were. You said it was nonsense.
+00:32:48  Being murdered in cold blood is not nonsense.
+00:32:52  Why don't you try it sometime?
+00:32:56  - Would you mind seeing me to the door? - Of course not.
+00:33:01  It's a good place for making friends.
+00:33:06  You said this afternoon your husband was mixed up in something.
+00:33:10  How do you shave in there?
+00:33:12  What was it?
+00:33:14  - What was what? - What your husband was mixed up in.
+00:33:17  Look, I know it's asking you to stretch your imagination, but...
+00:33:20  don't you think you could pretend ust for a moment that I'm a woman?
+00:33:23  I could already be arrested for transporting a minor above the first floor.
+00:33:30  - Here you are. - Where?
+00:33:32  - On the street where you live. - How about once more around the park?
+00:33:36  How about getting out of here? Come on, child. Out.
+00:33:41  - Won't you come in for a minute? - No, I won't.
+00:33:45  I don't bite, you know, unless it's called for.
+00:33:49  - How would you like a spanking? - How'd you like a punch in the nose?
+00:33:53  - Stop treating me like a child. - Well then, stop behaving like one.
+00:33:58  If you want to tell me what's troubling you, fine.
+00:34:01  If not, I'm tired, it's late and I want to go home to bed.
+00:34:04  Oh -
+00:34:06  Do you know what's wrong with you?
+00:34:08  No. What?
+00:34:11  Nothing.
+00:34:24  Where is it, lady?
+00:34:26  I don't know.
+00:34:37  I want it.
+00:34:39  You give it to me.
+00:34:41  It's mine!
+00:34:46  Peter! Peter!
+00:34:49  - A man tried to kill me! - What?
+00:35:15  Peter?
+00:35:18  Peter?
+00:35:21  Peter, are you all right?
+00:35:23  Oh, Peter. Are you hurt?
+00:35:27  Mm-hmm. I sprained my pride.
+00:35:30  How are you?
+00:35:32  - Scared. - You'll be all right.
+00:35:35  - Where did he go? - Out the window, I guess.
+00:35:38  Lock the door, and don't let anyone in except me.
+00:35:42  - And close these windows after me. - Be careful.
+00:35:45  You took the words right out of my mouth.
+00:36:11  Alistair!
+00:36:13  - What is it now, Pamela? - It happened again.
+00:36:17  Another strange man peered in the window at me but then went away.
+00:36:22  Bad luck, Pamela.
+00:36:44  - That was a dumb move, Herman. - Oh, man. And then some.
+00:36:47  If you'd let us known you was goin' to her room...
+00:36:50  we could have done somethin' to keep him busy.
+00:36:52  But sneakin'up thataway by yourself.
+00:36:55  What did you expect him to do?
+00:36:58  - Walk up and shake you by that hand of yours? - A dumb move, Herman. A dumb move.
+00:37:03  Yes, it was a dumb move, Herman. What is the matter with you?
+00:37:07  - You want some more? - Never mind that. Did you get the money?
+00:37:11  How could I with the three Marx Brothers breathing down my neck?
+00:37:15  I thought we had an agreement.
+00:37:19  Now, the girl trusts me.
+00:37:21  If she's got the money, I'll find out about it. But you just leave me alone.
+00:37:25  We took all the chances. The money belongs to us, not to him.
+00:37:30  Now, don't be piggy, Herman.
+00:37:33  A third of nothing is nothing. Just think about that.
+00:37:37  But make up your mind. She's waiting for me.
+00:37:41  I don't see how another 24 hours could hurt anything.
+00:37:44  Shoot, no. Not after all these years.
+00:37:46  Then he gets it out of your share.
+00:37:50  Not mine.
+00:37:54  Not mine.
+00:37:58  Either one of you got the room next to her?
+00:38:00  Yeah, I have. Why?
+00:38:02  Give me the key. Get another room. I want to use it.
+00:38:05  Hmm.
+00:38:13  If you do find that money...
+00:38:16  you ain't gonna forget to tell your buddies about it, are ya?
+00:38:19  - Don't worry. - Oh, no, I ain't worryin'.
+00:38:23  You see this little fella here?
+00:38:26  Oh, he worries.
+00:38:28  And he's even meaner than I am.
+00:38:53  - Who is it? - It's me, Peter.
+00:39:14  There was no trace of him.
+00:39:18  Why don't you confide in me and tell me what this is all about?
+00:39:23  There are three men. He's one of them.
+00:39:26  They think I have a quarter of a million dollars that belongs to them.
+00:39:32  - Go on. - That's all.
+00:39:35  - No, it isn't. Where's the money? - I don't know.
+00:39:39  They killed Charles to get it, but he must not have had it with him on the train.
+00:39:43  - So they think he left it with you. - But he didn't.
+00:39:46  I've looked everywhere, and if I don't find it they're going to kill me.
+00:39:51  No, they won't. I won't let them.
+00:39:54  Peter, help me. You're the only one I can trust.
+00:39:58  I'll help you.
+00:40:01  I told you I would. Come on.
+00:40:03  Oh, I'm so hungry I could faint.
+00:40:07  And I've gotten your suit all wet.
+00:40:09  That's all right. It's a drip-dry.
+00:40:13  Wipe your eyes.
+00:40:17  Promise me you'll never lie to me the way Charles did.
+00:40:20  Why do people have to tell lies?
+00:40:23  Usually it's because they want something. They're afraid the truth won't get it.
+00:40:28  Do you tell lies?
+00:40:39  - Hello? - Mrs. Lampert, it's me...
+00:40:42  the man who was in your room a few minutes ago.
+00:40:46  - What do you want? - Who is it?
+00:40:49  It's the man you had the fight with.
+00:40:51  - Is Dyle with you? - Who?
+00:40:54  The man I had the fight with, lady. Dyle. That's his name.
+00:40:59  What's wrong? Is he still there?
+00:41:05  - Yes, that's right. - What's he saying?
+00:41:10  Don't trust him. Don't tell him anything.
+00:41:15  He's after the money.
+00:41:25  What was all that about?
+00:41:28  He -
+00:41:30  - He said if I don't give him the money he'll kill me. - Oh, don't take it seriously.
+00:41:36  He's just trying to frighten you.
+00:41:39  - I believe what he said. - No, no. It's just a lot of words.
+00:41:42  Words can hurt.
+00:41:44  I know.
+00:41:47  Try to get some sleep. You'll feel better.
+00:41:50  Don't worry. I've arranged to take the room next door to you.
+00:41:56  So you'll be all right.
+00:41:58  If you want anything, ust bang on the wall.
+00:42:01  Better lock the door after me.
+00:42:03  Good night.
+00:42:35  But I am calm, Mr. Bartholomew. What I'm trying to say is that -
+00:42:38  is that there's someone else.
+00:42:40  - What? - Someone who wasn't in that photograph you showed me today.
+00:42:43  He says his name is Peter Joshua, but it isn't. It's Dyle.
+00:42:48  - Are you still there, Mr. Bartholomew? - Yes, yes, Mrs. Lampert.
+00:42:52  Uh, I don't know who this Mr. Dyle is...
+00:42:55  but it's possible we were wrong about who killed your husband.
+00:42:58  You mean... he might have?
+00:43:02  Mr. Bartholomew, I'm catching the next plane out of here.
+00:43:05  I'm not going to sit around for somebody to make chopped liver out of me.
+00:43:08  Now, take it easy, Mrs. Lampert. Take it easy.
+00:43:11  Uh, where are you now? Can you meet me at the market?
+00:43:14  - At Les Halles? - Yes. Opposite Saint-Eustache.
+00:43:17  - I'll meet you there in 15 minutes. - All right. I'll be there in 15 minutes.
+00:44:08  Allez vite, n'importe où. N'importe où! Vite!
+00:44:20  Suivez ce taxi.
+00:44:27  - Were you followed? - Yes, by Dyle. But I lost him.
+00:44:32  I'm beginning to think women make the best spies.
+00:44:34  Agents.
+00:44:36  - He has a gun, Mr. Bartholomew. - No.
+00:44:40  - But I saw it. - No, that's not Carson Dyle.
+00:44:43  - Carson? - There's only one Dyle connected with this affair, Mrs. Lampert.
+00:44:47  That's Carson Dyle.
+00:44:49  You mean you've known about him all along?
+00:44:52  It's enough to make you a vegetarian, isn't it?
+00:44:55  It's just lucky I'm not hanging next to one of those things right now.
+00:45:01  Why didn't you tell me you knew about Dyle?
+00:45:03  I didn't see any point. Dyle's dead.
+00:45:08  Mr. Bartholomew, what is all this about?
+00:45:10  In 1944, five members of the O.S.S. -
+00:45:15  the military espionage unit -
+00:45:18  were ordered behind the German lines...
+00:45:20  for the purpose of delivering $250,000 in gold...
+00:45:25  to the French underground.
+00:45:28  The five men were, of course, your husband Charles...
+00:45:30  the three men who showed up at his funeral yesterday...
+00:45:33  and Carson Dyle.
+00:45:35  - Oh. - But instead of delivering the gold, they stole it.
+00:45:40  - How? - By burying it...
+00:45:42  then reporting the Germans had captured it.
+00:45:45  All they had to do was come back after the war...
+00:45:48  dig it up and split it five ways.
+00:45:50  Quarter of a million dollars with no questions asked.
+00:45:55  May I have a cigarette, please?
+00:45:58  I can't stand those things.
+00:46:00  It's like drinking coffee through a veil.
+00:46:03  Everything went smoothly enough until after the gold was buried.
+00:46:08  Before they could get out, they were ambushed by a German patrol.
+00:46:12  A machine gun separated Scobie from his right hand...
+00:46:15  and caught Carson Dyle full in the stomach.
+00:46:22  What was wrong with that one?
+00:46:24  Nothing, I guess. What happened then?
+00:46:27  - Have you any idea what these things cost over here? - Please go on, Mr. Bartholomew.
+00:46:31  What happened then?
+00:46:35  Carson Dyle was dead, but Scobie was able to travel. So -
+00:46:41  - La soupe, c'est pour qui? - Pour moi.
+00:46:54  Where was I?
+00:46:56  - Carson Dyle was dead. - Yes. Carson Dyle was dead.
+00:46:58  The others finally got back to the base and waited for the war to end...
+00:47:01  only Charles couldn't wait quite as long as the others.
+00:47:04  He beat them back to the gold, took everything for himself and disappeared.
+00:47:08  It's taken Gideon, Tex and Scobie all this time to catch up with him again.
+00:47:12  But if they stole all that money, why can't you arrest them?
+00:47:16  Shh.
+00:47:18  We know what happened from the bits and pieces we were able to paste together...
+00:47:22  but we still have no proof.
+00:47:25  What's this got to do with the C.I.O.
+00:47:31  C.I.A., Mrs. Lampert.
+00:47:34  It's an extension of the wartime O.S.S.
+00:47:38  It's our money, and we want it back.
+00:47:40  I'm sorry, Mr. Bartholomew, but nothing you've said has changed my mind.
+00:47:44  I'm leaving Paris tonight.
+00:47:47  Wouldn't advise that, Mrs. Lampert.
+00:47:50  Better consider what happened to your husband when he tried to leave.
+00:47:53  Those men won't be very far away no matter where you go.
+00:47:56  In fact, I don't even see any point in your changing hotels.
+00:47:59  Now, please help us, Mrs. Lampert.
+00:48:02  Your government is counting on you.
+00:48:07  Well, if I'm going to die, I might as well do it for my country.
+00:48:10  That's the spirit. Here's what I want you to do.
+00:48:13  We're anxious to know who this man is - the one calling himself Dyle.
+00:48:17  I want you to find out.
+00:48:19  Why me?
+00:48:21  You're in an ideal position. He trusts you.
+00:48:24  Besides, you yourself said women make the best spies.
+00:48:30  Agents.
+00:48:44  Oh, pardon.
+00:49:09  - Fräulein. Fräulein. - What are you doing following me?
+00:49:13  It's gonna look like a parade. Stop it.
+00:49:23  How are you? Nice to see you. When did you arrive?
+00:49:26  It's a lovely town. Are you having a good time? So many things to see.
+00:49:35  Fräulein.
+00:49:37  Fräulein!
+00:49:39  If you don't stop following me, I'll call the police.
+00:49:43  Taxi!
+00:50:08  Dyle, please. D-Y-L-E.
+00:50:11  Yes, Mr. Dyle. I remember.
+00:50:18  - No, I'm sorry, Mr. Dyle. Nothing today. - Thank you.
+00:50:22  Mr. Dyle, please. You're wanted on the telephone.
+00:50:25  Mr. Dyle. Cabin four.
+00:50:27  Mr. Dyle. Cabin four, please.
+00:50:37  - Yes? - Good morning, Mr. Dyle.
+00:50:43  - Reggie? - It's the only name I've got. How about you?
+00:50:46  No cat and mouse. You've got me. What do you want to know?
+00:50:48  Why you lied to me.
+00:50:50  I had to. For all I knew, you were in on the whole thing.
+00:50:53  - I'm trying to find out who you are. - You know my name. It's Dyle.
+00:50:57  Carson Dyle is dead.
+00:50:59  Yes, he is. He was my brother.
+00:51:03  Your brother?
+00:51:05  The army thinks he was killed in action by the Germans...
+00:51:08  but I think they did it - Tex, Gideon, Scobie and your husband -
+00:51:12  because my brother wouldn't go along with their scheme to steal the gold.
+00:51:16  I think he threatened to turn them in and they killed him.
+00:51:18  I'm trying to prove it. They think I'm working with them, but I'm not, Reggie.
+00:51:23  I'm on your side. Just believe that.
+00:51:26  How can I? You lied to me ust the way Charles did.
+00:51:29  After promising you wouldn't.
+00:51:31  Oh, I want to believe you, Peter-
+00:51:33  I can't call you that anymore, can I?
+00:51:35  Take me a while to get used to your new name. What is it?
+00:51:40  Hmm? Hello?
+00:51:44  Hello?
+00:51:59  Do anything funny or try to talk to anyone and I'll kill you, Dyle.
+00:52:02  You'll wreck your raincoat.
+00:52:05  Take the next car, please.
+00:52:25  Look out. Didn't want you to bump your head.
+00:52:30  All right, get in there.
+00:52:42  All right, turn around.
+00:52:53  Now sit down.
+00:53:06  - Now what? - We wait. With our mouth shut.
+00:53:19  Oh, I'm sorry about that.
+00:53:32  Okay. Up there.
+00:53:44  - Do I knock or something? - No, open it...
+00:53:47  and keep right on goin'.
+00:53:50  The view had better be worth it.
+00:54:06  Very pretty. Now what?
+00:54:11  I was afraid of that.
+00:54:18  I'll give you a chance, Dyle, which is more than you'd give me.
+00:54:23  Where's the money?
+00:54:27  Is that why you dragged me all the way up here? To ask me that?
+00:54:31  - She has it. - And I say maybe you both have it.
+00:54:35  One more time, Dyle. Where is it?
+00:54:40  Supposing I had it - which I don't -
+00:54:44  do you really think I'd just hand it over to you?
+00:54:50  Step back.
+00:54:55  Back where?
+00:54:57  That's the idea.
+00:55:00  Hmm. Now - Now, just a minute. Take it easy.
+00:56:50  - Herman? - What?
+00:56:57  - How you doing? - How do you think?
+00:57:00  If you get bored, try writing "Love thy neighbor" 100 times on the side of the building.
+00:57:16  Monsieur, next time, please, use the keyhole, hmm?
+00:57:33  - Is that you? - Yeah.
+00:57:36  - You gonna open up? - Sure. Wait a minute.
+00:57:40  Don't you know it's impolite to leave someone holding... the phone?
+00:57:44  What happened?
+00:57:46  Oh, I met a man with sharp nails.
+00:57:51  - Scobie? - Mm-hmm.
+00:57:53  I left him hanging around the American Express.
+00:57:57  Come in. I've got something that stings like crazy.
+00:58:00  You're the kind of girl that'd have something like that.
+00:58:02  Sit down.
+00:58:04  Uh, w-w-wait a minute.
+00:58:06  - W-W-What is that stuff? - Marvelous stuff.
+00:58:08  - Gonna hurt you much more than it's gonna hurt me. - I'll bet -
+00:58:11  Oh! Did you hear something rip?
+00:58:14  - No. - Oh. That's odd.
+00:58:19  Listen, I-I only came in for an estimate.
+00:58:22  Sit still. It's not too bad.
+00:58:24  You won't be able to lie on your back for a few days.
+00:58:27  - But then, you can lie from any position, can't you? - Oh-ho-ho -
+00:58:30  - Ooh! - Does it hurt?
+00:58:32  - What? - Does it hurt?
+00:58:34  Oh. Are you kidding?
+00:58:36  Have you got a bullet I could bite, like they do in the movies?
+00:58:39  Are you really Carson Dyle's brother?
+00:58:42  Would you like to see my passport?
+00:58:44  Passport? What kind of a proof is that?
+00:58:47  - Well, would you like to see where I was tattooed? - Yes.
+00:58:50  All right. We'll drive around that way.
+00:58:55  You could at least tell me what your first name is these days.
+00:58:59  Alexander.
+00:59:02  Okay, Alexander.
+00:59:04  - You're done. - Good.
+00:59:06  You're a new man.
+00:59:08  I'm sorry the old one couldn't tell you the truth...
+00:59:11  but I had to find out your part in all this.
+00:59:15  Is there a Mrs. Dyle?
+00:59:17  Yes.
+00:59:19  But we're divorced.
+00:59:21  I thought that was Peter Joshua.
+00:59:23  I'm just as difficult to live with as he was.
+00:59:28  Alex, how can you tell if anyone's lying or not?
+00:59:32  - You can't. - There must be some way.
+00:59:34  There's an old riddle about two tribes of Indians.
+00:59:37  The Whitefeet always tell the truth, and the Blackfeet always lie.
+00:59:40  One day you meet an Indian. You say...
+00:59:42  "Hey, Indian, what are you, a truthful Whitefoot or a lying Blackfoot?"
+00:59:46  He says, "I'm a truthful Whitefoot. " But which is he?
+00:59:52  Why couldn't you just look at his feet?
+00:59:54  Because he's wearing moccasins.
+00:59:56  Well, then, he's a truthful Whitefoot, of course.
+00:59:59  Why not a lying Blackfoot?
+01:00:02  - Which one are you? - A truthful Whitefoot.
+01:00:07  Come in.
+01:00:10  - Sit down. - Why? Do you wanna look at my feet?
+01:00:12  Yes.
+01:00:16  Uh-oh. Ohh. Hey, knock it off. Come on, Reggie. Listen to me.
+01:00:19  Here it comes, the fatherly talk.
+01:00:21  - You forget I'm already a widow. - So was Juliet, at 15.
+01:00:25  - But I'm not 15. - Well, that's your trouble. You're too old for me.
+01:00:28  - Can't you be serious? - Oh! You just said an horrible word.
+01:00:31  - What did I say? - Serious.
+01:00:34  When I man gets to be my age, that's the last word he ever wants to hear.
+01:00:37  I don't want to be serious, and I especially don't want you to be.
+01:00:41  Okay, we'll just sit around all day long being frivolous. How about that, hmm?
+01:00:46  Reggie, cut it out.
+01:00:49  Okay.
+01:00:51  - Now what are you doing? - Cutting it out.
+01:00:54  - Who told you to do that? - You did.
+01:00:56  I'm not through complaining yet.
+01:00:59  Oh.
+01:01:03  - Now cut it out. - Alex, I think I love you.
+01:01:11  Hey, the telephone's ringing.
+01:01:13  Never mind.
+01:01:15  Whoever it is won't give up, and neither will I.
+01:01:18  Just a minute. Go on, take it.
+01:01:22  Hello.
+01:01:25  I'm sorry, uh - I was just, uh -
+01:01:28  nibbling on something.
+01:01:30  Say, I'd appreciate it mighty highly...
+01:01:32  if you'd, uh, wiggle on over to Room 46 and chew the fat for a spell.
+01:01:36  Could you give me one good reason why I should?
+01:01:38  Yeah. A little one, about six or seven.
+01:01:43  Keeps callin' for Aunt Reggie.
+01:01:45  Ain't that cute?
+01:01:48  They've got Jean-Louis.
+01:01:52  I'll be right there.
+01:01:57  Hey, Tex, do somethin' with this kid, will ya? My leg's goin' to sleep.
+01:02:01  Upsy-daisy.
+01:02:03  Are you a real cowboy?
+01:02:05  Yeah, sure I am, kid.
+01:02:07  So where's your gun?
+01:02:13  Will you put that thing away!
+01:02:15  Jean-Louis.
+01:02:17  Howdy, Miz Lampert.
+01:02:21  Who invited him?
+01:02:23  Well, Herman, I see you had a happy landing.
+01:02:25  I must call Sylvie right away.
+01:02:27  - I'm afraid that'll have to wait, Mrs. Lampert. - It's his mother.
+01:02:30  She won't be anybody's mother unless you answer some questions.
+01:02:33  - This ain't no game, Miz Lampert. - We want that money now.
+01:02:36  Why don't you keep quiet and stop threatening the child.
+01:02:40  He hasn't got the money, and neither has Mrs. Lampert.
+01:02:44  Then who does?
+01:02:45  I don't know, Herman. Maybe you do.
+01:02:48  Me?
+01:02:50  - Or you. - Ohh.
+01:02:53  - Or him. - Why, that's the most ridiculous thing I ever-
+01:02:56  - Listen to this man. - Man's gone loco.
+01:02:59  Now hold it. Suppose one of you found Charles here in Paris.
+01:03:04  Even bumped into him by accident...
+01:03:06  followed him when he tried to run out again, cornered him on the train...
+01:03:09  threw him out the window and, without bothering to tell the other two...
+01:03:12  took all the money for yourself.
+01:03:14  If one of us did that, he wouldn't hang around waiting for the other two to figure it out.
+01:03:18  But he'd have to. Don't you see? Ifhe left, he'd be admitting his guilt.
+01:03:22  Whoever it is has to wait here pretending to look for the money...
+01:03:25  waiting for the rest of us to give up and go home.
+01:03:28  He's just tryin' to throw us off. They got it, I tell ya.
+01:03:32  Why don't we search their rooms?
+01:03:35  That's all right with us.
+01:03:37  Then what are we wastin' time for? Let's go.
+01:03:41  - While we're waiting, we'll search yours. - Not my room.
+01:03:43  Well, Herman. You have something to hide?
+01:03:49  Then there are no objections.
+01:03:52  All right, here's my key.
+01:03:54  - I'll take that. - My room's open.
+01:03:57  Everyone. Whoa. Come on.
+01:04:01  Now, you two ust make yourselves to home here.
+01:04:06  Well, let's get busy.
+01:04:08  Come on, Jean-Louis. Come along. Oh, that's fine.
+01:04:11  - Who gets your vote? - Scobie. He's the one who objected.
+01:04:14  All right, I'll take Tex's room here and Gideon's.
+01:04:17  You take Jean-Louis with you, and bolt the door from inside.
+01:04:20  Come on, Jean-Louis. We'll have a treasure hunt.
+01:04:26  Tex?
+01:04:30  Man, that's Charlie's stuff.
+01:04:32  Looks like it.
+01:04:34  - Think we ought to call Herman? - What for?
+01:04:37  If it's not here, why bother him?
+01:04:40  And if it is?
+01:04:42  Why bother him?
+01:04:48  Oh.
+01:04:50  - What? - Sure there's nothing missing here?
+01:04:53  No, everything's here. The police have kindly provided us with a list.
+01:04:58  Sure ain't nothin' here worth no quarter of a million dollars.
+01:05:01  Not unless we're blind.
+01:05:03  I keep telling myself we've stolen a great deal of money...
+01:05:07  but up to now I've yet to see a penny of it.
+01:05:10  You think maybe we're fishin' up the wrong stream?
+01:05:14  Meaning what?
+01:05:16  Suppose one of us has it. You know, like the man says.
+01:05:20  Now, that'd be mighty distasteful...
+01:05:22  us bein' veterans of the same war and all.
+01:05:25  Well, you know I'd tell you if I had it.
+01:05:30  Oh, naturally. Just like I'd tell you if I had it.
+01:05:33  Naturally.
+01:05:35  And that goes for Herman, too.
+01:05:38  Naturally.
+01:05:44  He's all right, Sylvie. Honestly.
+01:05:46  Just hurry over as soon as you can. Okay. Good-bye.
+01:05:51  Now, if you had a treasure, where would you hide it?
+01:05:56  I would bury it in the garden.
+01:05:58  Swell, but this man doesn't have a garden.
+01:06:01  - Oh, neither do I. - You don't?
+01:06:03  Well, if you had to hide it in this room, where would you put it?
+01:06:08  - Up there. - On top of that cupboard?
+01:06:10  You know something? You may be right.
+01:06:18  Oh, I hope I don't find any hairy little things living up here.
+01:06:23  Hey, there is something. And it's heavy.
+01:06:26  I found it! I found it! I found it!
+01:06:28  If you think you're getting credit for this, you're crazy.
+01:06:31  We won! We won! We won!
+01:06:34  We won! We won! We won! We won!
+01:06:38  We found it! We found it!
+01:06:40  - Did you find it? - No.
+01:06:42  - What do you mean, no? - The kid was yellin'.
+01:06:45  Up there. It's up there.
+01:06:48  Believe me, there's nothing up there.
+01:06:51  Yeah?
+01:06:55  Oh!
+01:07:09  Oh! Jumpin'frijoles.
+01:07:12  It's Herman's spare.
+01:07:16  - Where is he? - He's over in my room.
+01:07:37  You'd better take the boy out in the hall.
+01:07:48  Oh, now, who would've done a mean thing like that?
+01:07:54  I'm not quite sure.
+01:07:56  Well, this ain't my room.
+01:07:58  Mine neither.
+01:08:00  Oh, the police aren't going to like this a bit. Tsk, tsk, tsk.
+01:08:03  We could dry him off and take him down the hall to his own room.
+01:08:08  He really doesn't look too bad.
+01:08:10  Oh, poor old Herman.
+01:08:12  Seems like him and good luck always was strangers.
+01:08:16  Well, maybe now he'll meet up with his other hand someplace.
+01:08:29  A man drowned in his bed?
+01:08:31  Impossible.
+01:08:33  And in his pajamas - the second one in his pajamas.
+01:08:36  C'est trop stupide.
+01:08:38  Stop lying to me.
+01:08:40  This nose tells me when you are lying.
+01:08:43  It is never mistaken, not in 23 years.
+01:08:46  This nose will make me commissaire of police.
+01:08:49  Mr. Dyle, or Mr. Joshua- Which is it?
+01:08:53  Dyle.
+01:08:55  And yet you registered in Megève as Mr. Joshua.
+01:08:59  Didn't you know it was against the law to register under an assumed name?
+01:09:03  - No, I didn't. - It's done in America all the time.
+01:09:08  None of you will be permitted to leave Paris...
+01:09:10  until this matter is cleared up.
+01:09:12  Only I warn you, I will be watching.
+01:09:16  We use the guillotine in this country.
+01:09:20  I have always suspected that the blade coming down...
+01:09:24  causes no more than a slight tickling sensation...
+01:09:27  on the back of the neck.
+01:09:30  It is only a guess, of course.
+01:09:32  I hope none of you ever finds out for certain.
+01:09:42  Who do you think did it?
+01:09:44  - Gideon? - Possibly.
+01:09:47  - Or Tex? - Possibly.
+01:09:50  - You're a fat lot of help. - That's right.
+01:09:52  - Can I have one of those? - One of what?
+01:09:54  - I think Tex did it. - Oh.
+01:09:56  - Vanille et chocolat, s'il vous plait. - Why do you think Tex did it?
+01:09:59  Because I really suspect Gideon...
+01:10:01  and it's always the person you don't suspect.
+01:10:03  Do women think it feminine to be so illogical, or can't they help it?
+01:10:07  What's so illogical about that?
+01:10:09  You just said it's always the one you don't suspect.
+01:10:12  You suspect Gideon, therefore it must be Tex.
+01:10:14  On the other hand, if you suspect Tex it must be the other fella, Gideon.
+01:10:19  - I guess they just can't help it. - Hmm?
+01:10:21  - Who? - Women.
+01:10:23  Oh.
+01:10:25  You know, I can't help feeling rather sorry for Scobie.
+01:10:29  Wouldn't it be nice if we were like that?
+01:10:31  - What, like Scobie? - No. Gene Kelly.
+01:10:33  Remember when he danced down here by the river in An American in Paris...
+01:10:36  without a care in the world?
+01:10:38  - Hmm. - You know, this is good. Want some?
+01:10:41  - Uh - - Oh!
+01:10:44  No, thanks.
+01:10:46  I guess you don't either. Here, give me that.
+01:10:50  I'm sorry.
+01:10:52  Alex, I'm scared.
+01:10:55  Yes, I know.
+01:10:57  I can't think of any reason why he was killed.
+01:11:00  Well, perhaps someone thought that four shares were too many.
+01:11:03  What makes you think that this someone is going to be satisfied with three?
+01:11:07  - He wants it all. That means we're in his way, too. - That's right.
+01:11:12  We've got to do something. I mean, any minute now we could be assassinated.
+01:11:16  Would you do anything like that?
+01:11:18  What, assassinate someone?
+01:11:21  No. Swing down from there on a rope to save the woman you love.
+01:11:24  Like the hunchback of Notre Dame.
+01:11:26  Uh - Huh?
+01:11:28  Who put that there?
+01:11:34  - Hurry up and change. I'm starved. - Let me know what you want to eat...
+01:11:38  so I can pick out a suit that matches.
+01:11:40  Ha, ha, ha, ha.
+01:11:50  Uh-uh.
+01:11:52  What do you want?
+01:11:54  It's the house detective. Why don't you have a girl in there?
+01:11:57  God, you're a pest.
+01:11:59  - Can I come in? - No. I'm going to take a bath.
+01:12:02  Wouldn't it be better if you did it in here?
+01:12:05  - What for? - Well, I wouldn't want to use that tub.
+01:12:09  Anyway, I don't want to be alone. I'm afraid.
+01:12:12  You're only next door. If anything happens, holler.
+01:12:21  Reggie?
+01:12:23  Got you. Ha, ha.
+01:12:26  Did you ever hear the story of the boy who cried wolf?
+01:12:28  The shower's in there.
+01:12:31  - Oh, come on, open the door. - This is a ludicrous situation.
+01:12:34  I can think of a dozen men who are just longing to use my shower.
+01:12:38  - Why don't you call one of them? - I dare you.
+01:12:41  Oh, you're a nut.
+01:12:46  - What are you doing? - Taking off my shoes.
+01:12:49  Did you ever hear of anyone taking a shower with their shoes on?
+01:12:55  I usually sing a medley of old favorites when I'm in the shower.
+01:12:59  - Any requests? - Shut the door.
+01:13:02  I'm afraid I don't know that one, miss. Well -
+01:13:06  - Shut the door. - Why?
+01:13:08  Come in and watch.
+01:13:22  Drip-dry.
+01:13:25  How often do you go through this little ritual?
+01:13:28  Oh, every day. The manufacturer recommends it.
+01:13:31  I don't believe it.
+01:13:33  Oh, yes, it's - Wait a minute.
+01:13:36  Here's the label.
+01:13:39  Look at the small print.
+01:13:42  "Wearing this suit during washing...
+01:13:44  helps protect its shape. "
+01:13:50  Whoo!
+01:13:53  Waterproof.
+01:14:00  Wait.
+01:14:03  Acro-nylon. Fibrous resistant.
+01:14:05  Plastic. Rustproof. Fireproof. Proof-proof.
+01:14:09  - You're the nut. - Nut-proof.
+01:14:17  - Yes? - Mrs. Lampert? Bartholomew.
+01:14:20  I spoke to Washington, Mrs. Lampert.
+01:14:22  Go ahead, Mr. Bartholomew. I'm listening.
+01:14:25  Well, I told them what you said about this man being Carson Dyle's brother.
+01:14:30  I asked them what they knew about it, and they told me.
+01:14:33  You're not gonna like this, Mrs. Lampert.
+01:14:35  Carson Dyle had no brother.
+01:14:40  - Mrs. Lampert? - Are you sure there's no mistake?
+01:14:43  None whatsoever. Please be careful, Mrs. Lampert.
+01:14:46  Bye.
+01:14:57  I left all my drip-dry dripping. Is that all right?
+01:15:00  What's the matter? Is something wrong?
+01:15:03  You're probably weak from hunger.
+01:15:05  You've only eaten five times today.
+01:15:07  I'll get someone to fix up my suit quickly and take you out to dinner.
+01:15:11  Let's go somewhere crowded. I feel like a lot of people.
+01:15:24  Hey, you know, this thing is still damp.
+01:15:30  You haven't spoken a word for 20 minutes.
+01:15:34  I was thinking about Charles and Scobie and who's going to be next.
+01:15:37  Me?
+01:15:39  I don't suppose you know who the murderer is, do you?
+01:15:42  No. Not yet.
+01:15:44  Whoever's left alive at the end will pretty much have sewn up the nomination, don't you think?
+01:15:49  What are you trying to say, that I might have killed Charles and Scobie?
+01:15:52  What do I have to do to satisfy you? Become the next victim?
+01:15:55  - It's a start, anyway. - Oh.
+01:15:58  I can't understand you at all.
+01:16:00  One minute you're chasing me around the shower room.
+01:16:02  The next minute you're accusing me of murder.
+01:16:05  Carson Dyle had no brother.
+01:16:12  Oh, I can explain that, if you'll just listen.
+01:16:15  Well, I can't very well leave without a pair of water wings, can I?
+01:16:18  - All right, get set for the story of my life. - Fiction or nonfiction?
+01:16:22  - Eh -Why don't you shut up? - Well!
+01:16:25  - Are you going to listen? - Go on.
+01:16:28  All right.
+01:16:30  Now, when I was a young man, my father expected me to go into his business.
+01:16:35  Umbrella frames. That's what he made.
+01:16:38  A sensible business, I suppose, but I didn't have the sense in those days to be sensible.
+01:16:42  I suppose all this is leading somewhere.
+01:16:44  Well, it led me away from umbrella frames, for one thing.
+01:16:48  But that left me without any honest means of support.
+01:16:51  What do you mean?
+01:16:53  Well, in this highly competitive world...
+01:16:55  when a man has no profession, there isn't much choice...
+01:16:58  so I began looking for people who had more money than they needed...
+01:17:02  including some they'd barely miss.
+01:17:04  You mean you're a thief?
+01:17:07  Well, that's not exactly the term I'd have chosen...
+01:17:09  but it sort of captures the spirit of the thing.
+01:17:13  I don't believe it.
+01:17:17  I can't really blame you now.
+01:17:19  But I do believe it. That's what I don't believe.
+01:17:22  So it's good-bye, Alexander Dyle, welcome home, Peter Joshua.
+01:17:27  Sorry. The name's Adam Canfield.
+01:17:29  - Adam Canfield? - Mm-hmm.
+01:17:33  Wonderful. Do you realize you've had three names in the past two days?
+01:17:37  I don't even know who I'm talking to anymore.
+01:17:39  - Well, the man's the same, even if the name isn't. - No, he isn't.
+01:17:43  - Adam Canfield is a crook, and I want to know why. - Well, it's simple.
+01:17:46  I like what I do. I enjoy my work.
+01:17:48  There aren't many men who love their work as much as I do.
+01:17:51  You look around sometime.
+01:17:54  Is there a Mrs. Canfield?
+01:17:57  - Yes, but we're divorced. - "But we're divorced. "
+01:18:00  - That's right. Now go and eat your dinner. - Oh, I could eat a horse.
+01:18:04  I think that's what you ordered.
+01:18:06  Don't you dare be civil with me after leading me on like this.
+01:18:09  - How did I lead you on? - Oh, all that marvelous rejection.
+01:18:13  You knew I couldn't resist it.
+01:18:15  - Now it turns out all you're interested in is the money. - That's right.
+01:18:18  - Oh. - Well, what would you like me to say?
+01:18:21  That a pretty girl with an outrageous manner means more to an old pro like me...
+01:18:24  than a quarter of a million dollars?
+01:18:26  - I don't suppose so. - It's a toss-up, I can tell you that.
+01:18:30  Hmm.
+01:18:32  - What? - Hasn't it occurred to you...
+01:18:35  that I'm having a tough time keeping my hands off you?
+01:18:42  - Oh, you should see your face. - What's the matter with it?
+01:18:46  It's lovely.
+01:18:47  Ohh.
+01:18:50  Now what's the trouble?
+01:18:53  I'm not hungry anymore. Isn't it glorious?
+01:18:57  - Adam! - It's all right. Come and look.
+01:19:01  For her Romeo came
+01:19:07  And
+01:19:10  It was closing night
+01:19:15  The ending of
+01:19:18  You don't look so bad in this light.
+01:19:21  Why do you think I brought you here?
+01:19:24  Maybe you wanted me to see the kind of work...
+01:19:26  the competition was turning out.
+01:19:28  Pretty good, huh?
+01:19:30  I taught them everything they do.
+01:19:33  Oh, did they do that kind of thing way back in your day?
+01:19:38  Sure. How do you think I got here?
+01:19:41  I hear it still
+01:19:44  I always will
+01:19:46  - Not allowed to kiss back, huh? - Oh, no.
+01:19:49  Doctor said it was bad for my thermostat. Mm-hmm.
+01:19:56  Charade
+01:20:06  Well, when you come on, you come on, don't you?
+01:20:09  Well, come on.
+01:20:28  Yeah.
+01:20:30  Hmm?
+01:20:33  In the lobby?
+01:20:39  Are you out of your mind or something? It's 3:30 in the morning.
+01:20:45  You mean it?
+01:20:49  All right. All right, I'll be right down. Wait a minute.
+01:21:30  H - H-Hey, turn on the lights!
+01:21:41  Hey, how do you stop this thing?
+01:22:03  Three of them, all in their pajamas? C'est ridicule.
+01:22:06  What is it, some new American fad?
+01:22:09  And now your friend who lives here, uh, the one from Texas...
+01:22:12  he has disappeared into thin air.
+01:22:15  - Where is he? - I wish I knew.
+01:22:18  Madame?
+01:22:21  Tell me, Mr. Dyle. Where were you at 3:30 a. m.
+01:22:25  In my room, asleep.
+01:22:28  - And you, Mrs. Lampert? - I was, too.
+01:22:30  In Mr. Dyle's room?
+01:22:32  No, in my room.
+01:22:35  Obviously you're telling the truth...
+01:22:38  for why would you invent such a ridiculous story?
+01:22:43  And if I were you, I wouldn't stay in my pajamas.
+01:22:46  Good night.
+01:22:50  Well, that wraps it up. Tex has the money.
+01:22:53  - Go to bed. I'll let you know when I've found him. - You're gonna go looking for him now?
+01:22:57  If the police find him first, they're not going to turn over that quarter of a million to us.
+01:23:01  - Oh, Adam - - Go to bed and bolt your door.
+01:23:11  - Yeah? - Now you listen to me, Dyle.
+01:23:14  I know who's got that money, man, and I want my share.
+01:23:18  Seems to be growin' and growin' every day. Well, I ain't disappearin' till I get it.
+01:23:22  - Where are you, Tex? - Come on, man.
+01:23:25  Look, my mama didn't raise no stupid children.
+01:23:28  I'll tell you what.
+01:23:30  You wanna find me...
+01:23:32  you just look over your shoulder...
+01:23:34  'cause from now on I'm gonna be right behind you.
+01:23:48  Open up.
+01:23:54  - I think I was wrong about Tex having the money. - Why?
+01:23:58  I just heard from him. He's still hungry.
+01:24:01  That means killing Gideon didn't get it for him.
+01:24:04  So he's narrowed it down to us. You've got it.
+01:24:08  But I've looked everywhere. You know I have.
+01:24:10  Where's the airlines bag?
+01:24:12  - In the wardrobe. - Get it.
+01:24:15  Lord, you're obstinate.
+01:24:17  Charles must have had it with him on the train when Tex killed him.
+01:24:20  Thanks.
+01:24:23  Everybody and his Aunt Lillian's been through that bag...
+01:24:26  including me.
+01:24:28  - Okay, we'll do it again. - I've been into it at least once a day.
+01:24:31  Somebody would have seen it.
+01:24:35  It's there, Reggie. We're looking at it right now.
+01:24:39  Something on that bed is worth a quarter of a million dollars.
+01:24:41  - But what? - I don't know. I don't know.
+01:24:45  Four passports. No.
+01:24:50  Steamship ticket.
+01:24:53  - Anything in there? - Nothing.
+01:24:55  Wallet.
+01:24:59  Comb? No.
+01:25:02  A fountain pen.
+01:25:07  What about that key?
+01:25:09  To the apartment. Matches mine exactly.
+01:25:11  Oh.
+01:25:14  I bet you don't really need those.
+01:25:18  You need them.
+01:25:23  This still doesn't make sense, but it isn't worth a quarter of a million dollars either.
+01:25:30  - Wait a minute. - What?
+01:25:32  - The tooth powder. - What about it?
+01:25:34  Could you recognize heroin ust by the taste of it?
+01:25:43  Heroin.
+01:25:45  - Peppermint-flavored heroin. - Hmm.
+01:25:49  Well, I guess that's it.
+01:25:51  Dead end.
+01:25:53  Well, go to bed. You've gotta go to work in the morning.
+01:25:56  There's nothing more we can do tonight.
+01:25:59  I love you, Adam.
+01:26:03  Yes, you told me.
+01:26:05  No. The last time I said, "I love you, Alex. "
+01:26:08  Oh.
+01:26:10  Oh.
+01:26:24  - Hold it. They're recognizing Great Britain. - Oh, la vache.
+01:26:27  Mr. Chairman, fellow delegates...
+01:26:29  and my distinguished colleague from Italy.
+01:26:32  Her Majesty's delegation has listened with great patience to the Southern European-
+01:26:36  - Oh, are you on? - No, it's all right. What's wrong, Adam?
+01:26:38  Nothing. I think I've found something.
+01:26:40  I was snooping around Tex's room and came across this in the wastebasket.
+01:26:43  I stuck it together again.
+01:26:45  That's the receipt Grandpierre gave me for Charles's things.
+01:26:48  - I don't see how that's going to - - You're not looking.
+01:26:50  When we went through the airlines bag, something was missing - "un agenda. "
+01:26:54  That's an appointment book, isn't it? It wasn't there.
+01:26:58  That's right.
+01:27:00  I remember Grandpierre looking through it...
+01:27:02  but there was nothing in it the police thought was very important.
+01:27:05  Can you remember anything in it at all?
+01:27:07  Well, it did say something about Charles's last appointment.
+01:27:10  With whom? Where?
+01:27:12  - I think it only said where. - Come on, Reggie, think.
+01:27:15  This may be what we're looking for.
+01:27:17  Adam, that money doesn't belong to us.
+01:27:20  - If we keep it, we'll be breaking the law. - Nonsense. We didn't steal it.
+01:27:23  - There's no law against stealing stolen money. - Of course there is.
+01:27:26  - There is? - Yes.
+01:27:28  When did they pass such a silly law? Think, Reggie.
+01:27:30  - What was in that appointment book? - Oh, it was a place or street corner or something.
+01:27:34  Watch it. I'm on.
+01:27:49  Of- Of the Western Hemisphere conference -
+01:27:54  Of the Western Hemisphere conference...
+01:27:57  held on March 22-
+01:27:59  No, wait! It was last Thursday, 5:00...
+01:28:01  the Jardins des Champs-Élysées.
+01:28:04  That's it, Adam! The gardens!
+01:28:06  Well, it's Thursday today, and it's almost 5:00, so come on.
+01:28:10  It's all right, gentlemen. Carry on.
+01:28:15  Now what?
+01:28:17  5:00, Thursday, the gardens.
+01:28:20  Must be something around here.
+01:28:22  Charles's appointment was last week.
+01:28:24  - Yes, I know, but this is all we've got left. - You're not kidding.
+01:28:27  Ten minutes ago I had a job.
+01:28:30  Now you've got another job, so stop grumbling and start looking.
+01:28:33  I'll take that side. You poke around over here.
+01:29:15  It's hopeless. I don't even know what we're looking for.
+01:29:18  I don't think Tex does either.
+01:29:20  - Tex? Is he here? - Look.
+01:29:28  I'm going to see what he's up to. You stay here.
+01:29:31  Be careful, Adam. He's already killed three men.
+01:30:41  Wait! Wait!
+01:30:43  Taxi!
+01:30:45  Look out.
+01:31:05  All right, where's the letter?
+01:31:08  The letter, huh? It ain't worth nothin'.
+01:31:12  You know what I mean. The envelope with the stamps on it.
+01:31:15  I want it.
+01:31:17  You greenhorn.
+01:31:20  Why, you thick-skulled, harebrained, half-witted greenhorn.
+01:31:24  And they was both too smart for us.
+01:31:27  - What are you talking about? - First her husband, now her.
+01:31:31  She batted all of them big eyes at you...
+01:31:33  and you fell for it like an egg from a tall chicken.
+01:31:38  You want the envelope?
+01:31:40  There. You take it. It's all yours.
+01:31:47  You killed all three of'em for nothin'!
+01:31:52  You greenhorn!
+01:31:54  You block-headedjackass!
+01:31:57  You nincompoop!
+01:32:03  Sylvie! What are you doing here?
+01:32:05  I'm waiting for Jean-Louis.
+01:32:07  Oh. What's he up to?
+01:32:09  He was so excited when he got the stamps you gave him this morning.
+01:32:13  - He said he'd never seen any like them. - I'm glad.
+01:32:15  - What's all this? - The stamp market.
+01:32:17  It's there every Thursday afternoon.
+01:32:20  That's where Jean-Louis trades his stamps.
+01:32:23  - Good Lord, where is he? - What's the matter, chérie?
+01:32:26  The stamps! They're worth a fortune!
+01:32:28  - What? - A fortune! Come on!
+01:32:38  - Oh, I don't see him anywhere. - We'll separate.
+01:32:41  - You look over there. - Okay.
+01:32:47  Jean-Louis.
+01:32:51  Jean-Louis.
+01:32:53  Jean-Louis!
+01:33:03  Jean-Louis.
+01:33:05  Jean-Louis.
+01:33:07  Reggie. Reggie.
+01:33:13  Jean-Louis, thank heaven. Do you have the -
+01:33:17  - What's this? - A man gave me all those for only three.
+01:33:21  A man? Oh, no, Jean-Louis. Who? Where?
+01:33:28  Vite, mon chéri. Vite.
+01:33:31  - Là-bas. - Come on.
+01:33:37  - Oh, but he's gone. - I don't blame him.
+01:33:40  Entrez.
+01:33:44  - Monsieur Felix? - Oui.
+01:33:48  I was expecting you. I knew you would come.
+01:33:51  Look at them, madame.
+01:33:53  Have you ever, in your entire life, seen anything so beautiful?
+01:33:57  I'm sorry. I don't know anything about stamps.
+01:34:00  I know them as one knows his own face, though I had never seen them.
+01:34:05  This one, a Swedish four shilling...
+01:34:07  called Den Gula Fyraskillingen...
+01:34:09  printed in 1854.
+01:34:11  - What is it worth? - Oh, the money is unimportant.
+01:34:15  I'm afraid it's very important.
+01:34:17  Well, in your money, perhaps $85,000.
+01:34:21  - May I sit down? - Yes.
+01:34:23  - And the blue one? - Oh, it's called The Hawaiian Blue.
+01:34:26  In 1894, the owner was murdered by a rival collector...
+01:34:30  who was obsessed to own it.
+01:34:32  And what is its value today?
+01:34:34  65,000.
+01:34:36  - And the last one. - Ah, the best for last.
+01:34:40  Le chef-d'uvre de la collection. The masterpiece.
+01:34:43  The most valuable stamp in the world.
+01:34:46  It's called the Gazette Maldave.
+01:34:48  It was printed by hand on colored paper and marked with the initials of the printer.
+01:34:53  Today it has a value of $ 100,000.
+01:34:58  I'm not a thief, madame.
+01:35:01  I knew there was some mistake.
+01:35:07  You gave the boy a great many stamps in return.
+01:35:10  - Are they for sale now? - Let me see.
+01:35:12  350 European, 200 Asian...
+01:35:14  175 American, 100 African...
+01:35:17  and 12 Princess Grace commemorative...
+01:35:20  which comes to 10 francs.
+01:35:24  And don't forget these.
+01:35:27  Thank you.
+01:35:29  - I'm sorry. - Oh, no.
+01:35:31  For a few minutes they were mine. That is enough.
+01:35:40  Adam? Adam?
+01:36:25  - Hello? - Mr. Bartholomew?
+01:36:28  Yes.
+01:36:30  Tex is dead. Smothered.
+01:36:35  And Adam did it. He killed them all.
+01:36:39  - Are you sure? - Yes, I'm sure.
+01:36:42  Tex wrote the word "Dyle" before he died.
+01:36:48  He's the murderer, I tell you.
+01:36:50  Wait a minute, Mrs. Lampert. You'd better give that to me again.
+01:36:54  It was the stamps on the letter Charles had with him on the train.
+01:36:57  They were in plain view all the time, but no one bothered to look at the envelope.
+01:37:01  Mrs. Lampert, listen to me. You're not safe as long as you have these stamps.
+01:37:04  Let's see. Do you know the center garden at the Palais Royale?
+01:37:08  - Yes. The colonnade? - Yes, by the colonnade.
+01:37:11  - As fast as you can get there. Hurry, Mrs. Lampert. - I'm leaving right away. Good-bye.
+01:37:30  Reggie! The stamps! Where are they? Reggie! Wait!
+01:37:33  So you can kill me, too? Tex is dead. He wrote "Dyle" on the carpet.
+01:37:36  - I'm not Dyle. You know that. - But Tex didn't know it. You're a murderer.
+01:37:39  Reggie, I want those stamps!
+01:37:41  - Palais Royale, vite. - Je suis occupé.
+01:37:44  - Mais c'est très urgent. - Occupé.
+01:38:23  Whoa! Billet, monsieur.
+01:40:27  Oh!
+01:40:51  American Embassy.
+01:40:53  A-American Embassy?
+01:40:56  Uh, Mr. Bartholomew's office, please.
+01:41:00  - Would you speak a little louder, please? - I can't speak any louder.
+01:41:04  Mr. Hamilton Bartholomew.
+01:41:06  I'm sorry. Mr. Bartholomew has left for the day.
+01:41:09  But someone's trying to kill me.
+01:41:13  - What? - Kill me!
+01:41:15  You've got to get word to him right away.
+01:41:18  He's - He's in the center garden of the Palais Royale near the colonnade.
+01:41:22  Tell him I'm trapped in a phone booth right below him in the metro station.
+01:41:25  The name's Lampert.
+01:42:11  - Hello? - Hello. Mr. Bartholomew?
+01:42:13  - Yes. - There was a call for you ust now, Mr. Bartholomew.
+01:42:17  It sounded quite urgent. A Mrs. Lampert.
+01:42:19  Lampert? I don't know any Mrs. Lampert.
+01:42:22  She says she's trapped in a metro station and someone's trying to kill her.
+01:42:26  Trying to kill her? Who does she think I am, the C.I.A.
+01:42:31  All right, I guess you'd better call the French police.
+01:43:26  Mr. Bartholomew! Mr. Bartholomew!
+01:43:29  - Help me! - Reggie, stop.
+01:43:32  That man is Carson Dyle.
+01:43:36  We all know Carson Dyle is dead, Mrs. Lampert.
+01:43:39  - I tell you, he's Carson Dyle. - Now,you're not gonna believe him.
+01:43:42  Bring those stamps over here. He's trying to trick you again.
+01:43:45  Tex recognized him. That's why he wrote Dyle.
+01:43:49  - If you take him those stamps, he'll kill you, too. - Mrs. Lampert...
+01:43:53  if I'm who he says I am, what's preventing me from killing you right now?
+01:43:57  Because he'd have to come out to get the stamps, and he knows he'd never make it.
+01:44:00  Mrs. Lampert, he wants the money for himself.
+01:44:03  That's all he's ever wanted.
+01:44:06  - He's with the C.I.A. I saw him at the embassy. - I tell you, he's Carson Dyle.
+01:44:09  That's right, Mrs. Lampert. That's right.
+01:44:12  I'm a dead man. Look at me.
+01:44:18  Oh, I don't know who anybody is.
+01:44:20  Reggie, I beg you.
+01:44:22  Just trust me once more.
+01:44:24  Why should I?
+01:44:27  I can't think of a reason in the world why you should.
+01:44:36  Stop right now, Mrs. Lampert, or I'll kill you.
+01:44:38  It won't get you the stamps, Dyle. You'll have to come out to get them...
+01:44:42  and I'm not likely to miss at this range.
+01:44:44  Maybe not, but it takes a lot of bullets to kill me.
+01:44:47  They left me there with five of them in my legs and my stomach.
+01:44:50  Mrs. Lampert, they knew I was alive, but they left me there.
+01:44:53  I spent 10 months in a German prison camp with nothing to stop the pain.
+01:44:56  They left me there, Mrs. Lampert. They deserved to die.
+01:44:58  - But I had nothing to do with it. - You've got the money now. It belongs to me.
+01:45:02  Mrs. Lampert, they knew I was still alive, but they left me there.
+01:45:06  That's why I had to kill them, all four of them.
+01:45:09  Please believe me. I'll kill you, too. It won't make any difference.
+01:45:14  It's no use. You're running out of time.
+01:45:18  I've come too far to turn back. I swear, I'll kill you.
+01:45:24  Make up your mind, Mrs. Lampert. Now.
+01:45:26  Adam!
+01:47:49  All right.
+01:47:52  I know you're in there, Mrs. Lampert. Come on out.
+01:48:12  Do you hear me? Come on out.
+01:48:27  I don't want to kill you, but I will.
+01:48:35  Come on out.
+01:49:13  The game is over, Mrs. Lampert.
+01:49:48  You didn't have to chase me so hard.
+01:49:52  - That one's done. Do this one. - Oh.
+01:49:55  I'm sorry I thought you were the murderer...
+01:49:58  but how was I to know he was as big a liar as you are?
+01:50:01  Is that all the gratitude I get for saving your hide?
+01:50:04  - Rub your own blinking foot. - The truth now. Was it my hide, or those stamps?
+01:50:09  What a terrible thing to say. How could you think that?
+01:50:12  Then prove it to me.
+01:50:14  Tell me to go to the embassy first thing in the morning and turn in those stamps.
+01:50:20  - I said, tell me to go to the embassy first - - I heard you, I heard you.
+01:50:24  Then say it.
+01:50:26  Now, Reggie, listen to me.
+01:50:29  - There's something I'd like to explain. - Never mind. I'll go by myself.
+01:50:32  What makes you think they're even interested? It's only a quarter million.
+01:50:35  It'll cost more than that for them to fix their bookkeeping. As a taxpayer-
+01:50:39  Who's a taxpayer? Crooks don't pay taxes.
+01:50:42  - Excuse me, soldier- - Marine, ma'am.
+01:50:44  Forgive me. Who would I see regarding the return of stolen government money?
+01:50:48  You might try the Treasury Department.
+01:50:50  Room 217, second floor, Mr. Cruikshank.
+01:50:52  217. Thank you, marine.
+01:51:01  Uh - Uh, do you mind if I don't go in with you?
+01:51:04  The sight of all that money being given away might make me break out.
+01:51:10  Mr. Cruikshank, please. My name is Lampert.
+01:51:13  Yes.
+01:51:15  - Mr. Cruikshank, a Miss Lamp - - Mrs.
+01:51:18  Mrs. Lampert to see you.
+01:51:20  - Yes, sir. Go right in. - Thank you.
+01:51:33  Of all the mean...
+01:51:37  rotten...
+01:51:39  contemptible, crooked -
+01:51:41  Crooked? I should think you'd be glad to find out I'm not crooked.
+01:51:45  You can't even be honest about being dishonest.
+01:51:47  Why didn't you say something?
+01:51:49  - We're not allowed to tell. Come on, give me the stamps. - Hmm.
+01:51:54  Wait a minute. How did Carson Dyle get an office in this building anyway?
+01:51:58  - When did you meet him? What time of day, I mean. - About 1:00.
+01:52:01  The lunch hour. Probably worked it out in advance.
+01:52:05  Found an office usually left open and moved in for the time you were here.
+01:52:08  Then how do I know this is your office?
+01:52:12  Mrs. Foster, take a memo to Bartholomew in Security recommending -
+01:52:17  Bartholomew.
+01:52:19  Recommending that embassy offices be kept locked during the lunch hour.
+01:52:22  Mmm. Starting with his own.
+01:52:25  - Give me the stamps. Come on. - What's your first name today?
+01:52:28  - Brian. - Brian Cruikshank.
+01:52:30  Serves me right if I get stuck with that one.
+01:52:33  - Who asked you to get stuck with any of them? - Is there a Mrs. Cruikshank?
+01:52:36  - Yes. - But we're divorced.
+01:52:38  No.
+01:52:40  Oh.
+01:52:44  My mother. She lives in Detroit.
+01:52:46  You'd like her. She'd like you, too. Come on, give me those stamps.
+01:52:49  Not until you prove to me that you're really Brian Cruikshank.
+01:52:53  One day next week I'll put it on a marriage license. How about that?
+01:52:56  Quit stalling. I want some identification now.
+01:52:58  - I wouldn't lie on a license. - You can't prove it. You're still trying to -
+01:53:02  "Marriage license"?
+01:53:05  Did you say "marriage license"?
+01:53:07  Don't change the subject. Just give me the stamps.
+01:53:10  Oh, I love you, Adam, Alex, Peter, Brian, whatever your name is.
+01:53:15  Oh, I love you.
+01:53:17  I hope we have a lot of boys.
+01:53:19  We can name them all after you.
+01:53:21  Well, before we start that, may I have the stamps?

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_008",
+  "annotations": [
+    {
+      "timestamp": "00:14:39",
+      "category": "craft",
+      "title": "The drip-dry seed",
+      "body": "'That's all right. It's a drip-dry.' Watch this line. Peter says it as a throwaway in the empty apartment as he comforts Reggie about getting his suit wet. An hour later — at 01:13:00 — the entire shower-with-suit-on physical-comedy set piece will pay it off. Stone is screenwriting on a 60-minute fuse, planting his rom-com biggest gag in his weakest emotional scene because he knows you'll only remember the line if it bothered you slightly the first time.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:14:53",
+      "category": "theme",
+      "title": "Hepburn's working-woman job is unusual",
+      "body": "Reggie says she'll go back to her old job: simultaneous translator at EURESCO. The film treats this as obvious, but a 1963 American leading lady with a competent multilingual job — French to English in real time — is structurally unusual. Most Hepburn romances of the period gave her princesses, fashion students, or rich-girl ingenues. Stone's screenplay puts her in a UN-style headset and makes her professional skill the reason she has options at all.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

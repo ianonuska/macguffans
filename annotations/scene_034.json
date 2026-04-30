@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_034",
+  "annotations": [
+    {
+      "timestamp": "00:49:40",
+      "category": "reference",
+      "title": "Dylan Thomas, first recitation",
+      "body": "\"Do Not Go Gentle into That Good Night\" is a villanelle Dylan Thomas wrote in 1947 for his dying father. It's a strict form — nineteen lines, two repeating refrains, ABA rhyme — and it's about refusing death on behalf of someone who no longer has the strength to refuse it themselves. That context matters. Brand is sending his daughter away, almost certainly for good, and the poem he chooses is the poem a son writes for a father at the end. Caine will come back to this poem twice more in the film, and it will mean something different each time. Count the recitations.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:49:29",
+      "category": "theme",
+      "title": "\"Look after my family, will you, please, sir?\"",
+      "body": "Cooper is asking Brand to take care of his kids while he's gone. Brand, who is about to send him on a mission he already knows is a one-way trip, says \"we'll be waiting for you when you get back.\" The exchange reads as tender mentor-to-protégé. What it actually is, on a rewatch, is a lie and a response to a lie. Both men are making promises that the physics of the mission makes impossible to keep, and only one of them knows it.",
+      "spoiler_safe": false,
+      "confidence": "medium"
+    }
+  ]
+}

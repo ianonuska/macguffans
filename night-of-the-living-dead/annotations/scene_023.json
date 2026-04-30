@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_023",
+  "annotations": [
+    {
+      "timestamp": "00:55:33",
+      "category": "craft",
+      "title": "The founding move of found-footage horror",
+      "body": "Romero shot Charles Craig at a news desk in a way that is indistinguishable from how a 1968 network affiliate would have lit and framed its own anchor. Craig was a real Cincinnati radio newsman with on-air experience reading copy. The cadence, the affect, the bureaucratic language are exact mimicry. Audiences in October 1968 came out of the film genuinely uncertain about whether the broadcast inserts had been real news bulletins. No horror film had hidden the seam this completely. The technique would not be used again with this conviction until the 1990s.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:56:29",
+      "category": "reference",
+      "title": "Two minutes that established the modern zombie",
+      "body": "'It has been established that persons who have recently died have been returning to life and committing acts of murder.' Until Charles Craig says this on the television, the threat in the film could have been a virus, an invasion, a hallucination. After Charles Craig says it, the rules of the modern zombie are public: the dead reanimate, they hunger for the living, the bite is contagious, the only kill is the brain. Every zombie film made in English since 1968 \u2014 Dawn of the Dead, 28 Days Later, Train to Busan, World War Z, the entire Walking Dead and Last of Us franchises \u2014 is operating on the rule set this two-minute broadcast establishes.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:57:04",
+      "category": "history",
+      "title": "'Civil defense machinery has been organized'",
+      "body": "The list of rescue stations, the National Guard reference, the 'civil defense machinery' phrase \u2014 all of this is the actual vocabulary of mid-century American civil-defense planning, the same vocabulary the federal government had been using since the early 1950s in fallout-shelter pamphlets and 'duck and cover' filmstrips. Romero, who had been making industrial films in Pittsburgh, knew this vocabulary cold. The film is not parodying civil defense. It is showing civil defense failing at the thing civil defense was created to do.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_020",
+  "annotations": [
+    {
+      "timestamp": "00:43:00",
+      "category": "craft",
+      "title": "The film plants Karen and walks past her",
+      "body": "Karen's wound is mentioned, glanced at, and then dropped. The film does not telegraph it. There is no slow zoom on the bite mark, no orchestral cue, no character pausing in the doorway to look meaningfully at her. Romero plants the information at exactly the volume the audience can absorb without remembering it. This is the entire setup for the basement reveal, and it works because of how restrained the planting is. (Spoiler-safe: the film tells you what is going to happen, and you forget.)",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

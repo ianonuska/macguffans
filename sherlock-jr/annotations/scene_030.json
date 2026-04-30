@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_030",
+  "annotations": [
+    {
+      "timestamp": "00:40:50",
+      "category": "theme",
+      "title": "The case was solved by the woman who didn't read the book",
+      "body": "Remember scene 12. While the Boy was asleep dreaming about being the world's greatest detective, the actual case was being solved by the Girl walking into a pawnshop and asking a question. She arrives at the projection booth as the Real Detective of the film — and the film never makes a fuss about that fact, just lets her stand in the doorway and tell him with her hands. The dream was beautiful and useless. She is here because of common sense, which the dream does not need to teach.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

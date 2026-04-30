@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_023",
+  "annotations": [
+    {
+      "timestamp": "00:34:05",
+      "category": "production",
+      "title": "The whole facility is a spaceship",
+      "body": "The huge rotating cylinder Cooper walks around in isn't set dressing. It's Plan A: the thing the NASA centrifuge is inside will, if gravity can be solved, launch itself. The design is based on the O'Neill cylinder, a 1976 theoretical space habitat concept by physicist Gerard K. O'Neill, and the film keeps its promise about it later. The viewer who pays attention at this moment — \"this entire facility's a centrifuge\" — is being handed a physical setup that pays off in the film's final act.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:34:34",
+      "category": "theme",
+      "title": "Plan B is the species, not the people",
+      "body": "Five thousand fertilized eggs, ten incubated on arrival, exponential growth via surrogacy. It's a colony starter that contains the human genome but not a single actual living human being the crew would ever have known. Cooper reads this immediately — \"you just give up on them? My kids?\" — and the film doesn't pretend Plan B is a palatable fallback. This is where Interstellar draws its line: saving the species is not the same thing as saving the people. For the rest of the film, every character who picks Plan B over Plan A is knowingly choosing abstraction over faces.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

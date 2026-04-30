@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_015",
+  "candidates": {
+    "reference": [
+      {
+        "timestamp": "00:21:02",
+        "category": "reference",
+        "title": "Gravity as message echoes 2001's monolith",
+        "body": "Cooper's realization \u2014 \"It's not a ghost. It's gravity\" \u2014 mirrors the structure of 2001: A Space Odyssey, where an incomprehensible higher intelligence communicates through a physical artifact (the monolith) that reshapes the trajectory of human history. Nolan cited 2001 as a key touchstone, but where Kubrick's monolith is opaque and alien, Nolan's gravitational anomaly is domestic \u2014 lines of dust on a child's bedroom floor. The awe is the same; the scale is inverted. That's the argument Nolan is making against Kubrick: the cosmic doesn't have to feel cold.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:19:53",
+        "category": "reference",
+        "title": "Dust patterns channel Dorothea Lange's Dust Bowl",
+        "body": "The dust settling into strange lines on Murph's floor is doing double duty. On the plot level it's a gravitational anomaly, but visually it's an echo of 1930s Dust Bowl imagery \u2014 dust infiltrating every domestic surface, coating plates, filling lungs. Nolan watched Ken Burns's 2012 documentary The Dust Bowl before production, got permission to use its interview footage, and planted 500 acres of corn in Alberta to create dust storms on camera. The dust in this bedroom isn't just sci-fi; it's a visual rhyme with the real historical catastrophe the film's Earth sequences are modeled on.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:20:55",
+        "category": "reference",
+        "title": "Tarkovsky's Mirror lives in this room",
+        "body": "Nolan has said Andrei Tarkovsky's Mirror (1975) influenced \"elemental things in the story to do with wind and dust and water.\" This scene is where that influence is most legible. Mirror is a film about memory, parental absence, and the way physical phenomena \u2014 wind through a field, water on a table \u2014 carry emotional weight beyond their material cause. Here, dust on a bedroom floor does the same thing: it's both a natural event and a signal from an absent parent. Quentin Tarantino noticed it too, saying the elemental texture of Interstellar was \"something you expect from Tarkovsky or Malick, not a science fiction adventure movie.\"",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:21:02",
+        "category": "reference",
+        "title": "A poltergeist story turned inside out",
+        "body": "Murph's earlier line \u2014 \"I looked it up, it's called a poltergeist\" \u2014 places the film momentarily in the tradition of haunted-house narratives. But Cooper's declaration that it's gravity, not a ghost, is the film rejecting that genre in real time. Interstellar keeps the emotional architecture of a ghost story \u2014 something unseen is trying to communicate \u2014 while insisting the mechanism is physics, not the supernatural. It's the same move Carl Sagan made in Contact (1997), a film that shares DNA with Interstellar through producer Lynda Obst and consultant Kip Thorne, who both worked on both projects.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "science": [],
+    "production": [],
+    "history": [],
+    "craft": [],
+    "theme": []
+  }
+}

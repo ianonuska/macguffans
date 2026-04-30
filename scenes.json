@@ -1,0 +1,730 @@
+[
+  {
+    "scene_id": "scene_001",
+    "start_time": "00:00:00",
+    "end_time": "00:01:31",
+    "location": "Documentary interviews / title sequence",
+    "summary": "Elderly interviewees recall the era when everyone was a farmer, introducing the world of the film."
+  },
+  {
+    "scene_id": "scene_002",
+    "start_time": "00:01:31",
+    "end_time": "00:02:16",
+    "location": "Cooper's dream / Murph's bedroom",
+    "summary": "Cooper dreams of crashing a spacecraft, then wakes to find Murph who thought he was a ghost."
+  },
+  {
+    "scene_id": "scene_003",
+    "start_time": "00:02:16",
+    "end_time": "00:03:30",
+    "location": "Documentary interviews",
+    "summary": "Interviewees describe the blight, the dust storms, and the daily hardships of life on the dying Earth."
+  },
+  {
+    "scene_id": "scene_004",
+    "start_time": "00:03:30",
+    "end_time": "00:05:15",
+    "location": "Cooper farmhouse, kitchen",
+    "summary": "The Cooper family has breakfast; Murph claims a ghost knocked books off her shelf, and Cooper tells her to investigate scientifically."
+  },
+  {
+    "scene_id": "scene_005",
+    "start_time": "00:05:15",
+    "end_time": "00:06:32",
+    "location": "Country road / Cooper's truck",
+    "summary": "Cooper drives the kids to school; they get a flat tire and Murph asks why she was named after Murphy's Law."
+  },
+  {
+    "scene_id": "scene_006",
+    "start_time": "00:06:32",
+    "end_time": "00:08:01",
+    "location": "Open fields / sky above farmland",
+    "summary": "Cooper spots an Indian Air Force drone and chases it with Tom driving the truck, using a laptop to hack its controls."
+  },
+  {
+    "scene_id": "scene_007",
+    "start_time": "00:08:01",
+    "end_time": "00:09:32",
+    "location": "Reservoir / cornfield",
+    "summary": "Cooper and Murph land the drone by the reservoir; Cooper plans to repurpose its solar cells while Murph wants to let it go."
+  },
+  {
+    "scene_id": "scene_008",
+    "start_time": "00:09:32",
+    "end_time": "00:11:01",
+    "location": "School, conference room",
+    "summary": "At parent-teacher conferences, Cooper learns Tom's test scores won't qualify him for college and argues with the administrators."
+  },
+  {
+    "scene_id": "scene_009",
+    "start_time": "00:11:01",
+    "end_time": "00:13:16",
+    "location": "School, conference room",
+    "summary": "Miss Hanley reveals Murph was suspended for fighting over her old textbook about the Apollo missions, which the school claims were faked."
+  },
+  {
+    "scene_id": "scene_010",
+    "start_time": "00:13:16",
+    "end_time": "00:14:06",
+    "location": "School parking lot / Cooper farm, fields",
+    "summary": "Cooper tells Murph he got her suspended; he receives a radio call that his rebuilt combines have gone haywire due to a magnetic anomaly."
+  },
+  {
+    "scene_id": "scene_011",
+    "start_time": "00:14:06",
+    "end_time": "00:15:27",
+    "location": "Murph's bedroom",
+    "summary": "Murph shows Cooper her research on the ghost, having counted spaces between fallen books and attempted to decode them in Morse code."
+  },
+  {
+    "scene_id": "scene_012",
+    "start_time": "00:15:27",
+    "end_time": "00:17:01",
+    "location": "Cooper farmhouse, porch",
+    "summary": "Cooper and Donald discuss the compass anomaly, the state of the world, and Cooper's frustration at being a farmer instead of an explorer."
+  },
+  {
+    "scene_id": "scene_013",
+    "start_time": "00:17:01",
+    "end_time": "00:18:11",
+    "location": "Baseball stadium",
+    "summary": "Cooper takes the family to a baseball game; he talks to Tom about farming and his future."
+  },
+  {
+    "scene_id": "scene_014",
+    "start_time": "00:18:11",
+    "end_time": "00:19:53",
+    "location": "Baseball stadium / road home / Cooper farmhouse",
+    "summary": "A massive dust storm hits during the game; the family races home and Cooper discovers Murph left her window open."
+  },
+  {
+    "scene_id": "scene_015",
+    "start_time": "00:19:53",
+    "end_time": "00:21:05",
+    "location": "Murph's bedroom",
+    "summary": "Cooper finds dust patterns on Murph's floor created by the 'ghost' and realizes the anomaly is gravity, not a ghost."
+  },
+  {
+    "scene_id": "scene_016",
+    "start_time": "00:21:05",
+    "end_time": "00:22:27",
+    "location": "Cooper farmhouse / Murph's bedroom",
+    "summary": "Cooper decodes the dust pattern as binary coordinates and decides to follow them, refusing to take Murph along."
+  },
+  {
+    "scene_id": "scene_017",
+    "start_time": "00:22:27",
+    "end_time": "00:24:38",
+    "location": "Cooper's truck / country roads at night",
+    "summary": "Cooper discovers Murph has stowed away in the truck as they drive through the night toward the mysterious coordinates."
+  },
+  {
+    "scene_id": "scene_018",
+    "start_time": "00:24:38",
+    "end_time": "00:26:06",
+    "location": "Secret facility, perimeter / interrogation room",
+    "summary": "Cooper and Murph breach a fence and are captured by TARS, a military robot; Cooper is interrogated about how he found the facility."
+  },
+  {
+    "scene_id": "scene_019",
+    "start_time": "00:26:06",
+    "end_time": "00:28:17",
+    "location": "Secret NASA facility, corridors and conference room",
+    "summary": "Cooper meets Dr. Amelia Brand and is reunited with Professor Brand; he learns the facility is a secret NASA base."
+  },
+  {
+    "scene_id": "scene_020",
+    "start_time": "00:28:17",
+    "end_time": "00:29:53",
+    "location": "NASA facility, conference room",
+    "summary": "Professor Brand explains the blight will kill all crops and eventually suffocate humanity; Earth's days are numbered."
+  },
+  {
+    "scene_id": "scene_021",
+    "start_time": "00:29:53",
+    "end_time": "00:31:26",
+    "location": "NASA facility, hangar and briefing area",
+    "summary": "Brand reveals the Endurance mission and the Lazarus program, and asks Cooper to pilot the spacecraft through a wormhole near Saturn."
+  },
+  {
+    "scene_id": "scene_022",
+    "start_time": "00:31:26",
+    "end_time": "00:33:05",
+    "location": "NASA facility, briefing area",
+    "summary": "Professor Brand explains the wormhole, the 12 Lazarus missions, and how Dr. Mann led the bravest explorers to assess potential new worlds."
+  },
+  {
+    "scene_id": "scene_023",
+    "start_time": "00:33:05",
+    "end_time": "00:35:07",
+    "location": "NASA facility, centrifuge station and lab",
+    "summary": "Brand reveals Plan A (launching a space station using gravity control) and Plan B (a population bomb of fertilized eggs to start a colony)."
+  },
+  {
+    "scene_id": "scene_024",
+    "start_time": "00:35:07",
+    "end_time": "00:35:55",
+    "location": "NASA facility, Professor Brand's office",
+    "summary": "Professor Brand asks Cooper to trust him, promising to solve the gravity equation by the time Cooper returns."
+  },
+  {
+    "scene_id": "scene_025",
+    "start_time": "00:35:55",
+    "end_time": "00:37:09",
+    "location": "Cooper farmhouse, porch and yard",
+    "summary": "Cooper tells Donald he's decided to go on the mission; Donald warns him to make things right with Murph before leaving."
+  },
+  {
+    "scene_id": "scene_026",
+    "start_time": "00:37:09",
+    "end_time": "00:39:02",
+    "location": "Murph's bedroom",
+    "summary": "Cooper tries to say goodbye to Murph, who is furious; she reveals the ghost's message spells 'STAY' and begs him not to leave."
+  },
+  {
+    "scene_id": "scene_027",
+    "start_time": "00:39:02",
+    "end_time": "00:40:15",
+    "location": "Murph's bedroom",
+    "summary": "Cooper gives Murph a matching watch and explains time dilation, but she refuses to accept his departure."
+  },
+  {
+    "scene_id": "scene_028",
+    "start_time": "00:40:15",
+    "end_time": "00:41:35",
+    "location": "Cooper farmhouse, driveway / truck",
+    "summary": "Cooper says goodbye to Tom and Donald, unable to reconcile with Murph, and drives away to the launch site."
+  },
+  {
+    "scene_id": "scene_029",
+    "start_time": "00:41:35",
+    "end_time": "00:42:51",
+    "location": "Launch pad / Ranger spacecraft",
+    "summary": "The Ranger launches with Cooper, Brand, Doyle, and Romilly aboard while Murph runs outside calling for her father."
+  },
+  {
+    "scene_id": "scene_030",
+    "start_time": "00:42:51",
+    "end_time": "00:44:09",
+    "location": "Ranger spacecraft, cockpit",
+    "summary": "The crew reaches orbit; Cooper banters with TARS about his humor setting and they prepare for the next phase."
+  },
+  {
+    "scene_id": "scene_031",
+    "start_time": "00:44:09",
+    "end_time": "00:45:07",
+    "location": "Ranger spacecraft, cockpit",
+    "summary": "Cooper takes manual control as they approach the Endurance space station in orbit."
+  },
+  {
+    "scene_id": "scene_032",
+    "start_time": "00:45:07",
+    "end_time": "00:46:45",
+    "location": "Endurance, docking sequence",
+    "summary": "The Ranger docks with the Endurance; Doyle guides the approach and they lock onto the station."
+  },
+  {
+    "scene_id": "scene_033",
+    "start_time": "00:46:45",
+    "end_time": "00:48:42",
+    "location": "Endurance, interior",
+    "summary": "The crew boards the Endurance, activates its systems, and initiates the spin to create artificial gravity."
+  },
+  {
+    "scene_id": "scene_034",
+    "start_time": "00:48:42",
+    "end_time": "00:50:06",
+    "location": "Endurance, communication bay",
+    "summary": "Professor Brand bids farewell to Amelia and Cooper; they confirm a two-year trajectory to Saturn and Brand recites Dylan Thomas."
+  },
+  {
+    "scene_id": "scene_035",
+    "start_time": "00:50:06",
+    "end_time": "00:51:10",
+    "location": "Endurance, hab pod",
+    "summary": "The crew settles in for the long journey; Brand and Cooper discuss the loneliness of space and the mission's prospects."
+  },
+  {
+    "scene_id": "scene_036",
+    "start_time": "00:51:10",
+    "end_time": "00:52:24",
+    "location": "Endurance, hab pod",
+    "summary": "Brand describes the Lazarus explorers and their worlds; she and Cooper discuss whether nature can be evil."
+  },
+  {
+    "scene_id": "scene_037",
+    "start_time": "00:52:24",
+    "end_time": "00:53:24",
+    "location": "Endurance, cockpit / corridor",
+    "summary": "Cooper reviews the trajectory with TARS and probes about Brand's relationship with Edmunds."
+  },
+  {
+    "scene_id": "scene_038",
+    "start_time": "00:53:24",
+    "end_time": "00:54:19",
+    "location": "Endurance, communication bay / Cooper farm on Earth",
+    "summary": "Cooper records a message for his kids before cryo-sleep; on Earth, Donald and Murph receive a visit from a NASA representative."
+  },
+  {
+    "scene_id": "scene_039",
+    "start_time": "00:54:19",
+    "end_time": "00:55:27",
+    "location": "Cooper farm / Professor Brand's office on Earth",
+    "summary": "Professor Brand offers to mentor Murph; Donald agrees to let her study with him at NASA."
+  },
+  {
+    "scene_id": "scene_040",
+    "start_time": "00:55:27",
+    "end_time": "00:56:10",
+    "location": "Endurance, communication bay",
+    "summary": "Cooper wakes from cryo-sleep and watches Tom's video messages about school; Murph still refuses to send a message."
+  },
+  {
+    "scene_id": "scene_041",
+    "start_time": "00:56:10",
+    "end_time": "00:57:11",
+    "location": "Endurance, observation window / corridor",
+    "summary": "Romilly expresses his fear of the thin hull separating them from space; Cooper reassures him they are explorers."
+  },
+  {
+    "scene_id": "scene_042",
+    "start_time": "00:57:11",
+    "end_time": "00:58:06",
+    "location": "Endurance, briefing area",
+    "summary": "The crew reviews relay probe images from the wormhole and prepares for their approach, stopping the Endurance's spin to observe."
+  },
+  {
+    "scene_id": "scene_043",
+    "start_time": "00:58:06",
+    "end_time": "00:59:06",
+    "location": "Endurance, cockpit / observation window",
+    "summary": "The crew sees the wormhole as a sphere; Romilly and Brand explain how a wormhole works in three dimensions."
+  },
+  {
+    "scene_id": "scene_044",
+    "start_time": "00:59:06",
+    "end_time": "01:01:42",
+    "location": "Endurance / inside the wormhole",
+    "summary": "The Endurance enters the wormhole; Brand reaches out to a distortion in space-time and they emerge in a new galaxy."
+  },
+  {
+    "scene_id": "scene_045",
+    "start_time": "01:01:42",
+    "end_time": "01:03:13",
+    "location": "Endurance, briefing area",
+    "summary": "The crew reviews cached data from the Lazarus missions; they learn Miller's planet is dangerously close to the black hole Gargantua, where every hour equals seven Earth years."
+  },
+  {
+    "scene_id": "scene_046",
+    "start_time": "01:03:13",
+    "end_time": "01:05:33",
+    "location": "Endurance, briefing area",
+    "summary": "The crew debates whether to visit Miller's planet given the extreme time dilation; Cooper devises a plan to park the Endurance outside the time shift and take the Ranger down quickly."
+  },
+  {
+    "scene_id": "scene_047",
+    "start_time": "01:05:33",
+    "end_time": "01:06:11",
+    "location": "Endurance / Ranger, detaching",
+    "summary": "Cooper, Brand, Doyle, and CASE detach in the Ranger while Romilly stays behind on the Endurance to study the black hole."
+  },
+  {
+    "scene_id": "scene_048",
+    "start_time": "01:06:11",
+    "end_time": "01:08:24",
+    "location": "Ranger, descending to Miller's planet",
+    "summary": "Cooper pilots a harrowing atmospheric entry to Miller's water world, using aerodynamic braking despite Brand's protests, and lands on the shallow ocean surface."
+  },
+  {
+    "scene_id": "scene_049",
+    "start_time": "01:08:24",
+    "end_time": "01:10:04",
+    "location": "Miller's planet, surface",
+    "summary": "The team wades through knee-deep water to find Miller's beacon; they discover only wreckage and realize what they thought were mountains are massive waves."
+  },
+  {
+    "scene_id": "scene_050",
+    "start_time": "01:10:04",
+    "end_time": "01:13:19",
+    "location": "Miller's planet, surface / Ranger",
+    "summary": "A giant wave approaches; Brand tries to retrieve the data recorder, CASE rescues her, but Doyle is killed; the Ranger's engines are flooded."
+  },
+  {
+    "scene_id": "scene_051",
+    "start_time": "01:13:19",
+    "end_time": "01:14:24",
+    "location": "Ranger, cockpit (on Miller's planet)",
+    "summary": "Cooper and Brand argue about the failed mission; they realize Miller died only hours ago in planet-time and her data was just an echo."
+  },
+  {
+    "scene_id": "scene_052",
+    "start_time": "01:14:24",
+    "end_time": "01:16:38",
+    "location": "Ranger, cockpit (on Miller's planet)",
+    "summary": "Cooper despairs about the lost decades; Brand explains that beings in higher dimensions might communicate through gravity, and Cooper confronts the cost of the mission on his family."
+  },
+  {
+    "scene_id": "scene_053",
+    "start_time": "01:16:38",
+    "end_time": "01:17:36",
+    "location": "Ranger, cockpit (on Miller's planet)",
+    "summary": "Another wave approaches; Cooper and Brand ignite the engines using cabin oxygen and escape Miller's planet."
+  },
+  {
+    "scene_id": "scene_054",
+    "start_time": "01:17:36",
+    "end_time": "01:18:15",
+    "location": "Endurance, docking bay",
+    "summary": "Cooper and Brand return to the Endurance to find Romilly has aged 23 years waiting for them; they learn Doyle is confirmed dead."
+  },
+  {
+    "scene_id": "scene_055",
+    "start_time": "01:18:15",
+    "end_time": "01:21:28",
+    "location": "Endurance, communication bay",
+    "summary": "Cooper watches 23 years of video messages from Tom \u2014 his marriage, his son, Donald's death \u2014 culminating in Tom's final goodbye."
+  },
+  {
+    "scene_id": "scene_056",
+    "start_time": "01:21:28",
+    "end_time": "01:22:56",
+    "location": "Endurance, communication bay",
+    "summary": "Cooper receives a message from adult Murph on her birthday \u2014 the same age he was when he left \u2014 breaking her long silence with anger and longing."
+  },
+  {
+    "scene_id": "scene_057",
+    "start_time": "01:22:56",
+    "end_time": "01:24:22",
+    "location": "NASA facility on Earth, Professor Brand's office",
+    "summary": "Professor Brand and Murph discuss the gravity equation; Murph realizes the iterative approach is recursive and questions Brand's assumptions about time."
+  },
+  {
+    "scene_id": "scene_058",
+    "start_time": "01:24:22",
+    "end_time": "01:25:28",
+    "location": "NASA facility on Earth / Endurance",
+    "summary": "Brand recites Dylan Thomas; on the Endurance, the crew discusses that the trip to Mann's planet took years longer than expected and they must choose between Mann and Edmunds."
+  },
+  {
+    "scene_id": "scene_059",
+    "start_time": "01:25:28",
+    "end_time": "01:27:00",
+    "location": "Endurance, briefing area",
+    "summary": "The crew debates visiting Mann's planet versus Edmunds'; Brand argues Edmunds' data is better due to Gargantua's sterilizing influence on nearby worlds."
+  },
+  {
+    "scene_id": "scene_060",
+    "start_time": "01:27:00",
+    "end_time": "01:29:24",
+    "location": "Endurance, briefing area",
+    "summary": "Cooper reveals Brand's love for Edmunds; Brand makes an impassioned argument that love transcends dimensions, but Cooper overrules her and sets course for Mann's planet."
+  },
+  {
+    "scene_id": "scene_061",
+    "start_time": "01:29:24",
+    "end_time": "01:30:43",
+    "location": "Cooper farm on Earth, dining room",
+    "summary": "Adult Murph visits Tom's family for dinner; the farm is struggling and Tom's son Coop is sick from the dust."
+  },
+  {
+    "scene_id": "scene_062",
+    "start_time": "01:30:43",
+    "end_time": "01:31:26",
+    "location": "Endurance, corridor",
+    "summary": "Brand confronts Cooper about his objectivity, warning that if Mann's planet fails, he'll face a personal choice between going home and Plan B."
+  },
+  {
+    "scene_id": "scene_063",
+    "start_time": "01:31:26",
+    "end_time": "01:33:41",
+    "location": "Hospital on Earth / Professor Brand's deathbed",
+    "summary": "Professor Brand dies, confessing to Murph that he lied \u2014 Plan A was never possible without data from inside a black hole, and Cooper was sent away knowing he couldn't save Earth."
+  },
+  {
+    "scene_id": "scene_064",
+    "start_time": "01:33:41",
+    "end_time": "01:34:57",
+    "location": "Endurance, communication bay / Mann's planet approach",
+    "summary": "Brand receives the message about her father's death; the Endurance approaches Mann's frozen planet through clouds."
+  },
+  {
+    "scene_id": "scene_065",
+    "start_time": "01:34:57",
+    "end_time": "01:37:23",
+    "location": "Mann's planet, surface",
+    "summary": "The crew lands on Mann's icy world and revives Dr. Mann from cryo-sleep; he is overwhelmed with emotion at seeing other humans."
+  },
+  {
+    "scene_id": "scene_066",
+    "start_time": "01:37:23",
+    "end_time": "01:39:41",
+    "location": "Mann's planet, base camp",
+    "summary": "Dr. Mann describes his planet's harsh conditions but claims the surface below has breathable air and organics, based on probe data."
+  },
+  {
+    "scene_id": "scene_067",
+    "start_time": "01:39:41",
+    "end_time": "01:41:21",
+    "location": "Mann's planet, base camp / communication relay",
+    "summary": "Brand receives Murph's angry message accusing her father of knowing Plan A was a lie; Cooper learns the truth about Brand's deception."
+  },
+  {
+    "scene_id": "scene_068",
+    "start_time": "01:41:21",
+    "end_time": "01:43:01",
+    "location": "Mann's planet, base camp",
+    "summary": "Cooper confronts Brand about her father's lie; Romilly confirms the gravity equation needs data from inside a black hole, which is impossible to obtain."
+  },
+  {
+    "scene_id": "scene_069",
+    "start_time": "01:43:01",
+    "end_time": "01:44:16",
+    "location": "Mann's planet, base camp",
+    "summary": "Dr. Mann defends Professor Brand's decision to prioritize Plan B over saving Earth's population; Cooper is furious at the sacrifice of billions."
+  },
+  {
+    "scene_id": "scene_070",
+    "start_time": "01:44:16",
+    "end_time": "01:46:11",
+    "location": "NASA facility on Earth, Murph's office / Cooper farm",
+    "summary": "Murph confronts the truth about Plan A and tells Getty she believes the answer lies in her childhood bedroom with the ghost; she resolves to find it."
+  },
+  {
+    "scene_id": "scene_071",
+    "start_time": "01:46:11",
+    "end_time": "01:48:13",
+    "location": "Mann's planet, base camp / Endurance",
+    "summary": "Romilly proposes sending TARS into Gargantua to collect quantum data; Cooper and Mann prepare to scout sites for the colony."
+  },
+  {
+    "scene_id": "scene_072",
+    "start_time": "01:48:13",
+    "end_time": "01:49:37",
+    "location": "Mann's planet, ice fields",
+    "summary": "Cooper and Mann trek across the frozen landscape; Mann discusses the power of the survival instinct and Cooper's attachment to his children."
+  },
+  {
+    "scene_id": "scene_073",
+    "start_time": "01:49:37",
+    "end_time": "01:51:19",
+    "location": "Cooper farm on Earth / Mann's planet, ice fields",
+    "summary": "On Earth, Murph explores her old bedroom; on Mann's planet, Mann reveals he faked all his data \u2014 there is no habitable surface."
+  },
+  {
+    "scene_id": "scene_074",
+    "start_time": "01:51:19",
+    "end_time": "01:52:39",
+    "location": "Mann's planet, ice cliff",
+    "summary": "Mann confesses he sent the signal out of desperation to be rescued, then cracks Cooper's helmet visor and leaves him to die."
+  },
+  {
+    "scene_id": "scene_075",
+    "start_time": "01:52:39",
+    "end_time": "01:54:19",
+    "location": "Cooper farm on Earth",
+    "summary": "Murph confronts Tom about the danger to his family from the dust; Tom refuses to leave and throws her out of the house."
+  },
+  {
+    "scene_id": "scene_076",
+    "start_time": "01:54:19",
+    "end_time": "01:55:53",
+    "location": "Mann's planet, ice field",
+    "summary": "Mann justifies his actions to the dying Cooper, citing survival instinct; Cooper's visor is cracked and he's suffocating."
+  },
+  {
+    "scene_id": "scene_077",
+    "start_time": "01:55:53",
+    "end_time": "01:57:38",
+    "location": "Mann's planet, ice field / Ranger",
+    "summary": "Mann recites Dylan Thomas as he walks away; Brand and CASE race to rescue Cooper, who is barely alive."
+  },
+  {
+    "scene_id": "scene_078",
+    "start_time": "01:57:38",
+    "end_time": "02:00:02",
+    "location": "Mann's planet, base camp / Ranger in flight",
+    "summary": "Brand and CASE reach Cooper and revive him; they discover Mann's data was fabricated and realize Mann has stolen the Ranger to reach the Endurance."
+  },
+  {
+    "scene_id": "scene_079",
+    "start_time": "02:00:02",
+    "end_time": "02:01:45",
+    "location": "Mann's planet, base camp / Ranger / Cooper farm on Earth",
+    "summary": "KIPP's booby trap explodes, killing Romilly; on Earth, Murph sets a fire at Tom's farm to lure him away so Lois and the children can escape."
+  },
+  {
+    "scene_id": "scene_080",
+    "start_time": "02:01:45",
+    "end_time": "02:02:38",
+    "location": "Ranger / orbit above Mann's planet / Cooper farm on Earth",
+    "summary": "Cooper and Brand pursue Mann in the second Ranger; on Earth, Murph evacuates Tom's family from the farmhouse."
+  },
+  {
+    "scene_id": "scene_081",
+    "start_time": "02:02:38",
+    "end_time": "02:04:44",
+    "location": "Endurance, orbit / Mann's Ranger",
+    "summary": "Mann attempts to dock with the Endurance despite warnings; the autopilot is disabled and he overrides the security lockout."
+  },
+  {
+    "scene_id": "scene_082",
+    "start_time": "02:04:44",
+    "end_time": "02:06:44",
+    "location": "Endurance, airlock / orbit",
+    "summary": "Mann opens the imperfectly sealed hatch, causing an explosive decompression that kills him and sends the Endurance spinning out of control."
+  },
+  {
+    "scene_id": "scene_083",
+    "start_time": "02:06:44",
+    "end_time": "02:08:07",
+    "location": "Ranger / Endurance, orbit",
+    "summary": "Cooper assesses the catastrophic damage and pulls back from the spinning Endurance, preparing for an emergency docking attempt."
+  },
+  {
+    "scene_id": "scene_084",
+    "start_time": "02:08:07",
+    "end_time": "02:10:49",
+    "location": "Ranger / Endurance, spinning docking sequence",
+    "summary": "Cooper matches the Endurance's 68 RPM spin in a desperate manual docking maneuver, declaring 'It's not possible \u2014 no, it's necessary.'"
+  },
+  {
+    "scene_id": "scene_085",
+    "start_time": "02:10:49",
+    "end_time": "02:11:28",
+    "location": "Endurance, cockpit",
+    "summary": "Cooper fires retro thrusters and main engines to stabilize the Endurance and push it out of orbit."
+  },
+  {
+    "scene_id": "scene_086",
+    "start_time": "01:11:28",
+    "end_time": "02:12:31",
+    "location": "Endurance, cockpit",
+    "summary": "Cooper and Brand realize they're slipping toward Gargantua's gravitational pull; Cooper lets the Endurance drift to conserve fuel."
+  },
+  {
+    "scene_id": "scene_087",
+    "start_time": "02:12:31",
+    "end_time": "02:14:11",
+    "location": "Endurance, interior",
+    "summary": "TARS reports the damage: navigation destroyed, not enough life support for Earth, but enough fuel for a slingshot around Gargantua to reach Edmunds' planet."
+  },
+  {
+    "scene_id": "scene_088",
+    "start_time": "02:14:11",
+    "end_time": "02:15:21",
+    "location": "Endurance, briefing area",
+    "summary": "Cooper reveals the plan to shed TARS and himself into Gargantua to lighten the ship, allowing Brand to reach Edmunds' planet with Plan B."
+  },
+  {
+    "scene_id": "scene_089",
+    "start_time": "02:15:21",
+    "end_time": "02:16:52",
+    "location": "Endurance / Lander / Ranger, Gargantua slingshot",
+    "summary": "The crew executes the slingshot maneuver around Gargantua, firing all engines; TARS detaches in Lander 1 and falls toward the black hole."
+  },
+  {
+    "scene_id": "scene_090",
+    "start_time": "02:16:52",
+    "end_time": "02:17:53",
+    "location": "Ranger 2 / Endurance",
+    "summary": "Cooper detaches Ranger 2 against Brand's protests, sacrificing himself to give her enough momentum to escape; he says goodbye."
+  },
+  {
+    "scene_id": "scene_091",
+    "start_time": "02:17:53",
+    "end_time": "02:20:01",
+    "location": "Ranger 2, falling into Gargantua",
+    "summary": "Cooper descends past the event horizon, narrating what he sees \u2014 flashes of light and darkness, loss of control \u2014 before ejecting from the disintegrating Ranger."
+  },
+  {
+    "scene_id": "scene_092",
+    "start_time": "02:20:01",
+    "end_time": "02:22:30",
+    "location": "The Tesseract (inside Gargantua)",
+    "summary": "Cooper finds himself in a vast multidimensional space behind Murph's bookshelf, seeing infinite moments of her bedroom across time."
+  },
+  {
+    "scene_id": "scene_093",
+    "start_time": "02:22:30",
+    "end_time": "02:24:18",
+    "location": "The Tesseract / Murph's bedroom (past)",
+    "summary": "Cooper realizes he is the ghost; he desperately pushes books off the shelf and encodes 'STAY' in Morse code, trying to stop his past self from leaving."
+  },
+  {
+    "scene_id": "scene_094",
+    "start_time": "02:24:18",
+    "end_time": "02:26:21",
+    "location": "The Tesseract / Murph's bedroom (past)",
+    "summary": "Cooper watches his past self leave despite the message; he breaks down, screaming for Murph not to let him go, then accepts he was always the ghost."
+  },
+  {
+    "scene_id": "scene_095",
+    "start_time": "02:26:21",
+    "end_time": "02:28:00",
+    "location": "The Tesseract",
+    "summary": "TARS contacts Cooper from within the black hole; they realize the five-dimensional beings constructed this space so Cooper can communicate through gravity."
+  },
+  {
+    "scene_id": "scene_096",
+    "start_time": "02:28:00",
+    "end_time": "02:29:56",
+    "location": "The Tesseract / Murph's bedroom (past)",
+    "summary": "Cooper realizes he brought himself here and that 'they' chose Murph to save the world; he sends the NASA coordinates in binary through gravity to his past self."
+  },
+  {
+    "scene_id": "scene_097",
+    "start_time": "02:29:56",
+    "end_time": "02:32:14",
+    "location": "The Tesseract / Murph's bedroom (past and present)",
+    "summary": "Cooper encodes TARS's quantum data into the second hand of the watch he gave Murph, transmitting it across time through gravity and love."
+  },
+  {
+    "scene_id": "scene_098",
+    "start_time": "02:32:14",
+    "end_time": "02:33:25",
+    "location": "Cooper farm on Earth, Murph's bedroom / NASA facility",
+    "summary": "Adult Murph returns to her childhood room, picks up the watch, and realizes the second hand is encoding data \u2014 she cries 'Eureka!' and solves the gravity equation."
+  },
+  {
+    "scene_id": "scene_099",
+    "start_time": "02:33:25",
+    "end_time": "02:35:17",
+    "location": "The Tesseract",
+    "summary": "Cooper senses the tesseract closing; he tells TARS that 'they' are future humans, and the structure collapses around him."
+  },
+  {
+    "scene_id": "scene_100",
+    "start_time": "02:35:17",
+    "end_time": "02:36:16",
+    "location": "Cooper Station, hospital room",
+    "summary": "Cooper wakes in a hospital bed; a doctor tells him he was found by Rangers near Saturn with minutes of oxygen left."
+  },
+  {
+    "scene_id": "scene_101",
+    "start_time": "02:36:16",
+    "end_time": "02:37:12",
+    "location": "Cooper Station, hospital room",
+    "summary": "Cooper learns he is on Cooper Station orbiting Saturn, named after his daughter Murphy Cooper, and that she is coming to see him."
+  },
+  {
+    "scene_id": "scene_102",
+    "start_time": "02:37:12",
+    "end_time": "02:39:12",
+    "location": "Cooper Station, reconstructed farmhouse",
+    "summary": "Cooper is shown a recreation of his farmhouse; he reactivates TARS and adjusts his settings, feeling displaced in this simulated past."
+  },
+  {
+    "scene_id": "scene_103",
+    "start_time": "02:39:12",
+    "end_time": "02:41:05",
+    "location": "Cooper Station, hospital room",
+    "summary": "Cooper reunites with the elderly Murph, now surrounded by her family; she confirms she always knew he was the ghost and that he kept his promise."
+  },
+  {
+    "scene_id": "scene_104",
+    "start_time": "02:41:05",
+    "end_time": "02:43:40",
+    "location": "Cooper Station / Edmunds' planet",
+    "summary": "Murph tells Cooper to go find Brand; he steals a ship with TARS, while Brand is shown alone on Edmunds' planet, setting up camp by the light of a new sun."
+  }
+]

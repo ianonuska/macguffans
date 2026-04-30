@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_093",
+  "annotations": [
+    {
+      "timestamp": "02:23:41",
+      "category": "theme",
+      "title": "Cooper is the ghost, and he's the one sending STAY",
+      "body": "This is the reveal the film has been building every clue toward from the first scene. The dust patterns, the knocked-over books, the word STAY in binary — all of it was Cooper, pushing books off the shelf from the other side of the universe, trying to stop his own past self from leaving his daughter. Every time the film called it a ghost, the film was telling the truth. The physics is coherent: a future version of Cooper has access to a four-dimensional volume that includes his own past, and the only force he can exert through that volume is gravity, which is exactly what the ghost was doing. The strangest move of the film — being the one that tells you the ghost story was real — is also the one the setup has fully earned.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "02:25:44",
+      "category": "craft",
+      "title": "\"Don't let me leave, Murph!\"",
+      "body": "Cooper watches his past self drive away from the farmhouse and breaks completely, screaming at Murph to stop him, at himself to stop leaving. The scene is almost unwatchable, and it's deliberately shot that way — McConaughey is crying in a space that doesn't physically exist, begging a version of his daughter who can't hear him, trying to rewrite a decision he made because he loved her. Nolan shoots it as a man failing to save himself from the choice that broke his family. The film's argument, here at its emotional limit: love is a force strong enough to reach across dimensions, and it is still not strong enough to stop you from leaving.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

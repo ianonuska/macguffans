@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_005",
+  "annotations": [
+    {
+      "timestamp": "00:08:10",
+      "category": "craft",
+      "title": "An empty room is a thesis statement",
+      "body": "Charles has sold the entire apartment at auction and disappeared with the cash. Donen films Reggie's first walk through the bare rooms in long takes that let the audience read the empty walls as character information. The gold-heist plot doesn't kick in for another four scenes; the stripped apartment does the heavy lifting first — the husband is gone, the marriage is gone, the woman is alone in a vacuum of objects.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:08:16",
+      "category": "production",
+      "title": "5 Avenue Velasquez, real address",
+      "body": "The exterior is 5 Avenue Velasquez in Paris's 8th arrondissement — an actual building. About half of Charade was shot on location, and Donen uses real Paris addresses partly as authentication and partly as a rebuke to the Hollywood-backlot Hitchcocks he is competing with. North by Northwest had been built on the MGM lot. Donen brought his cameras to the actual Paris.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_020",
+  "annotations": [
+    {
+      "timestamp": "00:26:00",
+      "category": "production",
+      "title": "Four months of training, five days of shooting",
+      "body": "Keaton trained with a professional pool expert for FOUR MONTHS to learn the trick shots Sherlock Jr. performs in this scene. Then he spent five days shooting them. The \"single continuous game\" you see is best-takes assembled in editing — but every shot is real, played by Keaton, on camera, with no doubles. For decades one of the trick shots was missing from circulating 35mm prints because the rights holder Raymond Rohauer would re-edit Keaton films to prevent unauthorized duplication; the missing shot was put back into the Lobster Films / Kino restoration. The audience now sees the game as Keaton intended.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:27:30",
+      "category": "craft",
+      "title": "How long the joke can be pushed",
+      "body": "Watch the structure: every ball Sherlock sinks tightens the audience by another notch, because every ball brings the 13 closer. The longer he avoids the bomb, the more impossible the next shot has to be, the funnier the survival gets. Jonathan Lack identifies this as one of the film's longest plant-and-payoff arcs — the bomb planted at the 25-minute mark doesn't actually pay off until the chase sequence twenty minutes later. Keaton knew that suspense, in comedy, is just a setup; the longer you can hold it, the bigger the eventual exhalation.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

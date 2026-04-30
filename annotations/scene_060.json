@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_060",
+  "annotations": [
+    {
+      "timestamp": "01:27:49",
+      "category": "theme",
+      "title": "Brand's love speech is the film's own argument",
+      "body": "\"Love isn't something we invented. It's observable, powerful. It has to mean something.\" Interstellar is not hiding its thesis here — it's stating it, in the voice of its most scientifically credentialed character, as a working hypothesis about higher dimensions. The movie is committing to the claim that love is a measurable phenomenon with physical consequences, and it's committing to it now, out loud, before it has earned the right. You can hear the audience splitting. People who think this is corny will be told by the ending that it's also literal. People who find it moving here will be told by the ending that Brand was empirically right.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:29:05",
+      "category": "craft",
+      "title": "Cooper overrules her and he's not wrong",
+      "body": "Watch how the scene ends. Brand gives the most emotionally charged monologue in the film. Cooper listens. And then Cooper says \"honestly, Amelia, it might,\" and sets course for Mann's. The film lets him be correct in his objection — her feelings are absolutely in play — without letting him be correct in his conclusion. Nolan refuses to resolve this exchange. He wants you walking out of the scene believing both of them are half-right, because the next hour of film is going to punish you for picking a side.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

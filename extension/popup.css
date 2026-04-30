@@ -1,0 +1,154 @@
+@font-face {
+  font-family: 'FrauncesMacguffans';
+  src: url('fonts/fraunces.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'InterMacguffans';
+  src: url('fonts/inter.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 280px;
+  background: #14110f;
+  color: #f4ede4;
+  font-family: 'InterMacguffans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  padding: 1.25rem;
+  -webkit-font-smoothing: antialiased;
+}
+
+.popup-wordmark {
+  font-family: 'FrauncesMacguffans', Georgia, serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #f4ede4;
+  line-height: 1;
+  margin-bottom: 0.2rem;
+}
+
+.popup-tagline {
+  font-family: 'FrauncesMacguffans', Georgia, serif;
+  font-size: 11px;
+  color: #8a8178;
+  margin-bottom: 1.25rem;
+  line-height: 1.3;
+}
+
+.popup-status {
+  background: #1f1a16;
+  border: 1px solid #2a2420;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 2px;
+}
+
+.popup-status-label {
+  text-transform: lowercase;
+  font-size: 10px;
+  color: #8a8178;
+  letter-spacing: 0.04em;
+}
+
+.popup-status-label.popup-status-active {
+  color: #c9a96b;
+}
+
+.popup-status-film {
+  font-family: 'FrauncesMacguffans', Georgia, serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #f4ede4;
+  margin-top: 0.25rem;
+  line-height: 1.2;
+}
+
+.popup-status-hint {
+  font-size: 11px;
+  color: #8a8178;
+  margin-top: 0.35rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.popup-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.popup-stat {
+  background: #1f1a16;
+  border: 1px solid #2a2420;
+  padding: 0.6rem 0.3rem;
+  text-align: center;
+  border-radius: 2px;
+}
+
+.popup-stat-value {
+  font-family: 'FrauncesMacguffans', Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #c9a96b;
+  line-height: 1;
+}
+
+.popup-stat-label {
+  font-size: 9px;
+  color: #8a8178;
+  text-transform: lowercase;
+  letter-spacing: 0.04em;
+  margin-top: 0.3rem;
+}
+
+.popup-btn {
+  background: #c9a96b;
+  color: #14110f;
+  border: none;
+  padding: 0.7rem 1rem;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 2px;
+  width: 100%;
+  text-transform: lowercase;
+  margin-bottom: 1rem;
+  transition: background 0.15s;
+}
+
+.popup-btn:disabled {
+  background: #2a2420;
+  color: #6a6158;
+  cursor: not-allowed;
+}
+
+.popup-btn:not(:disabled):hover {
+  background: #d4b87a;
+}
+
+.popup-footer {
+  text-align: center;
+  font-size: 10px;
+  color: #8a8178;
+}
+
+.popup-footer a {
+  color: #8a8178;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+}
+
+.popup-footer a:hover {
+  color: #c9a96b;
+}

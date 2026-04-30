@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_034",
+  "candidates": {
+    "reference": [],
+    "science": [],
+    "production": [
+      {
+        "timestamp": "00:49:40",
+        "category": "production",
+        "title": "Zimmer scored this without reading the script",
+        "body": "Nolan never gave Hans Zimmer a screenplay or plot details for Interstellar. Instead, he handed him a single page describing a father leaving his child for work. Zimmer built the emotional core of the entire score \u2014 including what you're hearing now \u2014 from that one-page prompt. He only learned it was a space film later. The result was 45 scoring sessions, three times more than Inception.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:49:44",
+        "category": "production",
+        "title": "The organ is from a 12th-century church",
+        "body": "The swelling organ sound anchoring this farewell is a 1926 four-manual Harrison & Harrison organ recorded at Temple Church in London, a building dating to the 12th century. Zimmer and Nolan chose it specifically as the score's primary instrument \u2014 its ecclesiastical resonance gives the music a hymn-like quality that makes a rocket launch feel like a benediction.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:49:20",
+        "category": "production",
+        "title": "Two years to Saturn was shot in real time",
+        "body": "The cramped interior shots of the Endurance were filmed on practical sets, not green screen. Hoyte van Hoytema retooled an IMAX camera \u2014 normally a massive, tripod-mounted piece of equipment \u2014 to be hand-held so he could shoot inside the tight spacecraft corridors. The team studied NASA IMAX documentaries by filmmaker Toni Myers to replicate the claustrophobic, documentary feel of real spaceflight footage.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:49:55",
+        "category": "production",
+        "title": "Nolan deliberately drowned dialogue in music",
+        "body": "If Brand's recitation of Dylan Thomas feels partly swallowed by the score here, that's intentional. Nolan mixed the sound so that ambient noise and music would sometimes overpower dialogue \u2014 a choice so controversial that theaters posted notices assuring audiences it wasn't an equipment malfunction. Nolan wanted you to feel the emotion of the moment more than parse every word.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "history": [],
+    "craft": [],
+    "theme": []
+  }
+}

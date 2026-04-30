@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>catalog &mdash; macguffans</title>
+  <meta name="description" content="the macguffans catalog of public domain films with editorial commentary built in. 26 films, sound and silent.">
+  <meta property="og:title" content="macguffans catalog">
+  <meta property="og:description" content="public domain films with editorial commentary built in. 26 films, sound and silent.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macguffans.com/films">
+  <meta property="og:image" content="/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="macguffans catalog">
+  <meta name="twitter:description" content="public domain films with editorial commentary built in.">
+  <meta name="twitter:image" content="/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body class="page-films">
+  <svg class="grain" aria-hidden="true">
+    <filter id="grain-filter-films">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#grain-filter-films)" />
+  </svg>
+  <header class="site-header">
+    <a href="index.html" class="wordmark">macguffans</a>
+    <nav>
+      <a href="films.html">catalog</a>
+      <a href="about.html">about</a>
+    </nav>
+  </header>
+  <main>
+    <div class="page-header">
+      <div class="page-header-text">
+        <h1>the catalog</h1>
+        <p>try these public domain selections for free with the macguffans player</p>
+      </div>
+      <div class="catalog-filter" role="group" aria-label="filter by sound type">
+        <button type="button" class="filter-btn" data-filter="all">all</button>
+        <button type="button" class="filter-btn" data-filter="sound">sound</button>
+        <button type="button" class="filter-btn" data-filter="silent">silent</button>
+      </div>
+    </div>
+
+    <div class="catalog-error" id="catalog-error" role="status" hidden></div>
+
+    <section class="catalog-section" id="section-sound" aria-labelledby="heading-sound">
+      <header class="section-header">
+        <h2 id="heading-sound">sound films</h2>
+        <span class="section-subtitle" id="subtitle-sound">&nbsp;</span>
+      </header>
+      <div class="film-grid" id="grid-sound">
+        <div class="sidebar-empty">loading catalog&hellip;</div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="section-silent" aria-labelledby="heading-silent">
+      <header class="section-header">
+        <h2 id="heading-silent">silent films</h2>
+        <span class="section-subtitle" id="subtitle-silent">&nbsp;</span>
+      </header>
+      <div class="film-grid" id="grid-silent"></div>
+    </section>
+
+    <p class="catalog-note">follow along at <a href="mailto:hello@macguffans.com">hello@macguffans.com</a>.</p>
+  </main>
+  <footer class="site-footer">
+    macguffans &mdash; 2026
+    <span class="sep">&middot;</span>
+    <a href="index.html">home</a>
+    <span class="sep">&middot;</span>
+    <a href="about.html">about</a>
+    <span class="sep">&middot;</span>
+    <a href="mailto:hello@macguffans.com">hello@macguffans.com</a>
+  </footer>
+  <script>
+    (async function () {
+      const sections = {
+        sound: document.getElementById('section-sound'),
+        silent: document.getElementById('section-silent')
+      };
+      const grids = {
+        sound: document.getElementById('grid-sound'),
+        silent: document.getElementById('grid-silent')
+      };
+      const subtitles = {
+        sound: document.getElementById('subtitle-sound'),
+        silent: document.getElementById('subtitle-silent')
+      };
+      const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+      const errorEl = document.getElementById('catalog-error');
+
+      const LS_FILTER = 'macguffans:catalog-filter';
+      const VALID_FILTERS = ['all', 'sound', 'silent'];
+      let currentFilter = 'all';
+      try {
+        const saved = localStorage.getItem(LS_FILTER);
+        if (VALID_FILTERS.indexOf(saved) !== -1) currentFilter = saved;
+      } catch (e) { /* localStorage unavailable */ }
+
+      function escapeHtml(s) {
+        return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+
+      // Surface watch-page redirects as a small inline notice.
+      const errorMessages = {
+        'missing-slug': 'no film was specified in the watch link.',
+        'invalid-slug': 'that watch link doesn\'t look right.',
+        'not-in-catalog': 'that film isn\'t in the catalog.',
+        'unavailable': 'that film isn\'t available yet — it\'s still coming soon.'
+      };
+      const errCode = new URLSearchParams(window.location.search).get('error');
+      if (errCode && errorMessages[errCode]) {
+        errorEl.textContent = errorMessages[errCode];
+        errorEl.hidden = false;
+      }
+
+      function renderCard(film) {
+        const slug = escapeHtml(film.slug);
+        const title = escapeHtml(film.title);
+        const year = escapeHtml(String(film.year));
+        const director = escapeHtml(film.director);
+        const runtime = film.runtime_minutes ? escapeHtml(film.runtime_minutes + ' min') : '';
+        const note = escapeHtml(film.editorial_note);
+        const meta = [year, director, runtime].filter(Boolean).join(' &middot; ');
+        const available = film.available === true;
+        const tag = available ? 'a' : 'div';
+        const href = available ? ' href="watch.html?film=' + slug + '"' : '';
+        const cls = 'film-card' + (available ? '' : ' unavailable');
+        const comingSoon = available ? '' : '<span class="coming-soon-badge">coming soon</span>';
+        return (
+          '<' + tag + ' class="' + cls + '"' + href + '>' +
+            '<div class="film-poster-wrap">' +
+              '<img src="films/' + slug + '/poster.jpg" alt="' + title + ' (' + year + ') poster" loading="lazy">' +
+              comingSoon +
+            '</div>' +
+            '<div class="film-card-body">' +
+              '<h2>' + title + '</h2>' +
+              '<div class="film-meta">' + meta + '</div>' +
+              '<p class="editorial-note">' + note + '</p>' +
+            '</div>' +
+          '</' + tag + '>'
+        );
+      }
+
+      function yearRange(films) {
+        if (!films.length) return '';
+        const years = films.map(function (f) { return f.year; });
+        const min = Math.min.apply(null, years);
+        const max = Math.max.apply(null, years);
+        const count = films.length + ' film' + (films.length === 1 ? '' : 's');
+        return count + ', ' + (min === max ? min : (min + '\u2013' + max));
+      }
+
+      function applyFilter(filter) {
+        if (VALID_FILTERS.indexOf(filter) === -1) filter = 'all';
+        currentFilter = filter;
+        try { localStorage.setItem(LS_FILTER, filter); } catch (e) {}
+        filterBtns.forEach(function (b) {
+          const active = b.dataset.filter === filter;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        sections.sound.hidden = (filter === 'silent');
+        sections.silent.hidden = (filter === 'sound');
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () { applyFilter(btn.dataset.filter); });
+      });
+
+      try {
+        const resp = await fetch('catalog.json', { cache: 'no-cache' });
+        if (!resp.ok) throw new Error('catalog.json missing');
+        const data = await resp.json();
+        const films = data.films || [];
+        const sound = films.filter(function (f) { return f.sound_type !== 'silent'; });
+        const silent = films.filter(function (f) { return f.sound_type === 'silent'; });
+
+        if (sound.length === 0 && silent.length === 0) {
+          grids.sound.innerHTML = '<div class="sidebar-empty">the catalog is empty right now.</div>';
+          grids.silent.innerHTML = '';
+          return;
+        }
+
+        grids.sound.innerHTML = sound.length
+          ? sound.map(renderCard).join('')
+          : '<div class="sidebar-empty">no sound films in the catalog yet.</div>';
+        grids.silent.innerHTML = silent.length
+          ? silent.map(renderCard).join('')
+          : '<div class="sidebar-empty">no silent films in the catalog yet.</div>';
+
+        subtitles.sound.textContent = yearRange(sound);
+        subtitles.silent.textContent = yearRange(silent);
+
+        applyFilter(currentFilter);
+      } catch (e) {
+        grids.sound.innerHTML = '<div class="sidebar-empty">failed to load catalog. try again later.</div>';
+        grids.silent.innerHTML = '';
+      }
+    })();
+  </script>
+</body>
+</html>

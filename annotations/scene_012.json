@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_012",
+  "annotations": [
+    {
+      "timestamp": "00:16:41",
+      "category": "theme",
+      "title": "\"We used to look up in the sky and wonder\"",
+      "body": "\"We used to look up in the sky and wonder at our place in the stars. Now we just look down and worry about our place in the dirt.\" This is the thematic thesis of the film's first act in one couplet. Nolan is not making a science-fiction film about adventure. He's making a film about a civilization that has traded its relationship to the sky for its relationship to the ground, and arguing that the trade was a mistake. Every space sequence later in the movie is the film trying to get your eyes back up.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:16:29",
+      "category": "craft",
+      "title": "Donald is the film telling Cooper he doesn't fit",
+      "body": "John Lithgow's Donald gets one real monologue in the whole film, and it's this one — \"You're the one who doesn't belong. Born 40 years too late, or 40 years too early.\" Donald is functionally the film's conscience in the first act. He's the character who knows Cooper is an explorer, who knows the farm is a waste of him, and who gives Cooper permission to leave without ever asking him to. Every later moment where Cooper feels guilt about the mission has Donald's blessing underneath it.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

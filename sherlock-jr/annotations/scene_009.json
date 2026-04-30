@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_009",
+  "annotations": [
+    {
+      "timestamp": "00:10:45",
+      "category": "theme",
+      "title": "The procedure convicts the innocent",
+      "body": "The Boy quotes his detective book — \"Search everybody\" — and then the procedure he trusts more than his own eyes is what convicts him. The film is making a quiet joke about systems: if you follow the manual, the manual can be weaponized against you by anyone who reads it first. Sherlock Jr. in the dream sequence will, by deliberate contrast, never consult a book. The dream-self is going to operate on instinct because the waking self has just been destroyed by procedure.",
+      "spoiler_safe": false,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "00:12:20",
+      "category": "craft",
+      "title": "The ring slides off in silence",
+      "body": "This is one of the only intimate moments in the entire first act and Keaton stages it with absolute restraint — no insert, no music sting, no reaction cut. The Girl just removes the ring from her finger. Keaton's whole filmmaking philosophy is that the camera doesn't need to tell you when to feel. The wide shot has been holding the whole scene; it holds this beat too.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

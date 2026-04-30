@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_027",
+  "annotations": [
+    {
+      "timestamp": "00:35:40",
+      "category": "craft",
+      "title": "The car-becomes-boat is the same gag in a different vehicle",
+      "body": "Sherlock brakes hard at the lake. The chassis stops cleanly because the four-wheel brakes work. The car body, which was never properly attached to the frame, slides forward off the chassis and floats out onto the water. Sherlock raises the convertible top as a sail and treats the entire accident as if it was the plan. This is the same comedic engine as the motorcycle: the hero is reactive, the world misbehaves, and the misbehavior IS the rescue. Keaton found one structure he loved and built half the dream sequence on it.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    },
+    {
+      "timestamp": "00:36:00",
+      "category": "reference",
+      "title": "The Living Daylights borrowed this directly",
+      "body": "John Glen's 1987 Bond film The Living Daylights reuses this gag almost beat for beat — Bond's car is destroyed, but a section of the wreckage works as a getaway sled. Sixty-three years of Hollywood action choreography, and the most famous practical-effects spy franchise in film history is still pulling from this minute of a 1924 silent comedy. When you see it land in The Living Daylights you're seeing a direct quotation.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

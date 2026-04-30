@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_096",
+  "candidates": {
+    "science": [
+      {
+        "timestamp": "02:28:44",
+        "category": "science",
+        "title": "Gravity really can cross dimensions",
+        "body": "Cooper's line \"We brought ourselves\" rests on a real peculiarity of general relativity that Kip Thorne built the film's physics around: gravity is not confined to a membrane the way the other fundamental forces are in certain brane-world scenarios. In models with large extra spatial dimensions \u2014 the kind Thorne explores in The Science of Interstellar \u2014 gravitational effects can leak between branes, meaning gravity is the one interaction that could, in principle, reach across higher-dimensional space (\"the bulk\") to affect our familiar 3+1 dimensions. The film dramatizes this by having Cooper push on books and dust from inside the tesseract, but the underlying idea \u2014 that gravity uniquely penetrates extra dimensions \u2014 is a real theoretical proposal, not screenwriter invention.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:29:00",
+        "category": "science",
+        "title": "Binary encoded in gravitational anomalies",
+        "body": "Cooper encodes NASA's coordinates as binary \u2014 thick dust lines for ones, thin for zeros \u2014 transmitted via gravitational perturbations. This is the film's poetic version of how gravitational waves carry information. Thorne's original Jonathan Nolan script actually used gravitational wave detection (via something like LIGO) to discover the wormhole; Christopher Nolan removed it, then regretted the decision after LIGO's real detection in September 2015, barely a year after the film's release. The mechanism shown here \u2014 gravity modulating physical objects to encode data \u2014 is speculative, but Thorne endorsed it as consistent with his brane-world framework.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:29:27",
+        "category": "science",
+        "title": "The tesseract is four spatial dimensions",
+        "body": "The structure Cooper navigates is called a tesseract \u2014 a four-dimensional hypercube projected into three dimensions so a human can interact with it. Each \"panel\" represents Murph's bedroom at a different moment, with time laid out as a visible spatial axis. This is exactly how physicists describe the experience a hypothetical being in higher-dimensional space would have: our entire timeline would be visible at once, like frames of a film strip. Thorne's guideline was that the tesseract had to be built by beings who perceive time as a traversable physical dimension rather than a one-way flow, which is why Cooper can reach specific moments but not change the sequence of events.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:28:55",
+        "category": "science",
+        "title": "A bootstrap paradox the film embraces",
+        "body": "Cooper sends himself the coordinates that lead him to NASA, which leads him into the black hole, which lets him send the coordinates. This is a bootstrap paradox \u2014 a closed causal loop \u2014 and the film doesn't try to resolve it. Thorne's own research on closed timelike curves (with Sung-Won Kim) suggests that such loops may be self-consistent without requiring a \"first cause.\" His calculations indicate that any situation involving time travel permits many consistent solutions and need not generate a logical contradiction. The film is essentially dramatizing Thorne's published position: paradoxes formulated in time-travel stories may not actually be paradoxes at the level of precise physics.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "reference": [],
+    "history": [],
+    "production": [],
+    "craft": [],
+    "theme": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_033",
+  "annotations": [
+    {
+      "timestamp": "00:48:31",
+      "category": "science",
+      "title": "The Endurance is a rotating reference frame",
+      "body": "What you're watching here is the ship creating gravity by spinning. A body moving in a circle wants to fly off in a straight line; if the circle is a ring module and you're inside it, the floor of the ring is constantly pushing you inward, and your body interprets that push as gravity. One G at roughly 5.6 RPM given the Endurance's radius. The physics is real and correct, which is why it takes the crew a moment to calibrate. Romilly's nausea isn't acting — it's what happens when your vestibular system is told that straight-ahead is curving.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_018",
+  "annotations": [
+    {
+      "timestamp": "00:36:42",
+      "category": "history",
+      "title": "'Misshapen monsters,' 'people in a trance'",
+      "body": "The radio's accumulating eyewitness descriptions are written exactly the way 1968 wire-service copy was written. Multiple incompatible accounts, each attributed to a 'witness,' none of them confirmed by an authority. The accumulation is the point: the news is not going to give the survivors actionable information because the news itself does not have any. The film is making an argument about the limits of journalism in a real crisis, four months after the Tet Offensive had broken the official Pentagon narrative on every American front page.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:37:21",
+      "category": "theme",
+      "title": "The map and the markers",
+      "body": "The radio describes officials placing markers on a map to track the spread. The image \u2014 a wall map filling up with markers as the crisis grows \u2014 is the same image network television had been using to report Vietnam casualties and stateside race uprisings for the previous two years. The film is not just borrowing the language of 1968 news. It is borrowing the iconography. The audience knew exactly what kind of map the radio was talking about.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_104",
+  "candidates": {
+    "history": [
+      {
+        "timestamp": "02:41:45",
+        "category": "history",
+        "title": "The pioneer cycle completes itself",
+        "body": "The entire film has been structured as a replay of the American frontier narrative: environmental collapse drives an agricultural people to abandon their homes and cross an unimaginable distance to start over. The Dust Bowl \u2014 the real historical event that inspired the film's first act \u2014 ended the same way, with families arriving in California and building new lives from nothing. Brand alone on Edmunds' planet, removing her helmet to breathe alien air, is the Nolans' image of that moment of arrival: the homesteader stepping off the wagon. The difference is that this time the film is arguing the cycle is not a failure to be repeated but a species-level instinct to be embraced.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "02:42:42",
+        "category": "history",
+        "title": "Brand echoes the Lazarus astronauts \u2014 and real solo explorers",
+        "body": "Brand setting up camp alone on an alien world deliberately mirrors the Lazarus pioneers the film described earlier \u2014 each sent alone to a world with no guarantee of rescue. But it also echoes a long tradition of real solitary expeditions: Antarctic overwinterers like Admiral Byrd, or the Mars analog researchers NASA has studied for decades. Jonathan Nolan studied at Caltech while writing the script and was steeped in NASA's actual planning for long-duration isolation. The film ends not with triumph but with the unglamorous image of someone doing the work \u2014 pitching a tent on a new shore.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "02:41:05",
+        "category": "history",
+        "title": "Murph's station fulfills the Apollo promise",
+        "body": "Earlier in the film, Murph's school teaches that the Apollo missions were faked \u2014 propaganda designed to bankrupt the Soviets. Cooper Station is the film's rebuttal. The real Apollo program ended in 1972 partly because public opinion turned against spending on space while problems festered on Earth \u2014 the exact political dynamic the film depicts. Murph's achievement is what the film argues Apollo should have led to: not flags and footprints, but the engineering to actually move humanity off-world. Nolan visited both NASA and SpaceX while researching the film, and has said he wanted Interstellar to 'encourage the goal of human spaceflight.'",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:43:00",
+        "category": "history",
+        "title": "The O'Neill cylinder was a real 1970s proposal",
+        "body": "Cooper Station \u2014 the rotating habitat orbiting Saturn where Cooper wakes up \u2014 is modeled on the O'Neill cylinder, proposed by Princeton physicist Gerard K. O'Neill in 1976. O'Neill argued that free-floating space habitats were more practical than colonizing planetary surfaces. His ideas were taken seriously enough that NASA conducted summer studies on them. The film's final images of baseball fields and farmland curving upward inside the station are a direct visualization of O'Neill's original sketches, which depicted small towns and agriculture inside rotating cylinders. It's a real engineering concept being presented as humanity's actual future.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "production": [],
+    "craft": [],
+    "theme": []
+  }
+}

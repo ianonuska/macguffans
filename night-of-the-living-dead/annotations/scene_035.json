@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_035",
+  "annotations": [
+    {
+      "timestamp": "01:30:39",
+      "category": "history",
+      "title": "The visual register changes to the war on television",
+      "body": "The cut to the dawn posse is the cut to a different visual register entirely. The basement scenes have been claustrophobic, hand-held, intimate. The posse is shot wide, almost helicopter-style, men with rifles working through fields with hunting dogs. These are the compositions of the network television coverage of Vietnam \u2014 search-and-destroy operations, the unceremonious sweep of an open landscape by armed men. Sumiko Higashi's argument lives in this cut. Elliot Stein in the Village Voice: 'Middle America at war, and the zombie carnage seemed a grotesque echo of the conflict then raging in Vietnam.'",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:31:02",
+      "category": "production",
+      "title": "Real deputies, real rifles, real dogs",
+      "body": "Many of the men in the dawn posse were actual sheriff's deputies and locals from Butler County hired for the day. The rifles are real period hunting rifles owned by the men carrying them. The dogs are real hunting dogs. Romero is shooting documentary footage of a real Pennsylvania posse pretending to be a fictional Pennsylvania posse, in real cold January weather, in the actual fields he had been driving through for six months. The realism of the gear and the people is doing the documentary work that an actor-and-prop posse could not do.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

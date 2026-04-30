@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_032",
+  "annotations": [
+    {
+      "timestamp": "00:45:07",
+      "category": "reference",
+      "title": "The docking is a direct 2001 quote",
+      "body": "Nolan is openly borrowing from the docking sequence in Stanley Kubrick's 2001: A Space Odyssey, where the Pan Am shuttle mates with the rotating Space Station V to Strauss's \"Blue Danube.\" Same slow-dance physics, same deference to the actual speed of orbital mechanics, same refusal to pretend spacecraft can just clunk together. The choice to shoot this practically — with 15-meter miniature Endurance and Ranger models actually mounted on motion-control rigs — is Nolan paying Kubrick's ante. Where Kubrick had Strauss, Nolan has silence and the tick of Hoyte van Hoytema's IMAX aperture.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

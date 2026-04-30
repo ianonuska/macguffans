@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_100",
+  "candidates": {
+    "theme": [
+      {
+        "timestamp": "02:36:05",
+        "category": "theme",
+        "title": "The destination was never out there",
+        "body": "Cooper has spent the entire film trying to cross the universe to save his children, and he wakes up to find that the universe delivered him back to them \u2014 orbiting Saturn, the planet he passed on the way out. The film is arguing that the point of the journey was never the destination. It was the data Cooper transmitted through love and gravity, the knowledge that flowed backward through time. The hero's reward isn't a new world; it's proof that his sacrifice mattered to the people he left behind.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "02:36:08",
+        "category": "theme",
+        "title": "Saturn completes the circle",
+        "body": "The wormhole appeared near Saturn. Cooper passed through it years ago heading outward. Now he's found orbiting Saturn again, as if the entire odyssey bent back on itself. The film keeps insisting that gravity \u2014 and love \u2014 operate in loops, not lines. Cooper's trajectory through the tesseract, through Gargantua, deposits him right back at the threshold where the journey began. The structure of the rescue mirrors the structure of the film's argument: everything that can happen, will happen, including coming home.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "02:35:27",
+        "category": "theme",
+        "title": "124 years old and a newborn",
+        "body": "The doctor's line about Cooper being 124 years old is played lightly, but it's the film's thesis about time dilation made flesh. Cooper is biologically the same man who left his children decades ago. The film has been arguing all along that time is not lived equally \u2014 that a parent can be frozen in the moment of departure while their child ages into someone unrecognizable. This is the cost of the mission made literal: Cooper kept his body but lost his place in time.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:35:42",
+        "category": "theme",
+        "title": "Luck is the film's secular miracle",
+        "body": "\"You were extremely lucky\" \u2014 but the film has spent its entire runtime dismantling the idea of luck. Cooper wasn't found by chance. He was placed near Saturn by the tesseract, which was built by future humans, who exist because Murph solved the equation, which she solved because Cooper sent the data, which he could only send because he fell into Gargantua. The doctor calls it luck. The film calls it a closed causal loop sustained by love. The gap between those two interpretations is the gap the whole movie lives in.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "history": [],
+    "production": [],
+    "craft": []
+  }
+}

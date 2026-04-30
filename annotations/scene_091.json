@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_091",
+  "annotations": [
+    {
+      "timestamp": "02:18:13",
+      "category": "science",
+      "title": "What crossing an event horizon actually looks like",
+      "body": "Cooper narrates his descent in flashes — lightness, darkness, loss of control, computer failure. That phenomenology is not Hollywood. An observer falling into a spinning Kerr black hole would see exactly this: the universe behind them blue-shifted into a collapsing point, the stars distorting as gravitational lensing warps every light ray in the visible field, and the instruments failing as the local frame of reference becomes unphysical to talk about. Kip Thorne's DNGR software — the renderer Double Negative built for the film — was specifically written to simulate this view, and two academic papers were published on the results. What Cooper sees is what a physicist would expect to see.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

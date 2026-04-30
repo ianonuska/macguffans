@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_005",
+  "annotations": [
+    {
+      "timestamp": "00:05:25",
+      "category": "production",
+      "title": "Joe Keaton is Buster's actual father",
+      "body": "The Father is played by Joe Keaton — Buster's real father, the vaudeville performer who used to literally throw Buster across stages as a child as part of their act. Buster was billed as \"The Little Boy Who Can't Be Damaged.\" In Sherlock Jr. that man, the father who hurled him for laughs, plays the patriarch who throws the Boy out of the house for a crime he didn't commit. Keaton casts his own dad as the authority who banishes him. He never talked about it like it meant anything. It probably did.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:05:00",
+      "category": "craft",
+      "title": "The cast intertitles announce themselves like a stage program",
+      "body": "Keaton spends three intertitles in a row introducing characters by name and actor — unusually formal for a filmmaker who avoids cards on principle. The effect is theatrical, like a vaudeville bill. He's reminding you, before the dream sequence makes it explicit, that you are watching a constructed performance. The film knows it's a film.",
+      "spoiler_safe": true,
+      "confidence": "low"
+    }
+  ]
+}

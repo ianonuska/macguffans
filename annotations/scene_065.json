@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_065",
+  "annotations": [
+    {
+      "timestamp": "01:37:23",
+      "category": "production",
+      "title": "Svínafellsjökull is Mann's planet",
+      "body": "The ice world is a real place. Nolan shot Mann's surface at the Svínafellsjökull glacier in southeastern Iceland, the same glacier he'd used for Batman Begins years earlier. The crew spent two weeks on location with mock spaceships weighing about 10,000 pounds, trucked across the ice. The cold you see on the actors is real cold. The wind is real wind. The reason Mann's planet feels instantly wrong is that it's a planet — just not one you were supposed to visit. Nolan kept finding extraterrestrial landscapes by shooting places on Earth that don't look like they should be on Earth.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:37:33",
+      "category": "craft",
+      "title": "Mann's first breath is a performance choice",
+      "body": "Matt Damon plays Mann's revival as if he's being born, not waking up. The gasping, the crying, the inability to stop touching Cooper's face — Nolan cast Damon specifically because audiences trust him, and that trust is the raw material this entire performance is designed to spend. Watch how much weight Damon puts into \"pray you never learn just how good it can be to see another face.\" The film is opening a trapdoor and asking you to step onto it because Matt Damon is standing on it.",
+      "spoiler_safe": false,
+      "confidence": "medium"
+    }
+  ]
+}

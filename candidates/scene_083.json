@@ -1,0 +1,44 @@
+{
+  "scene_id": "scene_083",
+  "candidates": {
+    "production": [
+      {
+        "timestamp": "02:07:58",
+        "category": "production",
+        "title": "The spinning Endurance was a real miniature",
+        "body": "The damaged, spinning Endurance you're watching isn't a CGI model \u2014 it's a massive practical miniature built by New Deal Studios. The 1/15th-scale Endurance module spanned over 25 feet, mounted on a six-axis gimbal that allowed an operator to physically spin and tumble it. Van Hoytema's team mounted IMAX cameras directly onto the miniatures to mimic the look of NASA's own IMAX documentary footage. The crew called these models \"maxatures\" because of their sheer size.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:08:07",
+        "category": "production",
+        "title": "No green screen behind the actors",
+        "body": "Nolan's team created the visual effects for space sequences first, then projected them behind the actors using digital projectors rather than green screens. So when Cooper and Brand are reacting to the spinning Endurance and the pull of Gargantua, they're actually seeing rendered imagery of what their characters would see. It's a small thing, but it changes the quality of the performances \u2014 the actors' eyes are tracking something real.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:06:44",
+        "category": "production",
+        "title": "Van Hoytema rebuilt an IMAX camera to go handheld",
+        "body": "The claustrophobic cockpit shots throughout this sequence were possible because cinematographer Hoyte van Hoytema retooled an IMAX camera to be operated handheld \u2014 a first for the format. Standard IMAX cameras are enormous and designed for tripod or fixed mounts. Making one portable enough to shoot inside a cramped spacecraft interior let Nolan use the highest-resolution film format available for the most intimate, high-stakes moments.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "02:07:00",
+        "category": "production",
+        "title": "Nolan studied NASA documentaries for this look",
+        "body": "Nolan and van Hoytema studied the IMAX documentaries of filmmaker Toni Myers \u2014 the person who spent decades shooting real NASA missions in IMAX \u2014 as their primary visual reference. The goal was to make Interstellar's spacecraft footage feel like you're watching actual mission documentation, not a Hollywood movie. That slightly industrial, utilitarian quality to the camera placement inside the Ranger is deliberate mimicry of how cameras sit in real spacecraft.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "reference": [],
+    "science": [],
+    "history": [],
+    "craft": [],
+    "theme": []
+  }
+}

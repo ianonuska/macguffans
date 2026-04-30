@@ -1,0 +1,537 @@
+SHERLOCK JR. (1924) — Pseudo-script for annotation pipeline
+Runtime: 45 minutes (5 reels, ~4,065 ft)
+Director: Buster Keaton
+Format: Silent film with intertitles
+
+This pseudo-script combines documented intertitles (verbatim where preserved
+in research sources) with timestamped action descriptions. Timestamps are
+approximate within ~30 seconds and follow the standard 45-minute restoration.
+Per Jonathan Lack's structural analysis, the film breaks into a ~18-minute
+real-world setup, a ~22-minute dream sequence, and a ~5-minute resolution.
+
+================================================================
+ACT ONE — THE REAL WORLD (00:00:00 — 00:18:00)
+================================================================
+
+00:00:00  [TITLES] Opening title cards: Buster Keaton in "Sherlock Jr.",
+                   directed by Buster Keaton, produced by Joseph M. Schenck
+                   for Buster Keaton Productions, distributed by Metro
+                   Pictures Corporation.
+
+00:00:25  [INTERTITLE] "There is an old proverb which says: 'Don't try to
+                       do two things at once and expect to do justice to
+                       both.' This is the story of a boy who tried it.
+                       While employed as a moving picture operator in a
+                       small town theater he was also studying to be a
+                       detective."
+
+00:00:50  [ACTION] The Boy (Buster Keaton) sits in the empty auditorium of
+                   a small-town movie theater. He is reading a book titled
+                   "How to Be a Detective." The auditorium is empty around
+                   him, dim and cavernous.
+
+00:01:10  [INTERTITLE] (Quoted from book): rules of detection — observe,
+                       shadow, follow.
+
+00:01:25  [ACTION] The Theatre Manager enters and sees the Boy reading
+                   instead of cleaning.
+
+00:01:35  [INTERTITLE] Theatre Manager: "Say Mr. Detective, before you
+                       clean up any mysteries, clean up this theater!"
+
+00:01:50  [ACTION] The Boy gets up reluctantly and starts sweeping the
+                   theater aisles with a long broom. He is small in the
+                   wide frame; the camera holds the long shot.
+
+00:02:15  [ACTION] As he sweeps, the Boy discovers a pile of trash and
+                   pulls out a single dollar bill. He pockets it
+                   triumphantly.
+
+00:02:35  [ACTION] A young woman approaches him from outside the theater.
+
+00:02:45  [INTERTITLE] Girl who lost a dollar: "I lost a dollar. Did you
+                       find it?" — Projectionist: "In there?" — Girl:
+                       "Yes, did you?"
+
+00:03:00  [ACTION] The Boy hesitates, then surrenders the dollar to her.
+                   A second woman appears and also claims to have lost a
+                   dollar — the Boy reluctantly hands over the dollar he'd
+                   pulled from his own pocket. A burly third man approaches
+                   to make the same claim; the Boy, having no more money,
+                   pulls his pockets inside-out to demonstrate. The man
+                   stares him down menacingly. The Boy reaches into the
+                   trash pile and pulls out the original wallet from
+                   which he'd retrieved the bill — handing the entire
+                   wallet over silently.
+
+00:03:55  [ACTION] The Boy is now broke. He digs around in his clothing
+                   and finds a few coins.
+
+00:04:15  [ACTION] He walks down the street to a candy/confectionery
+                   shop. Inside, he selects a small box of chocolates.
+
+00:04:35  [ACTION] At the counter, the Boy realizes the box is priced at
+                   $1. He has the dollar but wants the gift to seem more
+                   impressive. He takes a pencil from his pocket and
+                   carefully alters the price tag from "$1" to "$4."
+
+00:05:00  [INTERTITLE] (Card introducing characters): "The girl in the
+                       case. — Kathryn McGuire."
+
+00:05:10  [ACTION] Cut to the parlor of the Girl's house. The Girl
+                   (Kathryn McGuire) sits in a comfortable bourgeois
+                   parlor. She is young, pretty, in modest day-clothes.
+
+00:05:25  [INTERTITLE] "The girl's father had nothing to do so he got a
+                       hired man to help him. — Joe Keaton — Erwin
+                       Connelly."
+
+00:05:40  [ACTION] The Girl's Father (Joe Keaton — Buster's real father)
+                   sits in an armchair near the window. The Hired Man
+                   (Erwin Connelly) loafs nearby. Their staging is broad
+                   and comic — neither is doing anything resembling work.
+
+00:06:00  [INTERTITLE] "The local sheik. — Ward Crane."
+
+00:06:10  [ACTION] Cut to The Sheik (Ward Crane) — slick-haired, dressed
+                   in a sharp suit, oily and confident. He preens and
+                   adjusts his tie.
+
+00:06:30  [ACTION] The Boy arrives at the Girl's house with his $1/$4
+                   chocolate box. He presents it to the Girl with great
+                   ceremony. She is pleased.
+
+00:07:00  [ACTION] The Boy nervously produces a small ring — an
+                   engagement ring with a tiny stone — and presents it
+                   to her. The gesture is awkward and earnest. She
+                   accepts it and seems genuinely moved.
+
+00:07:30  [ACTION] The Sheik arrives unannounced and pushes his way into
+                   the parlor. He greets the Girl with familiarity that
+                   suggests presumption. The Father is distracted with
+                   his own pocket watch — a heavy gold watch on a chain
+                   he keeps consulting.
+
+00:07:55  [ACTION] In a swift pickpocket move, the Sheik lifts the
+                   gold watch from the Father's vest pocket. The
+                   Father does not notice. The Boy, distracted with
+                   the Girl, does not notice either. Only the audience
+                   sees it.
+
+00:08:25  [ACTION] The Sheik makes an excuse to leave and exits the
+                   parlor. He goes directly to the local pawnshop.
+
+00:08:50  [ACTION] At the pawnshop counter, the Sheik pawns the watch
+                   and receives $4 in cash plus a pawn ticket marked
+                   "$4."
+
+00:09:15  [ACTION] With the $4, the Sheik walks to the same candy
+                   shop the Boy visited. He buys an expensive $3 box
+                   of chocolates — leaving him $1 in change.
+
+00:09:40  [ACTION] The Sheik returns to the Girl's house and presents
+                   his more impressive box of chocolates. He casually
+                   slips the pawn ticket into the Boy's coat pocket as
+                   he passes him.
+
+00:10:05  [ACTION] The Father suddenly realizes his watch is missing.
+                   He searches his pockets in mounting alarm. The
+                   parlor goes still.
+
+00:10:30  [INTERTITLE] (Boy/Sherlock-style reading from the manual):
+                       "Search everybody."
+
+00:10:45  [ACTION] The Boy steps forward proudly to apply his
+                   detective book's first rule. He insists on searching
+                   everyone in the room. He gestures dramatically. The
+                   Father, the Hired Man, the Sheik, and the Girl all
+                   submit to his search.
+
+00:11:15  [ACTION] The Boy makes a great show of searching the others
+                   first, finding nothing. Then the Sheik (with mock
+                   helpfulness) suggests the Boy be searched too. The
+                   Boy submits — and the pawn ticket is discovered in
+                   his coat pocket.
+
+00:11:40  [ACTION] The Father examines the ticket — $4, the same
+                   marked price as the candy box the Boy gave the
+                   Girl. The case looks airtight. The Father's face
+                   hardens. The Girl looks at the Boy in disbelief
+                   and slowly removes the ring he gave her.
+
+00:12:10  [ACTION] The Father points at the door. The Boy is silently,
+                   miserably banished from the house. He walks out
+                   alone.
+
+00:12:35  [INTERTITLE] (Boy's resolve, paraphrased from book):
+                       "Shadow your man closely."
+
+00:12:50  [ACTION] The Boy follows the Sheik out. He shadows the Sheik
+                   through the streets, walking unnaturally close behind
+                   him in the manner of an amateur tail. The Sheik notices
+                   immediately and amuses himself by leading the Boy on
+                   pointless detours.
+
+00:13:25  [ACTION] BANANA PEEL GAG: The Boy spots a banana peel on the
+                   ground and tries to plant it strategically. He
+                   places it in the Sheik's path. The Sheik steps over
+                   it. The Boy circles back, picks up the peel, throws
+                   it again. Eventually the Boy himself slips on the
+                   peel.
+
+00:14:00  [ACTION] The chase moves into the railway yard. The Sheik
+                   leads the Boy through a maze of stationary boxcars.
+                   At one point the Boy walks alongside a slowly moving
+                   freight train, hand on its side, deep in thought.
+
+00:14:30  [ACTION] WATER TOWER STUNT (the real injury): The Boy climbs
+                   atop a moving boxcar to leap to another car. He
+                   reaches up to grab a water spout / tower release rope
+                   to swing across. The water tower spout opens and a
+                   massive deluge of water — reportedly thousands of
+                   gallons — pours straight down on his head and
+                   shoulders, knocking him off the train and slamming him
+                   against the rail below. (The footage of this real
+                   injury appears in the final cut. Keaton fractured his
+                   top vertebra and did not know for nine years.)
+
+00:15:00  [ACTION] The Boy picks himself up, soaked, dazed, miserable.
+                   The chase is over. He has lost his man.
+
+00:15:25  [INTERTITLE] "As a detective he was all wet, so he went back
+                       to see what he could do to his other job."
+
+00:15:45  [ACTION] The Boy walks back to the theater alone. He climbs
+                   into the projection booth. He starts the projector.
+                   The night's feature — "Hearts and Pearls" — begins
+                   to play down on the auditorium screen.
+
+00:16:15  [ACTION] In the parlor scene, the Girl (uncertainly) asks the
+                   Father about the missing watch. She walks back to the
+                   pawnshop on her own initiative — unlike the Boy's
+                   useless detective routine, she simply asks the
+                   pawnshop owner who sold him the watch. The pawnbroker
+                   describes the seller. It is unmistakably the Sheik.
+
+00:16:55  [ACTION] (Cross-cut) Back in the projection booth, the Boy
+                   sits at his projector, exhausted and heartbroken. He
+                   leans his head against the projector. His eyes
+                   slowly close.
+
+00:17:30  [INTERTITLE] (Title card naming the film-within-the-film):
+                       "Hearts and Pearls — or The Lounge Lizard's Lost
+                       Love."
+
+00:17:45  [ACTION] On the screen below, the Hearts and Pearls melodrama
+                   begins to play. We see a society party in an
+                   aristocratic mansion. Two figures emerge in the
+                   frame: a society girl and a slick suitor.
+
+================================================================
+ACT TWO — THE DREAM SEQUENCE (00:18:00 — 00:40:00)
+================================================================
+
+00:18:00  [ACTION] The Boy is now asleep at the projector. A double-
+                   exposed translucent figure — his dream-self — slowly
+                   stands up out of his sleeping body and steps out of
+                   the projection booth, leaving the sleeping Boy
+                   slumped beside the running projector.
+
+00:18:30  [ACTION] The dream-self walks down the auditorium aisle
+                   toward the screen. He looks up at the moving image.
+                   On screen, the Hearts and Pearls characters — the
+                   society girl and her suitor — slowly transform into
+                   the figures of the Real Girl and the Real Sheik.
+
+00:19:00  [ACTION] The dream-self watches in growing distress as the
+                   on-screen Sheik gets too friendly with the on-screen
+                   Girl. His face hardens. He walks closer to the
+                   screen, hesitates, and then climbs up onto the stage
+                   and walks straight INTO THE SCREEN.
+
+00:19:30  [ACTION] (THE FAMOUS SCREEN-ENTRY SHOT — built on a stage with
+                   a black cut-out screen, lit so it reads as
+                   projection.) The Boy enters the film space. The
+                   characters in the film — the villainous Sheik —
+                   immediately notice the intruder and physically grab
+                   him and throw him bodily out of the frame, off the
+                   stage, back into the auditorium.
+
+00:19:55  [ACTION] He climbs back up. The Sheik throws him out again.
+                   He climbs back up a third time and this time the
+                   film cuts on him.
+
+00:20:15  [ACTION] (THE SHIFTING ENVIRONMENTS / EDIT GAUNTLET — the
+                   film's most famous technical sequence, achieved with
+                   surveying instruments to maintain Keaton and camera
+                   in identical positions across cuts.) The Boy now
+                   stands at the front door of the aristocratic house.
+                   He turns to leave — the cut hits — and instead of
+                   the steps he is now on a low garden-wall pedestal.
+                   He sits down — the cut hits — and he is now sitting
+                   in the middle of a busy street, with cars rushing
+                   past him on both sides. He scrambles to a safer
+                   place — the cut hits — and he is now standing on a
+                   high mountain crag. He steps backward — the cut hits
+                   — and he is now in a jungle facing a den of lions.
+                   He backs away — the cut hits — and he is at the
+                   edge of a cliff over an ocean. He dives — the cut
+                   hits — and he is face-down in a snowdrift with his
+                   legs sticking straight up in the air. He extracts
+                   himself — the cut hits — and he is at a desert
+                   grave / sand dune. He recoils — the cut hits — and
+                   we are back at the original garden wall. The Boy
+                   leans against the wall and accepts that the film
+                   has stopped throwing him out.
+
+00:21:30  [INTERTITLE] (Title card introducing the dream's narrative):
+                       Sherlock Jr. is the world's greatest detective —
+                       a "crime-crushing criminologist."
+
+00:21:50  [ACTION] The Boy is now transformed. He is wearing a top
+                   hat, morning dress, spats, and carrying a cane —
+                   the elegant Sherlock Jr. of the dream-film. His
+                   posture is erect, his face still impassive but
+                   newly confident. He walks toward the aristocratic
+                   house with a detective's swagger.
+
+00:22:15  [ACTION] Inside the mansion: the Father (now an aristocrat
+                   in formal evening dress) is showing the Girl (also
+                   in elegant evening wear) a string of pearls in a
+                   vault. The Father turns away. In a flash the
+                   Sheik-as-Villain steals the pearls. The vault is
+                   discovered empty.
+
+00:22:50  [INTERTITLE] The Sheik (in panic): "We are lost! He is
+                       sending for the world's greatest detective —
+                       Sherlock Jr.!"
+
+00:23:10  [ACTION] The Father places a phone call. Sherlock Jr.
+                   arrives at the mansion almost instantly,
+                   accompanied by his assistant Gillette (Ford West).
+                   He examines the scene of the crime, glancing
+                   pointedly at the suspects, his face like a mask.
+
+00:23:40  [ACTION] Sherlock Jr. retires with Gillette to plan. The
+                   Villain and the Butler conspire to assassinate
+                   him before he can solve the crime. They prepare a
+                   trap.
+
+00:24:10  [ACTION] FIRST ASSASSINATION ATTEMPT — POISONED DRINK: The
+                   Butler offers Sherlock Jr. a drink. Sherlock,
+                   without ever appearing to notice, switches the
+                   glass with the Villain's. The Villain raises the
+                   glass to his own lips, panics, and pours it into
+                   a potted plant — which immediately wilts and dies.
+
+00:24:50  [ACTION] SECOND ASSASSINATION ATTEMPT — THE BOOBY-TRAPPED
+                   CHAIR: The Butler positions a chair in the parlor
+                   directly underneath an enormous battle-axe rigged
+                   to drop from the ceiling. The Sheik gestures
+                   toward it.
+
+00:25:10  [INTERTITLE] The Sheik (to butler, gesturing at the chair):
+                       "That's a detective. When he's dead I'll put
+                       you in there."
+
+00:25:25  [ACTION] Sherlock Jr. is invited to sit. He pauses
+                   imperceptibly, examines the situation, then
+                   smoothly moves to a different chair. The first
+                   chair sits empty under the rigged axe. The Butler
+                   eventually wanders into it himself by accident and
+                   barely escapes.
+
+00:26:00  [ACTION] THIRD ASSASSINATION ATTEMPT — THE EXPLODING POOL
+                   GAME: The Butler sets up a billiards table. He
+                   secretly replaces the 13 ball with an identical
+                   ball packed with explosives. He invites Sherlock
+                   Jr. to play.
+
+00:26:30  [ACTION] (POOL TABLE SEQUENCE — Keaton trained for four
+                   months with a pool expert and shot the trick shots
+                   over five days; cuts assembled to look like a
+                   single continuous game.) Sherlock Jr. begins
+                   running the table. He sinks ball after ball with
+                   impossible trick shots — bank shots, cushion
+                   shots, jumps, masses. With each shot, he
+                   somehow narrowly avoids hitting the 13 ball.
+
+00:27:30  [ACTION] The Butler watches in escalating panic as the
+                   13 ball remains untouched on the table. The
+                   tension is held entirely by the audience knowing
+                   the ball is rigged.
+
+00:28:00  [ACTION] Eventually only the 13 ball remains. Sherlock Jr.
+                   lines up the shot. He sinks the 13 ball cleanly
+                   into a pocket — and nothing happens. (The
+                   audience expects the explosion the entire time;
+                   the joke pays off later.) Sherlock Jr. racks his
+                   cue and walks out. The Butler picks up the
+                   recovered 13 ball — which then explodes harmlessly
+                   in a puff in his hand.
+
+00:28:35  [INTERTITLE] "By the next day the master mind had completely
+                       solved the mystery — with the exception of
+                       locating the pearls and finding the thief."
+
+00:28:55  [ACTION] Sherlock Jr. has tracked the gang to a warehouse
+                   on the edge of town. He and Gillette approach the
+                   building cautiously.
+
+00:29:25  [ACTION] Inside the warehouse, the Villain and his gang are
+                   negotiating with a fence over the stolen pearls.
+                   The Girl has been kidnapped and is held captive in
+                   a back room.
+
+00:29:55  [ACTION] Sherlock Jr. is spotted. The gang chases him. He
+                   runs to the second story.
+
+00:30:15  [ACTION] WINDOW-DRESS-DISGUISE GAG: Gillette has previously
+                   set up a paper-hoop in a second-story window, with
+                   an old lady costume hidden inside it. (One of the
+                   "planted" details Lack identifies as paying off
+                   minutes later.) Sherlock Jr. takes a running leap,
+                   dives through the paper hoop, and on the way
+                   through changes into the dress and bonnet. He
+                   lands on the street disguised as a stooped elderly
+                   woman in a long dress. The gang runs past him on
+                   the sidewalk without recognizing him.
+
+00:30:55  [ACTION] SUITCASE TRICK GAG: Gillette stands on the
+                   sidewalk holding open a battered suitcase / vendor's
+                   case at chest height. Sherlock Jr. takes a running
+                   start and DIVES head-first into the suitcase.
+                   Gillette closes it. Sherlock Jr. has vanished
+                   completely. (The trick: trap door, an actor lying
+                   horizontally, vaudeville pedigree from Joe Keaton.)
+                   Gillette walks calmly away with the suitcase.
+
+00:31:30  [ACTION] Sherlock Jr. and Gillette regroup. They steal a
+                   motorcycle. Sherlock Jr. climbs onto the
+                   handlebars facing forward, in his top hat. Gillette
+                   sits on the seat to drive. The motorcycle launches
+                   off.
+
+00:32:00  [ACTION] MOTORCYCLE HANDLEBARS CHASE BEGINS: They roar out
+                   of the alley and onto a country road. They hit a
+                   sharp bump or muddy puddle — and Gillette is
+                   launched off the back of the motorcycle. He lands
+                   in the road. Sherlock Jr., riding on the
+                   handlebars facing forward, never notices that his
+                   driver is gone. The motorcycle continues to
+                   accelerate, unmanned.
+
+00:32:35  [ACTION] (One of the most extended and dangerous practical
+                   stunt sequences in silent cinema, performed by
+                   Keaton himself.) Sherlock Jr., perched and
+                   oblivious, rides the riderless motorcycle through:
+                   - a construction site, weaving between digging crews
+                     who jump out of the way at the last possible second
+                   - an Irish bachelor party where the celebrants are
+                     hurling things into the road
+                   - a country picnic where he passes through the middle
+                     of a spread blanket
+                   - a high bridge with a section missing in the middle
+                     (he crosses the gap by riding atop two timed
+                     trucks that briefly fill the gap underneath him)
+                   - a railway crossing where he passes in front of an
+                     oncoming train
+                   - underneath another moving truck
+
+00:34:00  [ACTION] The motorcycle eventually reaches the gang's
+                   hideout cabin. Sherlock Jr., still riding the
+                   handlebars, is launched feet-first through the
+                   cabin window and crashes directly into the chest
+                   of the Butler, knocking him senseless. The
+                   Villain looks up in shock.
+
+00:34:30  [ACTION] Sherlock Jr. fights the Villain in the cabin
+                   while freeing the Girl. They escape together.
+
+00:35:00  [ACTION] CAR CHASE: Sherlock Jr. and the Girl flee in a
+                   convertible car. The gang pursues. They drive
+                   recklessly along a country road that ends at a
+                   lake.
+
+00:35:40  [ACTION] (THE CAR-BECOMES-BOAT GAG — referenced as the
+                   gag later reused in The Living Daylights, 1987.)
+                   Sherlock Jr. brakes hard at the water's edge. The
+                   four-wheel brakes stop the chassis cleanly — but
+                   the body of the car is not actually attached to
+                   the frame. The car body slides forward off the
+                   chassis and continues into the lake, floating like
+                   a boat. Sherlock Jr. raises the convertible top
+                   and uses it as a sail. He and the Girl glide
+                   serenely across the water.
+
+00:36:30  [ACTION] Sherlock Jr. presents the recovered pearls to the
+                   Girl. They embrace.
+
+00:37:00  [ACTION] The car-boat then abruptly fills with water and
+                   sinks beneath them. They both go under.
+
+00:37:30  [ACTION] (Dream logic / surreal conclusion to the dream
+                   sequence — the rescue is both perfect and
+                   immediately absurd.)
+
+================================================================
+ACT THREE — THE WAKING (00:40:00 — 00:45:00)
+================================================================
+
+00:40:00  [ACTION] (Cross-fade back to the projection booth.) The
+                   Boy is still slumped at the projector. The dream-
+                   self fades back into his sleeping body. On the
+                   screen below, "Hearts and Pearls" continues to
+                   play to its conclusion.
+
+00:40:30  [ACTION] The Boy wakes up. He looks around the projection
+                   booth, dazed.
+
+00:40:50  [ACTION] The Girl appears in the doorway of the projection
+                   booth. She has come to the theater to find him.
+
+00:41:15  [ACTION] (No intertitle — the reconciliation is silent and
+                   physical.) She tells him with her face and hands
+                   that she went to the pawnshop, that she knows what
+                   the Sheik did, that she is sorry.
+
+00:41:45  [ACTION] The Boy doesn't know how to respond. He looks
+                   uncertain, embarrassed, hopeful.
+
+00:42:00  [ACTION] (THE FAMOUS ENDING — the Boy mimics the on-screen
+                   romance.) The Boy turns and looks down through the
+                   projection-booth window at the screen. On screen,
+                   the leading man of "Hearts and Pearls" is taking
+                   his leading lady's hand. The Boy looks at the Girl
+                   beside him and copies the gesture exactly: takes
+                   her hand.
+
+00:42:30  [ACTION] On screen, the leading man slides a ring onto the
+                   leading lady's finger. The Boy looks at the
+                   screen, looks at the Girl, and slips a ring onto
+                   her finger.
+
+00:43:00  [ACTION] On screen, the leading man kisses the leading
+                   lady. The Boy hesitantly leans in and kisses the
+                   Girl. (He is learning courtship in real time from
+                   a movie.)
+
+00:43:30  [ACTION] On screen, dissolve. The leading couple is now
+                   sitting on a sofa, holding two infant children
+                   between them.
+
+00:43:55  [ACTION] The Boy looks at the screen — at the babies — and
+                   then looks at the Girl beside him. His face goes
+                   slack with confusion. He has no idea how to
+                   imitate this part. The film cannot teach him
+                   everything.
+
+00:44:25  [ACTION] (Final shot — held on Keaton's deadpan face in
+                   the projection booth, the on-screen babies still
+                   visible behind him.)
+
+00:44:50  [TITLES] "THE END"
+
+================================================================
+END OF SCRIPT
+================================================================

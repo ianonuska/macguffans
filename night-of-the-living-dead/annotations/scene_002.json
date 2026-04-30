@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_002",
+  "annotations": [
+    {
+      "timestamp": "00:02:19",
+      "category": "craft",
+      "title": "Two minutes of bickering before any horror grammar",
+      "body": "Johnny and Barbra spend the first sequence of dialogue arguing about the time change, the long drive, and their mother's insistence on the wreath. None of this is horror-film material. The film is committing to family-friction realism so the rupture, when it comes, will hit harder. Hammer would have filled this slot with foreboding. Romero fills it with an irritated brother complaining about losing an hour of sleep.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:02:38",
+      "category": "history",
+      "title": "Three hours from Pittsburgh into Butler County",
+      "body": "Johnny's complaint that they have a three-hour drive back is the geography of the actual production. Image Ten was based in downtown Pittsburgh; the cemetery and farmhouse exteriors were shot near Evans City, in Butler County, about thirty miles north of the city. Romero is filming the drive his own crew was making every day to reach the location. The script is built on top of a real Pittsburgh-to-rural-Pennsylvania commute.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:03:17",
+      "category": "craft",
+      "title": "The first failed broadcast in the car",
+      "body": "The car radio cuts out: 'We're coming back on the air after an interruption due to technical problem.' This is the first of many broadcasts in the film that will fail to give the characters or the audience usable information. Romero is going to use radios and television sets as the structural backbone of the film's exposition, and the first broadcast we hear has already broken. The pattern is set in three seconds: there will be authority voices, and they will not help.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

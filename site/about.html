@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>about &mdash; macguffans</title>
+  <meta name="description" content="macguffans is film commentary written by an LLM, edited by humans who love movies, designed to appear in the moment you pause.">
+  <meta property="og:title" content="about macguffans">
+  <meta property="og:description" content="film commentary written by an LLM, edited by humans who love movies, designed to appear in the moment you pause.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macguffans.com/about">
+  <meta property="og:image" content="/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="about macguffans">
+  <meta name="twitter:description" content="film commentary written by an LLM, edited by humans who love movies.">
+  <meta name="twitter:image" content="/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body class="page-about">
+  <svg class="grain" aria-hidden="true">
+    <filter id="grain-filter-about">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#grain-filter-about)" />
+  </svg>
+  <header class="site-header">
+    <a href="index.html" class="wordmark">macguffans</a>
+    <nav>
+      <a href="films.html">catalog</a>
+      <a href="about.html">about</a>
+    </nav>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>macguffans</h1>
+      <p class="tagline">every film has macguffans.</p>
+    </div>
+    <section>
+      <h2>what this is</h2>
+      <p>
+        macguffans is film commentary written by a language model, edited by humans who love movies, and designed to appear in the exact moment you pause. The idea is simple and a little old-fashioned: when a film is doing something worth noticing &mdash; a reference, a historical echo, a bit of craft that would otherwise slip past &mdash; someone should lean over and tell you. That has always been the best part of watching a film with a friend who knows too much about it. We are trying to be that friend, at scale, without turning it into a listicle.
+      </p>
+      <p>
+        Every annotation is tied to a scene and a timestamp. When you hit pause, the sidebar tells you what the film is doing right now. Not what happens next, not a running plot summary &mdash; what is happening in this shot, and why it matters. If nothing interesting is happening, we say nothing.
+      </p>
+    </section>
+    <section>
+      <h2>why public domain films</h2>
+      <p>
+        This site hosts films that are in the public domain. That means we can host the video directly and reach anyone with a browser, without asking anyone's permission, without any streaming account, without any subscription. Buster Keaton's Sherlock Jr. is not locked behind a paywall owned by a company that did not exist when it was made. A century later, it belongs to everyone. We think a good way to honor that is to give it the most attentive presentation we can.
+      </p>
+      <p>
+        There is also a macguffans browser extension, which does the same thing for films we cannot legally host ourselves &mdash; the paid catalogs on Prime Video, Netflix, and the rest. Same editorial standard, different delivery.
+      </p>
+    </section>
+    <section>
+      <h2>the editorial standard</h2>
+      <p>
+        We call it the Goodfellas test. Imagine you are watching Goodfellas with Martin Scorsese sitting next to you, and he leans over to say something about the Copacabana tracking shot. Whatever he says next is going to be worth hearing. It is going to be specific. It is going to reveal something you would not have noticed. It is going to respect your attention, because he assumes you are already paying attention.
+      </p>
+      <p>
+        That is the bar. A macguffans annotation should feel like a thing a person who genuinely loves this film said out loud, because they could not help themselves, and it should be the kind of thing you would want to remember. No summaries of what you are already watching. No cut-and-paste trivia from the first page of a search result. No spoilers for what is about to happen unless we ask you first. When we are not confident, we say so. When we are wrong, we correct the record and keep going.
+      </p>
+    </section>
+    <section class="contact">
+      <h2>contact</h2>
+      <p>
+        <a href="mailto:hello@macguffans.com">hello@macguffans.com</a>
+      </p>
+      <p>Social links coming soon.</p>
+    </section>
+    <!-- SIGNUP SECTION DISABLED until Tally form is live. Re-enable by removing the two outer <!- - ... - -> wrappers below. -->
+    <!--
+    <section class="signup-section" aria-labelledby="signup-heading-about">
+      <h2 id="signup-heading-about">tell us what to cover next</h2>
+      <p>Suggest a film and we'll email you when we cover it.</p>
+      <div class="tally-embed-wrap">
+    -->
+        <!--
+          TALLY EMBED PLACEHOLDER
+          ======================================================
+          Same form as the one on index.html. To activate:
+          replace PLACEHOLDER in the data-tally-src URL below
+          with your real Tally form ID (the same ID used on the
+          homepage). See index.html for the full setup notes on
+          dashboard color configuration.
+        -->
+    <!--
+        <iframe data-tally-src="https://tally.so/embed/PLACEHOLDER?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+                loading="lazy"
+                width="100%"
+                height="240"
+                frameborder="0"
+                marginheight="0"
+                marginwidth="0"
+                title="suggest a film"></iframe>
+      </div>
+    </section>
+    -->
+  </main>
+  <footer class="site-footer">
+    macguffans &mdash; 2026
+    <span class="sep">&middot;</span>
+    <a href="index.html">home</a>
+    <span class="sep">&middot;</span>
+    <a href="films.html">catalog</a>
+    <span class="sep">&middot;</span>
+    <a href="mailto:hello@macguffans.com">hello@macguffans.com</a>
+  </footer>
+  <script async src="https://tally.so/widgets/embed.js"></script>
+</body>
+</html>

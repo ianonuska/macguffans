@@ -1,0 +1,36 @@
+{
+  "scene_id": "scene_004",
+  "candidates": {
+    "science": [
+      {
+        "timestamp": "00:04:00",
+        "category": "science",
+        "title": "The ghost is a gravitational anomaly",
+        "body": "Cooper dismisses Murph's ghost as \"not very scientific,\" but the film is already showing you real physics. The books falling off the shelf aren't caused by a spirit \u2014 they're caused by gravitational anomalies, which the film treats as distortions in spacetime that can exert selective force on physical objects. Kip Thorne's ground rule for the film was that nothing would violate established physical laws, but he allowed wild speculations rooted in science. Gravity's ability to cross dimensions \u2014 including time \u2014 is the central scientific premise of the entire film, and it's being introduced right here, disguised as a haunted bookshelf.",
+        "spoiler_safe": false,
+        "confidence": "high"
+      },
+      {
+        "timestamp": "00:04:14",
+        "category": "science",
+        "title": "Cooper teaches the scientific method",
+        "body": "\"Record the facts, analyze, get to the how and the why, then present your conclusions.\" Cooper is casually laying out the empirical method for a 10-year-old \u2014 observe, hypothesize, test. The film is doing something sneaky here: it's establishing that Murph will approach this mystery like a scientist, not a believer. That discipline is what eventually lets her decode the data. Thorne insisted the screenplay's speculations spring from science, not screenwriting, and Cooper is essentially stating Thorne's own ground rules to his daughter.",
+        "spoiler_safe": true,
+        "confidence": "medium"
+      },
+      {
+        "timestamp": "00:04:47",
+        "category": "science",
+        "title": "The blight is real-ish but accelerated",
+        "body": "\"They're saying it's the last harvest for okra. Ever.\" The film's blight scenario \u2014 crops failing one species at a time \u2014 is inspired by real monoculture vulnerabilities like the Irish Potato Famine and the Dust Bowl wheat collapse. But astrobiologist David Grinspoon pointed out that a blight reducing atmospheric oxygen enough to threaten human survival would take millions of years, not decades. Thorne acknowledged this was one area where dramatic license won out over strict accuracy. The timeline is compressed to make extinction feel urgent within a single generation.",
+        "spoiler_safe": true,
+        "confidence": "high"
+      }
+    ],
+    "reference": [],
+    "production": [],
+    "history": [],
+    "craft": [],
+    "theme": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_001",
+  "annotations": [
+    {
+      "timestamp": "00:00:30",
+      "category": "production",
+      "title": "The whole score is a stock library",
+      "body": "Every cue in Night of the Living Dead is a needle-drop from the Capitol Hi-Q production music library that Karl Hardman pulled off his shelf and Romero edited to picture. The reels Hardman used had also been used to score Gumby in 1956, Teenagers from Outer Space in 1959, and a 1959 civil-defense film about how to behave during a nuclear attack. The reason the score 'feels right' for the film is that the same library cues had been used to underscore the cultural production of mid-century Cold-War dread for the previous decade. The film inherits the entire vocabulary by accident of budget.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:00:45",
+      "category": "craft",
+      "title": "Romero refuses the gothic cold open",
+      "body": "A 1968 horror film of any pedigree \u2014 Hammer, Universal, AIP \u2014 would open this slot with mist, candelabras, a gothic title-card flourish, and a swelling brass theme. Romero opens with an empty rural road and the kind of moody library cue an industrial filmmaker would have laid in over a corporate orientation video. He is announcing his register before the first line of dialogue. This is going to be a film that looks like a Pittsburgh documentary, not a horror picture.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

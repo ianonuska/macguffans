@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene_037",
+  "annotations": [
+    {
+      "timestamp": "01:33:34",
+      "category": "theme",
+      "title": "The single most important annotation in the film",
+      "body": "Ben survives the night. He is the most competent person in the room for ninety minutes. He is killed at dawn by the people who were supposed to save him because they cannot tell the difference between him and the threat. The film does not editorialize. There is no music. There is no slow motion. There is a deputy with a rifle, a sheriff giving the order, and a head shot. This is the moment Night of the Living Dead becomes a film about America rather than a film about ghouls. Every later reading of the film \u2014 the lynching reading, the Vietnam reading, the Robin Wood family-cannibal reading \u2014 flows out of this single unceremonious killing.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:33:40",
+      "category": "production",
+      "title": "Improvised by the production manager",
+      "body": "'Good shot. Okay, he's dead. Let's go get him.' This line is improvised by George Kosana, the actual production manager of the film, in the role of Sheriff McClellan. Romero cast a non-actor as the sheriff because he wanted the line readings to sound the way real Pittsburgh authority sounded \u2014 unceremonious, uninterested, professional, the bored cadence of a man finishing a workday. There is no actor in 1968 American cinema who could have read the line that flatly. Kosana could read it that flatly because he was not acting.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:33:43",
+      "category": "history",
+      "title": "Duane Jones insisted on this ending",
+      "body": "Karl Hardman's account of how the ending got fixed: Duane Jones told Romero that the Black community would 'rather see me dead than saved, after all that had gone on, in a corny and symbolically confusing way.' Jones was telling Romero that an upbeat survival ending \u2014 Ben rescued by the posse, walking off into the dawn \u2014 would have been a worse betrayal than a death. The ending the film has is the ending Jones pushed for. He understood, in 1968, that the only honest ending available to a Black character in a film made in the year of King's assassination was the one that refused reassurance.",
+      "spoiler_safe": false,
+      "confidence": "medium"
+    }
+  ]
+}

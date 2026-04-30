@@ -1,0 +1,37 @@
+{
+  "scene_id": "scene_005",
+  "annotations": [
+    {
+      "timestamp": "00:06:10",
+      "category": "reference",
+      "title": "Karloff impression as a meta-prediction",
+      "body": "Johnny's 'They're coming to get you, Barbra' is a Boris Karloff impression. Romero and Russo grew up on Universal monsters as syndicated late-night television in Pittsburgh \u2014 the same Shock Theater package that gave Bill Cardille his day job over at WIIC. The Karloff impression is a quotation of the entire gothic horror tradition Night of the Living Dead is about to demolish. The joke becomes the literal premise inside sixty seconds. There is no other line in horror cinema that does this kind of work in eight words.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:06:24",
+      "category": "craft",
+      "title": "The first kill has no horror-film grammar",
+      "body": "Watch what is missing. There is no music sting on the killing strike. There is no jump cut to a reaction. There is no close-up of Johnny's face hitting the tombstone. The attack is shot in available light, in a long handheld take, the way a documentary cameraperson would shoot something that was actually happening in front of them. Romero is committing to the documentary register from the first death in the film, and he is going to hold that register for ninety minutes.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:06:24",
+      "category": "production",
+      "title": "Bill Hinzman, the friend who became a horror icon",
+      "body": "Bill Hinzman, the lanky figure walking across the cemetery in the torn sport coat, was an Image Ten friend, not a working actor. He took the role for his face and his walk. The face became one of the most reproduced images in horror cinema \u2014 the cover of half the home-video releases \u2014 and Hinzman spent the rest of his life playing variations of the same character at conventions and in low-budget Pittsburgh-area horror films, including his own 1988 zombie picture FleshEater. He died in 2012, having outlived almost no part of the role.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:06:43",
+      "category": "reference",
+      "title": "The slow walk that invented the slow zombie",
+      "body": "Modern audiences read this figure as 'a slow zombie,' a tradition codified by every Romero zombie film since and reanimated in 2004 by the Dawn of the Dead remake's debate with Danny Boyle's 28 Days Later. In 1968 there was no slow-zombie tradition. There were no zombies in this sense at all. What the audience was watching was a kind of figure no horror film had shown them before \u2014 not a Caribbean voodoo slave, not a Universal monster, not a Hammer ghoul. The slow walk was going to become an entire grammar.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

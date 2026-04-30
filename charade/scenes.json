@@ -1,0 +1,387 @@
+[
+  {
+    "scene_id": "scene_001",
+    "start_time": "00:00:00",
+    "end_time": "00:01:30",
+    "location": "Paris–Bordeaux railway",
+    "summary": "Pre-credits sequence: a man in pajamas is thrown from a moving train onto the tracks. The audience does not yet know this is Charles Lampert."
+  },
+  {
+    "scene_id": "scene_002",
+    "start_time": "00:01:30",
+    "end_time": "00:04:00",
+    "location": "Title sequence",
+    "summary": "Maurice Binder's animated title sequence over Henry Mancini's 'Charade' theme — kinetic graphic design in the same year Binder is establishing the visual grammar of the James Bond films."
+  },
+  {
+    "scene_id": "scene_003",
+    "start_time": "00:04:00",
+    "end_time": "00:05:30",
+    "location": "Megève ski resort terrace, French Alps",
+    "summary": "Reggie Lampert tells Sylvie at lunch that she is divorcing Charles. Sylvie's son Jean-Louis interrupts the conversation by squirting Reggie with a water pistol."
+  },
+  {
+    "scene_id": "scene_004",
+    "start_time": "00:05:30",
+    "end_time": "00:07:30",
+    "location": "Megève ski resort terrace",
+    "summary": "Reggie meets Peter Joshua. The 'I already know an awful lot of people. Until one of them dies I couldn't possibly meet anyone else' exchange — the screenplay's opening statement that the younger woman is the romantic pursuer."
+  },
+  {
+    "scene_id": "scene_005",
+    "start_time": "00:07:30",
+    "end_time": "00:09:00",
+    "location": "5 Avenue Velasquez, Paris (Lampert apartment)",
+    "summary": "Reggie returns from Megève to find her Paris apartment completely stripped. She calls for Honorine the housekeeper. Inspector Grandpierre arrives at the door."
+  },
+  {
+    "scene_id": "scene_006",
+    "start_time": "00:09:00",
+    "end_time": "00:11:00",
+    "location": "Police morgue / interrogation",
+    "summary": "Reggie identifies Charles's body. Grandpierre tells her Charles was found in his pajamas next to the Paris–Bordeaux tracks, that he had a steamship ticket to Venezuela, and that he'd sold the entire contents of the apartment for $250,000."
+  },
+  {
+    "scene_id": "scene_007",
+    "start_time": "00:11:00",
+    "end_time": "00:13:30",
+    "location": "Police office",
+    "summary": "Grandpierre walks Reggie through the contents of Charles's travel bag — a wallet, a comb, a fountain pen, a tin of tooth powder, and four passports in four different names. The film's first signal that identity itself is not stable."
+  },
+  {
+    "scene_id": "scene_008",
+    "start_time": "00:13:30",
+    "end_time": "00:15:30",
+    "location": "Stripped Lampert apartment",
+    "summary": "Peter Joshua appears at the apartment, having read about the murder in the afternoon papers. He helps Reggie arrange a hotel and the relationship is set in motion. 'It's a drip-dry,' he says of his suit — a setup line."
+  },
+  {
+    "scene_id": "scene_009",
+    "start_time": "00:15:30",
+    "end_time": "00:18:00",
+    "location": "Charles's funeral, Paris cemetery",
+    "summary": "A nearly-empty funeral. Three strange men file past the coffin, each one inspecting the body — Tex Panthollow (cowboy), Leopold Gideon (allergic, sneezing), and Herman Scobie (a metal hand instead of flesh). 'Arrivederci, Charlie.'"
+  },
+  {
+    "scene_id": "scene_010",
+    "start_time": "00:18:00",
+    "end_time": "00:19:30",
+    "location": "Cemetery exit",
+    "summary": "Tex approaches Reggie with a coded warning ('Charlie had no call of doin' it thataway'). A French civil servant hands her an embassy summons addressed to Mrs. Charles Lampert."
+  },
+  {
+    "scene_id": "scene_011",
+    "start_time": "00:19:30",
+    "end_time": "00:23:00",
+    "location": "U.S. Embassy, Hamilton Bartholomew's office",
+    "summary": "Reggie meets the CIA administrator Hamilton Bartholomew. He eats sandwiches throughout the meeting, shows her family snapshots, and reveals her husband's real name was Charles Voss. Photographs identify the three funeral mourners as Penthollow, Gideon, and Scobie."
+  },
+  {
+    "scene_id": "scene_012",
+    "start_time": "00:23:00",
+    "end_time": "00:25:30",
+    "location": "Hamilton Bartholomew's office",
+    "summary": "Bartholomew explains that her husband stole $250,000 from the U.S. government and that the three men want it back. He gives her his direct phone number and warns her to tell no one about the meeting. 'Please remember what happened to your husband.'"
+  },
+  {
+    "scene_id": "scene_013",
+    "start_time": "00:25:30",
+    "end_time": "00:27:30",
+    "location": "Théâtre Vrai Guignolet, Carré Marigny (puppet theatre)",
+    "summary": "Reggie meets Peter at a children's Punch and Judy show. Punch fakes his own death to teach Judy a lesson. 'Only he is dead, Peter. I saw him.' She asks Peter to help her."
+  },
+  {
+    "scene_id": "scene_014",
+    "start_time": "00:27:30",
+    "end_time": "00:30:00",
+    "location": "The Black Sheep Club, Paris",
+    "summary": "Peter takes Reggie to a nightclub. The orange-passing game forces strangers to press their faces close together — a humiliation game that the film stages as flirtation. Reggie is paired off with Peter."
+  },
+  {
+    "scene_id": "scene_015",
+    "start_time": "00:30:00",
+    "end_time": "00:31:00",
+    "location": "The Black Sheep Club",
+    "summary": "Herman Scobie corners Reggie during the orange game. 'Any morning now you could wake up dead, Mrs. Lampert.' She breaks free and tries to phone Bartholomew."
+  },
+  {
+    "scene_id": "scene_016",
+    "start_time": "00:31:00",
+    "end_time": "00:32:00",
+    "location": "Hotel elevator",
+    "summary": "Tex Panthollow ambushes Reggie in the hotel elevator. He uses a lit match to threaten her — the film's first overt physical threat to the lead. She finds Peter waiting in her room afterward."
+  },
+  {
+    "scene_id": "scene_017",
+    "start_time": "00:32:00",
+    "end_time": "00:34:30",
+    "location": "Hotel hallway and Reggie's room",
+    "summary": "Peter walks Reggie home. The 'Do you know what's wrong with you? / No. What? / Nothing.' exchange — the film's most-quoted line and the formal beginning of the romance."
+  },
+  {
+    "scene_id": "scene_018",
+    "start_time": "00:34:30",
+    "end_time": "00:36:30",
+    "location": "Reggie's hotel room",
+    "summary": "Scobie breaks in with his metal hand and demands the money. Peter chases him out the window across rooftops. Reggie is unhurt but Peter takes a fall and 'sprains his pride.'"
+  },
+  {
+    "scene_id": "scene_019",
+    "start_time": "00:36:30",
+    "end_time": "00:38:30",
+    "location": "Hotel room (Tex's)",
+    "summary": "The three thieves meet to argue. Tex rebukes Scobie for going at Reggie alone. Tex makes Scobie give up his room so the gang can station themselves next to Reggie. The reveal that Scobie carries a second hidden weapon — a small backup."
+  },
+  {
+    "scene_id": "scene_020",
+    "start_time": "00:38:30",
+    "end_time": "00:40:30",
+    "location": "Reggie's room / hallway",
+    "summary": "Peter returns. Reggie tells him the truth — that the three men think she has $250,000 and they will kill her for it. He promises to help. The first time she calls him by name and asks him not to lie to her."
+  },
+  {
+    "scene_id": "scene_021",
+    "start_time": "00:40:30",
+    "end_time": "00:42:30",
+    "location": "Reggie's room",
+    "summary": "Scobie phones Reggie from next door, asks for 'Dyle.' Reggie hears this name for the first time and learns Peter has been operating under an alias. Peter calmly leaves and tells her to lock the door."
+  },
+  {
+    "scene_id": "scene_022",
+    "start_time": "00:42:30",
+    "end_time": "00:44:00",
+    "location": "Reggie's hotel phone",
+    "summary": "Reggie phones Bartholomew in a panic. 'He says his name is Peter Joshua, but it isn't. It's Dyle.' Bartholomew agrees to meet her at Les Halles."
+  },
+  {
+    "scene_id": "scene_023",
+    "start_time": "00:44:00",
+    "end_time": "00:46:30",
+    "location": "Les Halles meat market, Paris",
+    "summary": "Bartholomew meets Reggie among hanging carcasses. He explains the OSS gold operation: in 1944, five men were sent to deliver $250,000 in gold to the French Resistance. They buried it instead. The five were Charles, the three at the funeral, and a fifth man — Carson Dyle."
+  },
+  {
+    "scene_id": "scene_024",
+    "start_time": "00:46:30",
+    "end_time": "00:48:30",
+    "location": "Les Halles",
+    "summary": "Bartholomew finishes the story: a German ambush wounded Scobie and killed Carson Dyle. Charles double-crossed the other three after the war. Bartholomew tells Reggie to find out who 'Mr. Dyle' really is. 'Your government is counting on you.'"
+  },
+  {
+    "scene_id": "scene_025",
+    "start_time": "00:48:30",
+    "end_time": "00:50:00",
+    "location": "Hotel lobby",
+    "summary": "Reggie evades a tail in the streets and returns to her hotel. She has the front desk page 'Mr. Dyle' to a phone cabin and watches to see who answers."
+  },
+  {
+    "scene_id": "scene_026",
+    "start_time": "00:50:00",
+    "end_time": "00:52:00",
+    "location": "Phone cabins / hotel",
+    "summary": "Peter answers under the name Dyle. Reggie confronts him by phone. He claims he is Carson Dyle's brother — that he is investigating the murder of his sibling and is on her side. Their call is cut off when Scobie ambushes Peter."
+  },
+  {
+    "scene_id": "scene_027",
+    "start_time": "00:52:00",
+    "end_time": "00:57:00",
+    "location": "Hotel rooftops",
+    "summary": "Scobie marches Peter at gunpoint to the rooftops above Paris. They fight along the slate tiles, Scobie trying to throw him off. Peter survives by impaling Scobie's metal hand on a window-cleaning bracket and leaving him hanging."
+  },
+  {
+    "scene_id": "scene_028",
+    "start_time": "00:57:00",
+    "end_time": "00:59:30",
+    "location": "Reggie's hotel room",
+    "summary": "Reggie cleans Peter's wounds with stinging antiseptic. He gives her his second alias: 'Alexander.' She tells the truthful Whitefoot / lying Blackfoot Indian riddle and asks if he is wearing moccasins."
+  },
+  {
+    "scene_id": "scene_029",
+    "start_time": "00:59:30",
+    "end_time": "01:01:30",
+    "location": "Reggie's hotel room",
+    "summary": "Reggie kisses Peter / Alex first. The age-gap line: 'Stop treating me like a child.' / 'Then stop behaving like one.' She tells him 'I think I love you' as the phone rings."
+  },
+  {
+    "scene_id": "scene_030",
+    "start_time": "01:01:30",
+    "end_time": "01:03:30",
+    "location": "Tex's hotel room",
+    "summary": "Tex has kidnapped Sylvie's son Jean-Louis as leverage. The three remaining thieves and Peter and Reggie all crowd into the room. Peter floats his theory that one of the thieves has already killed Charles and is hiding it from the others."
+  },
+  {
+    "scene_id": "scene_031",
+    "start_time": "01:03:30",
+    "end_time": "01:06:30",
+    "location": "Hotel rooms — search montage",
+    "summary": "All five split up to search each other's rooms. Reggie and Peter tackle Charles's airline bag. Jean-Louis treats it as a game. Cross-cuts between Tex and Gideon searching, Reggie tossing the room with the boy."
+  },
+  {
+    "scene_id": "scene_032",
+    "start_time": "01:06:30",
+    "end_time": "01:08:30",
+    "location": "Scobie's bathroom",
+    "summary": "Reggie finds Scobie face-down in his bathtub, drowned in his pajamas. The film's first dead-thief and the cleanest beat: a man named Scobie reduced to 'last week's news,' the same phrase he used to threaten Reggie."
+  },
+  {
+    "scene_id": "scene_033",
+    "start_time": "01:08:30",
+    "end_time": "01:10:00",
+    "location": "Hotel room — police arrival",
+    "summary": "Inspector Grandpierre returns. He chastises everyone for the absurdity of two pajama-related deaths in a row. He warns the survivors about the guillotine. Peter is now openly registered under his second name."
+  },
+  {
+    "scene_id": "scene_034",
+    "start_time": "01:10:00",
+    "end_time": "01:12:00",
+    "location": "Quai de Montebello, Seine riverside",
+    "summary": "Reggie and Peter walk along the Seine in front of Notre Dame, eating ice cream cones. Reggie's reference to 'Gene Kelly... when he danced down here by the river in An American in Paris' — Donen's home turf invoked by name in his own film."
+  },
+  {
+    "scene_id": "scene_035",
+    "start_time": "01:12:00",
+    "end_time": "01:14:00",
+    "location": "Reggie's hotel bathroom",
+    "summary": "The drip-dry shower scene. Peter takes a shower fully clothed in his suit, demonstrating its waterproof construction. The most physical-comedy beat in the film and Cary Grant's most overt 'I am still that Cary Grant' moment."
+  },
+  {
+    "scene_id": "scene_036",
+    "start_time": "01:14:00",
+    "end_time": "01:15:00",
+    "location": "Reggie's hotel room",
+    "summary": "Bartholomew phones with the news that Carson Dyle had no brother. The second name is now exposed as a lie. Reggie's face does the entire scene."
+  },
+  {
+    "scene_id": "scene_037",
+    "start_time": "01:15:00",
+    "end_time": "01:17:30",
+    "location": "Outdoor restaurant",
+    "summary": "Reggie confronts Peter / Alex at dinner. He admits he is Adam Canfield, a professional thief. Third name reveal. 'Wonderful. Do you realize you've had three names in the past two days?' He admits openly that he wants the money."
+  },
+  {
+    "scene_id": "scene_038",
+    "start_time": "01:17:30",
+    "end_time": "01:20:30",
+    "location": "Bateau-Mouche, Seine",
+    "summary": "Adam takes Reggie on a tourist boat down the Seine. The 'Charade' theme song plays diegetically over a shipboard performer. Adam and Reggie kiss as the title song goes by — the only place in the film the song is heard with vocals."
+  },
+  {
+    "scene_id": "scene_039",
+    "start_time": "01:20:30",
+    "end_time": "01:22:30",
+    "location": "Hotel — Adam's room",
+    "summary": "Adam gets a 3:30 AM phone call summoning him to the lobby. He takes the elevator down. Mid-descent the elevator goes dark and stalls. The film's shortest, most claustrophobic beat: a body is in the elevator with him."
+  },
+  {
+    "scene_id": "scene_040",
+    "start_time": "01:22:30",
+    "end_time": "01:23:30",
+    "location": "Hotel lobby",
+    "summary": "Gideon is found dead in the hotel elevator — also in his pajamas. Inspector Grandpierre returns again. 'Three of them, all in their pajamas? C'est ridicule.'"
+  },
+  {
+    "scene_id": "scene_041",
+    "start_time": "01:23:30",
+    "end_time": "01:25:30",
+    "location": "Reggie's hotel room",
+    "summary": "Adam goes back to the airline bag. He tastes the tooth powder for heroin. Each item — passports, comb, pen, key, tin of tooth powder — is examined and rejected. Reggie tells Adam she loves him, but uses the wrong name."
+  },
+  {
+    "scene_id": "scene_042",
+    "start_time": "01:25:30",
+    "end_time": "01:27:30",
+    "location": "UNESCO Headquarters (EURESCO conference)",
+    "summary": "Reggie is interpreting at the UNESCO/EURESCO conference. Adam slips in with a torn-up paper from Tex's wastebasket — the original police receipt. Charles's appointment book is missing, and Reggie remembers his last appointment was the Champs-Élysées gardens at 5 PM Thursday."
+  },
+  {
+    "scene_id": "scene_043",
+    "start_time": "01:27:30",
+    "end_time": "01:30:00",
+    "location": "Champs-Élysées gardens",
+    "summary": "Adam and Reggie hunt through the open-air market for Charles's appointment. They realize they don't know what they're looking for. Then they spot Tex Panthollow in the crowd — he is also looking. The film cross-cuts the parallel discovery."
+  },
+  {
+    "scene_id": "scene_044",
+    "start_time": "01:30:00",
+    "end_time": "01:32:30",
+    "location": "Champs-Élysées gardens",
+    "summary": "Tex catches up to Reggie demanding 'the envelope with the stamps on it.' He realizes he has been outmaneuvered: 'You greenhorn. You block-headed jackass. You nincompoop.' The MacGuffin is finally on screen."
+  },
+  {
+    "scene_id": "scene_045",
+    "start_time": "01:32:30",
+    "end_time": "01:34:00",
+    "location": "Champs-Élysées gardens / Sylvie's bench",
+    "summary": "Reggie finds Sylvie waiting and learns Jean-Louis took the rare stamps to the same market to trade them. The boy reappears with a fistful of common stamps and a wad of receipts. Tex is dead by the time they find him."
+  },
+  {
+    "scene_id": "scene_046",
+    "start_time": "01:34:00",
+    "end_time": "01:36:30",
+    "location": "Mr. Felix's stamp shop",
+    "summary": "The philatelist Mr. Felix appraises the three stamps: a Swedish four shilling ($85,000), a Hawaiian Blue ($65,000), and the Gazette Maldave ($100,000) — exactly the original $250,000 fortune. The MacGuffin resolution scene."
+  },
+  {
+    "scene_id": "scene_047",
+    "start_time": "01:36:30",
+    "end_time": "01:38:00",
+    "location": "Phone booth",
+    "summary": "Reggie phones Bartholomew. She tells him Tex is dead, that Tex wrote 'Dyle' on the floor, that Adam is the murderer. Bartholomew tells her to bring the stamps to the colonnade at the Palais Royale immediately."
+  },
+  {
+    "scene_id": "scene_048",
+    "start_time": "01:38:00",
+    "end_time": "01:40:30",
+    "location": "Paris streets / metro",
+    "summary": "Reggie flees from Adam through the Paris streets and ducks down into the metro. She is followed and trapped in a phone booth at the Saint-Jacques station."
+  },
+  {
+    "scene_id": "scene_049",
+    "start_time": "01:40:30",
+    "end_time": "01:43:00",
+    "location": "Metro phone booth",
+    "summary": "Reggie phones the actual American Embassy and discovers that Hamilton Bartholomew left for the day and 'doesn't know any Mrs. Lampert.' The CIA contact she has been trusting is not who he claimed to be. Adam appears outside the booth."
+  },
+  {
+    "scene_id": "scene_050",
+    "start_time": "01:43:00",
+    "end_time": "01:46:00",
+    "location": "Palais-Royal Colonnade",
+    "summary": "Reggie surfaces into the Palais Royale gardens. Both Adam and 'Bartholomew' are waiting. Adam reveals from across the colonnade that Bartholomew is actually Carson Dyle, the supposedly-dead fifth man, who survived the war and has been killing the others one by one for revenge."
+  },
+  {
+    "scene_id": "scene_051",
+    "start_time": "01:46:00",
+    "end_time": "01:47:30",
+    "location": "Comédie-Française portico",
+    "summary": "Reggie runs into the empty Comédie-Française portico. Carson Dyle pursues, monologuing to her about the German prison camp and the bullets he took. 'They left me there, Mrs. Lampert. They deserved to die.'"
+  },
+  {
+    "scene_id": "scene_052",
+    "start_time": "01:47:30",
+    "end_time": "01:49:30",
+    "location": "Theatre stage trapdoor",
+    "summary": "Reggie hides on a darkened stage. Carson Dyle stalks her among the props. Adam appears and triggers the stage trapdoor, dropping Carson Dyle to his death below. The vengeance plot resolves."
+  },
+  {
+    "scene_id": "scene_053",
+    "start_time": "01:49:30",
+    "end_time": "01:51:00",
+    "location": "Reggie's hotel room",
+    "summary": "Reggie is bandaging Adam's foot. She insists he turn the stamps over to the U.S. Embassy in the morning. He resists. She demands he tell her to do it. He won't."
+  },
+  {
+    "scene_id": "scene_054",
+    "start_time": "01:51:00",
+    "end_time": "01:52:30",
+    "location": "U.S. Embassy waiting area",
+    "summary": "Reggie arrives at the Treasury Department office on the second floor to surrender the stamps to a Mr. Cruikshank. Adam stays in the hall, claiming the sight of money being given away will give him hives."
+  },
+  {
+    "scene_id": "scene_055",
+    "start_time": "01:52:30",
+    "end_time": "01:53:30",
+    "location": "Brian Cruikshank's office",
+    "summary": "Reggie walks into Cruikshank's office and finds Adam already sitting behind the desk. Fourth name reveal: he is Brian Cruikshank, Treasury Department. The marriage proposal — 'I hope we have a lot of boys, we can name them all after you.' / 'Well, before we start that, may I have the stamps?'"
+  }
+]

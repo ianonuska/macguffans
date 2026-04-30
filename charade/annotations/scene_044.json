@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_044",
+  "annotations": [
+    {
+      "timestamp": "01:31:18",
+      "category": "theme",
+      "title": "You greenhorn — the MacGuffin lands",
+      "body": "Tex grabs the envelope expecting the fortune and finds the stamps already torn off, given away by Charles to a small boy. He explodes: 'You greenhorn. You block-headed jackass. You nincompoop.' This is the moment the film admits its central joke. The $250,000 has been hiding on the surface of an envelope the whole movie, in plain view of every character including the police, in plain view of the audience. It's the purest Hitchcockian MacGuffin reveal — the object pursued turns out to be both physically trivial and emotionally meaningless to everyone who ever cared about it.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:31:44",
+      "category": "reference",
+      "title": "Hitchcock's MacGuffin theory, executed",
+      "body": "Hitchcock famously defined a MacGuffin as the thing that drives the plot but doesn't matter in itself: the wine bottle uranium in Notorious, the microfilm in North by Northwest, the money in Psycho. Stone's stamps are the perfected version: physically tiny, technically valuable, and entirely beside the point of the actual story. The reveal of what the MacGuffin is doesn't unlock anything except how stupid everyone has been to chase it. This is the film's most explicit Hitchcock-borrowing and its most Hitchcockian flourish.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

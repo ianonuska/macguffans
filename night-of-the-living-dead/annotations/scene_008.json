@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_008",
+  "annotations": [
+    {
+      "timestamp": "00:13:00",
+      "category": "production",
+      "title": "Mortician's wax for the half-eaten face",
+      "body": "The half-eaten face on the second floor is mortician's wax, the same material funeral homes use to repair damage on bodies for open-casket viewing. Marilyn Eastman supervised every piece of makeup and gore in the film and applied this one herself. It is also Kyra Schon, Karl Hardman's nine-year-old daughter, lying still under the wax. The same nine-year-old will return as the basement reveal. Romero is using the producer's child to deliver the film's first piece of gore.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:13:30",
+      "category": "craft",
+      "title": "The rule is introduced silently",
+      "body": "The film does not announce that the attackers eat their victims. It shows you a face stripped to the skull and lets you do the math. Romero will not give the audience exposition about cannibalism for another forty minutes, when Charles Craig at the network desk says it on the television. By then the audience has known for forty minutes. The image was the announcement.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

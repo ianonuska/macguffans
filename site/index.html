@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>macguffans</title>
+  <meta name="description" content="every film has macguffans. a public domain film player with editorial commentary built in.">
+  <meta property="og:title" content="macguffans">
+  <meta property="og:description" content="every film has macguffans. a public domain film player with editorial commentary built in.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macguffans.com">
+  <meta property="og:image" content="/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="macguffans">
+  <meta name="twitter:description" content="every film has macguffans. a public domain film player with editorial commentary built in.">
+  <meta name="twitter:image" content="/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body class="page-index">
+  <svg class="grain" aria-hidden="true">
+    <filter id="grain-filter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#grain-filter)" />
+  </svg>
+  <main>
+    <h1>macguffans</h1>
+    <p class="tagline">every film has macguffans.</p>
+    <p class="description">
+      Watch your favorite films. Hit pause. Read what you missed.
+    </p>
+    <div class="cta">
+      <a href="films.html" class="btn btn-primary">browse films</a>
+      <a href="/extension" class="btn btn-secondary">install the extension</a>
+    </div>
+    <!-- SIGNUP SECTION DISABLED until Tally form is live. Re-enable by removing the two outer <!- - ... - -> wrappers below. -->
+    <!--
+    <section class="signup-section" aria-labelledby="signup-heading-index">
+      <h2 id="signup-heading-index">tell us what to cover next</h2>
+      <p>Suggest a film and we'll email you when we cover it.</p>
+      <div class="tally-embed-wrap">
+    -->
+        <!--
+          TALLY EMBED PLACEHOLDER
+          ======================================================
+          To activate this form:
+            1. Create the form in your Tally dashboard at
+               https://tally.so — questions: email + film
+               suggestion (and anything else you want).
+            2. In the Tally form designer, set the visual theme to:
+                  Background:        transparent
+                  Text color:        #f4ede4
+                  Question color:    #f4ede4
+                  Button background: #c9a96b
+                  Button text:       #14110f
+                  Font:              Inter (or any sans-serif)
+               These can't be passed as URL params — Tally only
+               supports layout params on the URL — so the colors
+               have to be configured in the dashboard once.
+            3. Copy your form ID (the part of the URL after
+               https://tally.so/r/) and replace PLACEHOLDER below
+               in BOTH this file and about.html. That's the
+               only edit needed — the script tag and the
+               surrounding markup do not change.
+            4. The dynamicHeight=1 param + the embed.js script
+               at the end of <body> handle iframe auto-resize.
+        -->
+    <!--
+        <iframe data-tally-src="https://tally.so/embed/PLACEHOLDER?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+                loading="lazy"
+                width="100%"
+                height="240"
+                frameborder="0"
+                marginheight="0"
+                marginwidth="0"
+                title="suggest a film"></iframe>
+      </div>
+    </section>
+    -->
+  </main>
+  <footer class="site-footer">
+    macguffans &mdash; 2026
+    <span class="sep">&middot;</span>
+    <a href="films.html">catalog</a>
+    <span class="sep">&middot;</span>
+    <a href="about.html">about</a>
+    <span class="sep">&middot;</span>
+    <a href="mailto:hello@macguffans.com">hello@macguffans.com</a>
+  </footer>
+  <script async src="https://tally.so/widgets/embed.js"></script>
+</body>
+</html>

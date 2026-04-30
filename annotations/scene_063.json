@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_063",
+  "annotations": [
+    {
+      "timestamp": "01:32:32",
+      "category": "theme",
+      "title": "The deathbed is where Plan A was always going to end",
+      "body": "Brand confesses that he lied. Plan A — the gravity equation, the centrifuge, the station that would lift everyone off Earth — was never going to work without data from inside a black hole, and he knew it before Cooper ever launched. The mission was Plan B from day one, dressed up as Plan A so people would build the stations and send their children and keep the species moving while the species they were trying to save was quietly written off. It's the cruelest piece of exposition in the film, and Michael Caine plays it as a man begging for forgiveness from the wrong person — the one he didn't betray yet.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:33:22",
+      "category": "reference",
+      "title": "Dylan Thomas, third recitation, dying into the words",
+      "body": "Brand's last breaths are him trying to recite \"Do not go gentle\" and failing to finish it. Watch what Nolan does with the cut: Murph is shouting \"no!\" as her mentor breaks down, and the poem Brand twice recited about refusing to die is something he can no longer physically say. The villanelle form is built on refrains, and Caine doesn't reach the second one. It's the third time we've heard this poem in the film, and it's the first time the poem itself refuses to perform. Brand has been raging against time for forty years. Time takes the last word.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

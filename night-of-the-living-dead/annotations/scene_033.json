@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_033",
+  "annotations": [
+    {
+      "timestamp": "01:24:39",
+      "category": "theme",
+      "title": "The image Robin Wood was talking about",
+      "body": "Robin Wood's reading of the entire film in one image. The American family literally devouring itself. The patriarch's 'safe place' \u2014 the basement \u2014 contains the worst thing in the house. Wood, in The American Nightmare (1979): what is symbolic in earlier family films becomes literal in Night of the Living Dead, where a little girl kills and devours her parents. Bravo's 100 Scariest Movie Moments places the trowel on the list at #9. There is no other 1968 American horror image that does what this one does, and the entire academic frame of horror studies has been organized around it for forty-five years.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "01:24:50",
+      "category": "production",
+      "title": "The producer's daughter, the producer's wax",
+      "body": "Kyra Schon, Karl Hardman's nine-year-old daughter, in mortician's-wax makeup designed and applied by Marilyn Eastman. Romero is asking the producer's actual child to commit matricide on screen with a garden trowel. The trowel is borrowed from a real Pittsburgh garden shed. The blood on her face is Bosco. The producer is in the room, knowing exactly what is being shot, because the producer is also playing the father the trowel is going to find next. There is no horror image in 1968 American cinema that is doing what this scene is doing, and it is being made by a small group of friends with day jobs.",
+      "spoiler_safe": false,
+      "confidence": "high"
+    }
+  ]
+}

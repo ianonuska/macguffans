@@ -1,0 +1,21 @@
+{
+  "scene_id": "scene_031",
+  "annotations": [
+    {
+      "timestamp": "00:42:00",
+      "category": "theme",
+      "title": "Cinema as instruction manual",
+      "body": "The Boy doesn't know how to court a woman. So he watches the movie playing two stories below him through his projection-booth window and imitates it in real time. Hand-take, ring, kiss — each gesture lifted from the screen and applied to the actual woman next to him. This is the film's loneliest joke: the people who watch movies are watching them, in part, to learn how to be people. Keaton is admitting it very quietly, and admitting it about himself, and admitting it about you. The dream gave him nothing. The film he was projecting is teaching him how to live.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    },
+    {
+      "timestamp": "00:42:30",
+      "category": "reference",
+      "title": "Woody Allen lifted this whole scene",
+      "body": "The Purple Rose of Cairo (1985) is built on this exact premise: the screen seeping into the audience, the film as an active teacher of behavior. Woody Allen's only real change was to invert the direction of travel. In Sherlock Jr. the man imitates the screen; in Purple Rose the screen-character walks out into the audience. Allen named Keaton among his \"six genuine comic geniuses in movie history\" and the International Buster Keaton Society has documented the lift in detail. Sixty-one years later, the same scene with the camera turned around.",
+      "spoiler_safe": true,
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_036",
+  "annotations": [
+    {
+      "timestamp": "01:32:16",
+      "category": "craft",
+      "title": "The film does not warn you what is coming",
+      "body": "'Somebody had a cookout here, Vince.' The posse is making bored, professional small-talk in the field. The film offers no cinematic warning that the next ninety seconds are going to overturn the entire structure. Romero is shooting the posse the way a documentary crew would shoot a routine sweep operation. There is no music cue, no slow zoom, no foreshadowing close-up. The lack of warning is the entire effect.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}

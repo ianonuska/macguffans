@@ -1,0 +1,13 @@
+{
+  "scene_id": "scene_029",
+  "annotations": [
+    {
+      "timestamp": "01:15:45",
+      "category": "theme",
+      "title": "The film makes time a piece of dramatic material",
+      "body": "'Isn't it three o'clock yet? There's supposed to be another broadcast at three o'clock.' Nothing in the farmhouse is going to happen until the radio says something, and the radio is going to say something useless. The film is at full strength in its pessimism about institutional information. The survivors are organized around a broadcast schedule that does not contain any actionable content. They are waiting, in a circle, for a clock to tell them they can fail to learn something.",
+      "spoiler_safe": true,
+      "confidence": "medium"
+    }
+  ]
+}
